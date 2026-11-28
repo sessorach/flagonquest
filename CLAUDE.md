@@ -1195,6 +1195,9 @@ Two recurring environment quirks worth knowing:
   per `SUIT_SKILLS` in `index.html`. Some cards predate the current
   suit list: Shadow's Path and Cloak and Dagger both said Spades for
   Stealth, which is Diamonds.
+  And (designer, 2026-11-28): a suit rider on a Technique that makes a
+  check goes away, since the check's suit already gives an Extra
+  Success; only a discard with no flip keeps one.
 - For rules/design prose specifically: draft in chat, matching voice per
   this file's Rulebook/Glossary prose guidance, get confirmation, then
   commit — one focused commit per section. No in-file review markers;
