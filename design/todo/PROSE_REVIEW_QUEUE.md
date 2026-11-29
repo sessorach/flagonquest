@@ -275,4 +275,9 @@ things off in order.
   and might fall over, fall apart or stop working when they trigger.
   The designer's shape and examples, 2026-11-26; the sentences are mine.
   Commit "Traps: sabotage is rigging an object as a Trap".
+- **`#### [Poison]`** (glossary) — a new closing paragraph: anyone can
+  treat a Poison with ten minutes, a Medicinal Supply and a Medicine
+  check against 8 + twice its Level, removing a stack plus one per extra
+  success. The designer's rule and numbers, 2026-11-29; wording mine.
+  Commit "Poisons: anyone can treat one with a Medicine check".
 
