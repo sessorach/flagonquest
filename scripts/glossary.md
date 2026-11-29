@@ -128,7 +128,7 @@ Preparing a weapon or piece of ammunition with a Poison takes a minute. It holds
 
 A Poison’s effects also carry the Poison tag, and instead of decaying normally 1 stack of each comes off every hour. Only an effect that specifically removes poison stacks can take them off.
 
-Anyone can try to treat a Poison. With ten minutes and a Medicinal Supply, make a Medicine check against 8 + twice the Poison’s Level. On a success, remove 1 of its poison stacks from the creature, plus 1 more for each extra success.
+Anyone can try to treat a Poison. Spend ten minutes and use up a Medicinal Supply to make a Medicine check against 8 + twice the Poison’s Level. On a success, remove 1 of its poison stacks from the creature, plus 1 more for each extra success.
 
 #### [Potion]
 

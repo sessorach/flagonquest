@@ -255,7 +255,7 @@ Impressing others with your bearing, stature, and conviction, for both intimidat
 
 #### Resilience
 
-Resisting the adverse effects of poison, disease, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense. Resilience is governed by Clubs.
+Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense. Resilience is governed by Clubs.
 
 ### Cunning
 
@@ -311,7 +311,7 @@ Resist fear, compulsion, and other mental manipulations both mundane and magical
 
 #### Medicine
 
-Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison and disease, although there are more mercenary uses for this knowledge as well. Medicine is governed by Spades.
+Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison, although there are more mercenary uses for this knowledge as well. Medicine is governed by Spades.
 
 #### Mixology
 

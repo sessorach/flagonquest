@@ -280,4 +280,8 @@ things off in order.
   check against 8 + twice its Level, removing a stack plus one per extra
   success. The designer's rule and numbers, 2026-11-29; wording mine.
   Commit "Poisons: anyone can treat one with a Medicine check".
+- **Medicine and Resilience** (rulebook Skill descriptions) — "disease"
+  dropped from both, since diseases were cut (designer, 2026-11-29).
+  The [Poison] treating paragraph now says the Medicinal Supply is used
+  up. Commit "Practiced Physician; disease phased out of the Base Game".
 

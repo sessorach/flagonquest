@@ -221,7 +221,7 @@
     "level": 4,
     "title": "Resilience",
     "supplement": "Base Game",
-    "body": "Resisting the adverse effects of poison, disease, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense. Resilience is governed by Clubs."
+    "body": "Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense. Resilience is governed by Clubs."
   },
   {
     "id": "cunning",
@@ -298,7 +298,7 @@
     "level": 4,
     "title": "Medicine",
     "supplement": "Base Game",
-    "body": "Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison and disease, although there are more mercenary uses for this knowledge as well. Medicine is governed by Spades."
+    "body": "Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison, although there are more mercenary uses for this knowledge as well. Medicine is governed by Spades."
   },
   {
     "id": "mixology",
