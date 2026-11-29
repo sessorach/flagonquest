@@ -13,6 +13,10 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-11-29 — Crafting and Awareness Techniques
+
+Crafters can now work at a campsite or bare-handed (Campfire Forge, then Craftsman Needs No Tools), split materials into smaller ones, tune the party's weapons before a fight, and make Caltrops out of scrap; Re-purpose Materials now says plainly what you get back. Awareness got its first non-combat Techniques: Instantaneous Observation searches a room at a glance, and Ever Watchful keeps you from being caught off guard.
+
 ### 2026-11-27 — Rogue tools: Saboteur, Wax Impression, Hidden Compartment
 
 Three new Techniques for the Craft and Stealth rogue: Saboteur sets Traps in moments and springs them on cue, Wax Impression copies a key or seal from a close look, and Hidden Compartment builds hiding places into your gear. Mundane objects can now be rigged as Traps by anyone, Traps are a little harder to spot, and the Poison Techniques (Beast Venom, Corrupted Blood) were reworked for the new Poison rules.
