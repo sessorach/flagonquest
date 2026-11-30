@@ -860,8 +860,7 @@ bonus).
 Countenance-style Defense-swap-for-front-member, Corner and Interrogate
 (force the same front members next turn), Bow Out (remove yourself,
 negate a Demerit), Fast Talker (extra turn in the contest), Logos
-Overwhelming (Disadvantage on the opponent's next Statement), Instill
-Emotion (crowd mood-shifting outside a formal contest), Storied
+Overwhelming (Disadvantage on the opponent's next Statement), Storied
 Adventurer/"Impressive" Reputation (reputation-based Good Luck on a
 first social flip with a stranger).
 
