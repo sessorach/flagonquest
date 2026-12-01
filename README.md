@@ -13,6 +13,10 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-01 — Medicine, Performance and Academics
+
+Anyone can now treat a Poison with a Medicine check, and diseases are gone from the base game. New Techniques: Practiced Physician treats Poisons mid-fight and reads what happened to a body, Work the Crowd sways a crowd and stirs it to act, and Walking Library gives a scholar perfect memory and one guaranteed answer a day.
+
 ### 2026-11-29 — Crafting and Awareness Techniques
 
 Crafters can now work at a campsite or bare-handed (Campfire Forge, then Craftsman Needs No Tools), split materials into smaller ones, tune the party's weapons before a fight, and make Caltrops out of scrap; Re-purpose Materials now says plainly what you get back. Awareness got its first non-combat Techniques: Instantaneous Observation searches a room at a glance, and Ever Watchful keeps you from being caught off guard.

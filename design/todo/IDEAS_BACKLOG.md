@@ -885,9 +885,7 @@ next hit), Speak With Animals, Assert Dominance (Survival —
 intimidate a wild animal), Hidden Meaning/Secret Cant (Streetwise
 coded speech), Dark Powers of Commerce (fair-value trading + market
 research), Encrypt Letter, Perfect Poise (Integrity — immune to
-Insight reads except lying, ignores appearance penalties), Perfect
-Visual Analysis (eidetic memory, instant estimation), Trivia Master
-(Academics, Daily — recall a fact on demand), Animal Companion: Combat
+Insight reads except lying, ignores appearance penalties), Animal Companion: Combat
 Training/War Training (a missing mid/high progression tier — current
 game only has base + one Trick tier), Spider Climb, Overbear (double
 Carrying Capacity/ignore Might for backpacks), Hulking Hurl (Might —

@@ -41,6 +41,7 @@ OUT_OF_COMBAT.update({
     "T237": "Instantaneous Observation (out of combat)",
     "T238": "Ever Watchful (out of combat; the sim has no ambushes)",
     "T240": "Work the Crowd (out of combat)",
+    "T241": "Walking Library (out of combat)",
     "T095": "Placeholder's Tender Telekinesis", "T096": "Placeholder's Wizardly Witchlight",
     # Follower (T059) is out of combat, so its knacks are too. Squire and
     # Magical Adept would touch a fight, through a follower the sim doesn't
