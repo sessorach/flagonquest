@@ -175,7 +175,7 @@ Each Skill has a closely guarded core and some fuzzy edges (designer, 2026-11-15
 | Athletics | Calisthenics: climbing, jumping, swimming | Feats of raw strength are Might's |
 | Awareness | The physical senses: spotting what's hidden, searching, noticing an ambush you're walking into. It's important but has few Techniques tied to it, so it's worth giving it more to do where it fits (designer, 2026-11-26) | Vague hints of tracks at best |
 | Might | Raw strength: lifting, carrying, heavy gear, breaking down a door, a shoving match | |
-| Presence | You yourself being imposing or inspiring: intimidating, commanding | A speech to rally people can be argued; Performance does it for sure |
+| Presence | You yourself being imposing or inspiring, by your bearing, physical or otherwise. It's neutral: the menacing bully and the honestly inspiring hero are the same Skill (designer, 2026-12-01) | A speech to rally people can be argued; Performance does it for sure |
 | Resilience | Being tough by nature: poison, disease, exhaustion, hardship; Vital Defense | Meditation can train toughness, some overlap |
 | Insight | Reading motives and the sixth sense, noticing an ambush coming to you (jumped in a tavern); Reflex; Vigilant Defense | |
 | Masquerade | Being someone else: disguise, acting in character | Blending into a street crowd, if you have a disguise or a way to blend in; shared with Stealth |
@@ -200,6 +200,22 @@ Each Skill has a closely guarded core and some fuzzy edges (designer, 2026-11-15
 - **Survival and Streetwise shouldn't mirror each other** (designer, 2026-11-15). Same job in different places, but Survival reads the land and Streetwise reads people, so a Streetwise Technique shouldn't be a Survival one with the nouns changed. Ear to the Ground was first drafted as Wisdom of the Woods for cities and was rebuilt around asking around.
 - **The thinnest Skills are the ones to protect:** Persuasion has 1 Technique, Masquerade 4, Streetwise 5, Stealth 7, against Brawl's 42. New out-of-combat ideas should mostly land there.
 - **Rulebook wording brought into line 2026-11-15:** Athletics no longer says "raw strength", and Stealth names sleight of hand. Might's description still doesn't mention breaking or shoving things.
+
+
+### Personas by Skill
+
+Who buys a Skill's Techniques (designer, 2026-11-28 onward; see "Design a Technique for the player who'd buy it"). One broad card per persona beats several narrow ones; forced and opted-into challenges both get served.
+
+| Skill | Personas | Their cards so far |
+|---|---|---|
+| Craft | The party's maker; the rogue's disable-device side (with Stealth) | Campfire Forge → Craftsman Needs No Tools, Fine Division, Re-purpose Materials, Tune-Up, Scraptrops; Saboteur, Wax Impression, Hidden Compartment |
+| Awareness | The detective or scout; the sentinel who's never caught off guard | Instantaneous Observation; Ever Watchful |
+| Medicine | The physician (treats, diagnoses, reads a body) | Practiced Physician |
+| Performance | The bard who works a crowd | Work the Crowd |
+| Academics | The scholar who always seems to know | Walking Library, Gather the Evidence |
+| Persuasion | The con artist; the advocate/negotiator, the all-purpose core | Straight Face, Stall, Cover Story, The Long Con; the advocate is being drafted |
+| Presence | The intimidator; the inspiring hero (kept to a card or two outside a fight) | Cry of Victory, Follower |
+| Rapport | The charmer; the paladin's bonds (a prereq more than a home) | Favorite Face, I Know a Guy; Fast Friends drafted |
 
 ### Techniques and Styles
 

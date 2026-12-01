@@ -458,6 +458,10 @@ Only a handful of things Teleport today. The Teleport keyword now spells out tha
 
 Kept Artisanal Training as is for now (designer, 2026-11-28). When Backgrounds get reviewed, look at how Schools are bought too. Options floated: one School per 2 points in its Skill (no card; needs a School picker on the Skill grid and a conversion for old characters, and Profession has the same shape); untrained recipes at +3 Skill Total (simplest, but lets a Craft 6 character build a cart untrained); or one Artisanal Training copy covering two related Schools.
 
+## Paladin pass (2026-12-01)
+
+Rapport is meant to be shared with the paladin archetype, but none of the paladin-flavored cards use it: Lay On Hands asks Composure and Presence, Solemn Pact and Solemn Perseverance have no Rapport. Rapport only shows up as a secondary prereq on bond and leader cards (Follower, Forward!, Commander's Gambit, Wellspring, Telepathic Link, Thread Between Us). Look at how a paladin is built and where Rapport belongs.
+
 ## Acrobatics seeds (2026-11-23)
 
 From the Athletics brainstorm; the designer felt these suit Acrobatics:
