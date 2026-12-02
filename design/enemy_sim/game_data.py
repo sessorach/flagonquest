@@ -32,6 +32,9 @@ ARMOR_ITEMS = {"I127": "Medium", "I128": "Light", "I129": "Heavy"}
 NOT_MODELED_ITEMS = set()
 # Elemental-Forged Weaponry (party.py: the attacking weapon deals that
 # element's damage).
+# rulebook "Spending Experience": a Technique costs twice its Level
+# (three times until 2026-12-02).
+TECH_XP_PER_LEVEL = 2
 ELEMENTAL_FORGED = "I101"
 HEALING_POTION = "I043"
 

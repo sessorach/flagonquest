@@ -164,7 +164,7 @@ def xp_spent(build):
     """(Stats, Skills, Techniques) XP of a build."""
     st = sum(v * (v + 1) for v in map(int, build["statPoints"].values()))
     sk = sum(v * (v + 1) // 2 for v in map(int, build["skillPoints"].values()))
-    te = sum(3 * tech_level(t) for t in build["techniques"])
+    te = sum(game_data.TECH_XP_PER_LEVEL * tech_level(t) for t in build["techniques"])
     return st, sk, te
 
 

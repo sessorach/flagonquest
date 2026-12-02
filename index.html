@@ -562,15 +562,17 @@ function matchesLevel(t, fMin, fMax) {
   return t.level_min <= fMax && hi >= fMin;
 }
 
-// XP cost of a technique at a fixed level: level × 3.
+// XP cost of a technique at a fixed level: level × TECH_XP_PER_LEVEL.
+// (2 since 2026-12-02, was 3: caps one Technique at 10 XP.)
 // Returns null for drafts or range techniques (e.g. Lv 1–4) where we
 // don't know which level was purchased — callers that DO know (a
-// Feature-built technique's chosen level) compute level × 3 directly
+// Feature-built technique's chosen level) compute level × TECH_XP_PER_LEVEL directly
 // instead of calling this.
+const TECH_XP_PER_LEVEL = 2;
 function techXP(t) {
   if (t.level_min == null) return null;
   if (t.level_min !== t.level_max && t.level_max != null) return null;
-  return t.level_min * 3;
+  return t.level_min * TECH_XP_PER_LEVEL;
 }
 
 // Encode/decode build state for shareable URL hash. Only the technique
@@ -1398,7 +1400,7 @@ function diffHistory(a, b, look) {
   // Techniques: copies learned or dropped (several of one at once
   // collapse into "×N"), then Level and Feature changes on a copy kept.
   const levelOf = t => t.level ?? look.fixedLevel(t.id);
-  const costOf = t => (t.granted ? 0 : (levelOf(t) == null ? null : levelOf(t) * 3));
+  const costOf = t => (t.granted ? 0 : (levelOf(t) == null ? null : levelOf(t) * TECH_XP_PER_LEVEL));
   const grouped = new Map();
   const tally = (verb, t, sign) => {
     const lv = levelOf(t);
@@ -1417,7 +1419,7 @@ function diffHistory(a, b, look) {
     if (!was) return;
     const name = look.techName(t.id);
     if (was.level !== t.level && was.level != null && t.level != null) {
-      out.push({ text: `${name}: Level ${was.level} → ${t.level}`, xp: t.granted ? 0 : (t.level - was.level) * 3 });
+      out.push({ text: `${name}: Level ${was.level} → ${t.level}`, xp: t.granted ? 0 : (t.level - was.level) * TECH_XP_PER_LEVEL });
     }
     const ids = new Set([...Object.keys(was.picks), ...Object.keys(t.picks)]);
     const bits = [];
@@ -5835,7 +5837,7 @@ function BuildPanel({
             const isDistinct = t.free_text || needsLevelPicker(t);
             const repeatable = isRepeatable(t);
             const cfg        = needsLevelPicker(t) ? configs[uid] : null;
-            const xpEach     = cfg ? cfg.level * 3 : techXP(t);
+            const xpEach     = cfg ? cfg.level * TECH_XP_PER_LEVEL : techXP(t);
             const totalXP    = xpEach != null ? xpEach * count : null;
 
             let subtitle = null;
@@ -6639,7 +6641,7 @@ function App() {
   // range/draft technique we can't auto-price.
   function entryXP(e) {
     const cfg = configs[e.uid];
-    if (cfg && cfg.level != null) return cfg.level * 3;
+    if (cfg && cfg.level != null) return cfg.level * TECH_XP_PER_LEVEL;
     return techXP(e.tech);
   }
 

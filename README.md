@@ -13,9 +13,9 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
-### 2026-12-02 — Social scenes, simplified
+### 2026-12-02 — Social scenes simplified, and cheaper Techniques
 
-Social encounters are now plain Persuasion, Presence or Rapport checks toward a number of successes, with Pressure as the only extra rule; Statements, the special endings and Social Maneuver are gone, and its best ideas are being rebuilt as Techniques for specific kinds of characters.
+Social encounters are now plain Persuasion, Presence or Rapport checks toward a number of successes, with Pressure as the only extra rule, and Presence's combat Techniques picked up uses outside a fight. Techniques now cost 2 XP a Level instead of 3, so no single Technique ties up more than 10 XP; every Technique was re-Leveled to keep its price, and the biggest ones are being trimmed to fit.
 
 ### 2026-12-01 — Medicine, Performance and Academics
 

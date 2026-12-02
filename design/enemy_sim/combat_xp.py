@@ -45,8 +45,8 @@ def split(build, unmodeled=()):
     stat = sum(v * (v + 1) for v in map(int, build["statPoints"].values()))
     sk_c = sum(int(v) * (int(v) + 1) // 2 for k, v in build["skillPoints"].items() if k in skills)
     sk_o = sum(int(v) * (int(v) + 1) // 2 for k, v in build["skillPoints"].items() if k not in skills)
-    te_c = sum(3 * party.tech_level(t) for t in techs if in_fight(t["id"], unmodeled))
-    te_o = sum(3 * party.tech_level(t) for t in techs if not in_fight(t["id"], unmodeled))
+    te_c = sum(game_data.TECH_XP_PER_LEVEL * party.tech_level(t) for t in techs if in_fight(t["id"], unmodeled))
+    te_o = sum(game_data.TECH_XP_PER_LEVEL * party.tech_level(t) for t in techs if not in_fight(t["id"], unmodeled))
     return stat + sk_c + te_c, sk_o + te_o, skills
 
 

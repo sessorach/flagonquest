@@ -138,7 +138,7 @@
     "effects": "You may not own luxury items or keep more than 10 Gold. When you donate to a worthy cause, gain 1 XP per 7 Gold donated. Breaking the vow gives Bad Luck on Presence/Persuasion/Rapport flips and prevents donation XP until you atone by donating 30 Gold worth.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Composure 3",
+    "prereqs": "Composure 2",
     "relevant_skills": "Composure",
     "use_cards": null,
     "healing": null,
@@ -150,7 +150,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -158,7 +158,7 @@
           "Composure"
         ],
         "threshold": {
-          "base": 3
+          "base": 2
         }
       }
     ],
@@ -168,8 +168,8 @@
   {
     "id": "T005",
     "name": "Blindsight",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "By learning to effectively use echolocation, feel the motion of air against your skin, or simply honing and leveraging multiple senses to compensate for your sense of sight, you are capable of doing without it and navigating in total darkness.",
     "condition": null,
@@ -191,7 +191,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -209,8 +209,8 @@
   {
     "id": "T006",
     "name": "Blood-Powered Spirit",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, General Spell",
     "description": "Mastering the power within your own blood, you can draw it forth to power your spirit when your energy begins to wane.",
     "condition": null,
@@ -232,7 +232,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -250,8 +250,8 @@
   {
     "id": "T007",
     "name": "Bound Across Mountains",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Extensive practice in leaping and bounding over fences and across streams has trained you to the point where, with an explosive burst of effort, you can hurl yourself over truly vast obstacles.",
     "condition": null,
@@ -291,8 +291,8 @@
   {
     "id": "T008",
     "name": "Canopy Creeper",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Your limbs are strong and agile enough that you can traverse vertical distances as easily as you do horizontal ones.",
     "condition": null,
@@ -332,8 +332,8 @@
   {
     "id": "T009",
     "name": "Falling Tumble",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "With perfect balance you can easily turn the momentum from a fall into a nimble roll.",
     "condition": null,
@@ -355,7 +355,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -373,8 +373,8 @@
   {
     "id": "T010",
     "name": "Grim Resolve",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "When you get backed into a corner, you push yourself to your absolute limits to do what needs to be done.",
     "condition": null,
@@ -396,7 +396,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -423,8 +423,8 @@
   {
     "id": "T011",
     "name": "One Eye Behind You",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "It's not paranoia if you're actually being followed... and even if you're not, it's good to keep an eye out, just in case. At any rate, your twitchy hands and attention to detail prove your doubters wrong time and time again.",
     "condition": null,
@@ -446,7 +446,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -464,8 +464,8 @@
   {
     "id": "T012",
     "name": "Second Wind",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Even when you've been battered and bruised, you catch your breath and keep pushing forward towards victory.",
     "condition": null,
@@ -487,7 +487,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -506,8 +506,8 @@
   {
     "id": "T013",
     "name": "Solemn Pact",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "You have sworn a pact - a pledge of fealty to a mysterious entity of the Otherlands, or perhaps a simple dedication to a set of beliefs and ideals, guiding your life towards a more virtuous existence, or perhaps your patron grants you a measure of power in exchange for your service to their ends.",
     "condition": null,
@@ -529,7 +529,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -548,8 +548,8 @@
   {
     "id": "T014",
     "name": "Toughened Body",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Duplicate",
     "description": "Through physical prowess or sheer determination, you have trained your body to withstand more abuse than most.",
     "condition": null,
@@ -571,7 +571,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -590,8 +590,8 @@
   {
     "id": "T015",
     "name": "Trout Seeming",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "You were born to swim, taking to the water like a natural. Even in the midst of hectic combat you can effortlessly glide across a raging river.",
     "condition": null,
@@ -631,8 +631,8 @@
   {
     "id": "T016",
     "name": "Skin of Stone",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Encounter",
     "description": "You briefly strengthen your body, allowing your extremely sturdy physical form to take a tremendous assault with almost no harm.",
     "condition": null,
@@ -654,7 +654,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -672,8 +672,8 @@
   {
     "id": "T017",
     "name": "Solemn Perseverance",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "\"I am your loyal servant, my master. Failure is not an option; I live to do your bidding, and no mortal agents can stay my course. Lend me your power and I shall see your will executed upon this world.\"",
     "condition": null,
@@ -695,7 +695,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "technique",
@@ -718,8 +718,8 @@
   {
     "id": "T018",
     "name": "Strength from the Slain",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "Many barbarian tribes practice the ritual of eating the hearts of enemy warriors slain in combat. This is thought to grant one the courage and strength of their fallen enemies, and while many people deride the practice and uncivilized and inhuman you know there is value to it, whether to further a fierce reputation or out of simple pragmatism.",
     "condition": null,
@@ -741,7 +741,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -768,8 +768,8 @@
   {
     "id": "T019",
     "name": "Toughened Resolve",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Duplicate",
     "description": "Pushing yourself to your physical limits, when victory rests on a knife's edge you refuse to falter.",
     "condition": null,
@@ -791,7 +791,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -810,8 +810,8 @@
   {
     "id": "T020",
     "name": "Lay On Hands",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": null,
     "condition": null,
@@ -860,8 +860,8 @@
   {
     "id": "T021",
     "name": "Mind and Body Unbroken",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": null,
     "condition": null,
@@ -883,7 +883,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -903,8 +903,8 @@
   {
     "id": "T022",
     "name": "Solemn Covenant",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "\"As witnessed by the divine host, I solemnly pledge with all my heart -\r\n\r\nTo be kind: that I might love my fellow man thoroughly and completely, that I will stand before those in danger and defend them, that I shall show mercy and forgiveness to all men, even those with evil in their hearts.\r\n\r\nTo be strong: that the fires of conviction might burn bright within me, that I might fight for what I believe, that I can stay my hand and forgive an enemy, that I will hold firm and correct an ally's misdeed.\r\n\r\nTo be good: that I know this world is full of darkness, that all men including myself hold wickedness in their hearts, and that I might through my actions be a flame that burns brightly enough to hold evil at bay.\r\n\r\nI pledge my life to the cause. My arm is sworn to protect what is most important. Lend me your strength, and I will fight to my last breath to uphold my vow.\"",
     "condition": null,
@@ -926,7 +926,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "technique",
@@ -945,8 +945,8 @@
   {
     "id": "T023",
     "name": "Toughened Spirit",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Duplicate",
     "description": "Your resilience is legendary, a silhouette moving tirelessly through the fires of adversity and emerging unscathed.",
     "condition": null,
@@ -968,7 +968,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1432,7 +1432,7 @@
     "effects": "When using Masquerade to disguise your voice, you may instead make the flip as a Masquerade attack against the Vigilant Defense of all onlookers. Each target hit falls for the vocal disguise and believes it came from an object or space within twice [your Masquerade Skill Total] spaces. On a miss, target recognizes the inauthenticity but is unsure of its source.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Masquerade 2, Insight 1",
+    "prereqs": "Masquerade 1, Insight 1",
     "relevant_skills": "Masquerade, Insight",
     "use_cards": null,
     "healing": null,
@@ -1452,7 +1452,7 @@
           "Masquerade"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -1471,8 +1471,8 @@
   {
     "id": "T029",
     "name": "Air of Mystery",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "People find it hard to remember exactly who you were or what you were doing just a bit ago. Even when some enterprising soul figures out it's all an act, they still can't quite see past your illusions.",
     "condition": null,
@@ -1494,7 +1494,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1512,8 +1512,8 @@
   {
     "id": "T030",
     "name": "Animal Companion",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "\"This old girl? Found her hurt in the woods a few seasons back, nursed her back to health. Turns out she's pretty vicious in a scrap, and she's had my back ever since.\"\r\n\r\n\"You... tied a whiskey flask to your pet wolf?\"\r\n\r\n\"First off, she's not my 'pet'. Second... yeah, she picked up a couple of my bad habits. Nature o' the game.\"",
     "condition": null,
@@ -1535,7 +1535,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1589,8 +1589,8 @@
   {
     "id": "T032",
     "name": "Awaken Armament",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "The weapons and armor that you craft hold secrets and potential that you can unlock.",
     "condition": null,
@@ -1612,7 +1612,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1630,8 +1630,8 @@
   {
     "id": "T033",
     "name": "Hand of the Chirurgeon",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "With a great amount of practice and knowledge you have learned the fundamentals of medicine - how to keep most of a patient's blood on the right side of their body.",
     "condition": null,
@@ -1653,7 +1653,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1671,8 +1671,8 @@
   {
     "id": "T034",
     "name": "Legerdemain",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "As a practiced thief and tinkerer, you have trained in manual dexterity enough that you can bypass locks and swipe valuables easily and without a trace.",
     "condition": null,
@@ -1721,8 +1721,8 @@
   {
     "id": "T035",
     "name": "Mighty Mixologist",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Familiar with the principles and practical applications of your alchemical creations, you know how to maximize their effectiveness.",
     "condition": null,
@@ -1762,8 +1762,8 @@
   {
     "id": "T036",
     "name": "Patch Up",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "With a strong foundation of practical medicine, your tender care and efficient bandaging ensure that your traveling companions are kept in good shape.",
     "condition": null,
@@ -1785,7 +1785,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1803,8 +1803,8 @@
   {
     "id": "T037",
     "name": "Placeholder's Alacritous Adaptation",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "\"So it was that the arcanist Placeholder dealt a final, decisive strike to the Master of the School of the Fifth Dragon Fist, completing the trial that had been laid before her. The School's council gathered and summarily declared Placeholder worthy of learning the secret of the Fifth Dragon, the final chakra that completed one of Placeholder's great theses of power. With it unlocked, Placeholder had mastered the pathways which allowed him to freely manipulate energy between his corporeal being and his environment, forging a unified practice of the martial, arcane, and meditative arts.\r\n\r\nAnd the great wizard Placeholder, master of magicks, was said to know a hundred and one maneuvers, and could weave all manner of magicks; for every opponent placed in her way she employed a variety of spellcraft, bladecraft, or spirit-working seemingly designed to defeat that opponent in particular. Each of these was executed with the mastery of someone who had spent a lifetime perfecting it, cementing their position as the supreme master of the third sphere.\"\r\n\r\n- Arcanists of Myth and Legend, Vol. IV",
     "condition": null,
@@ -1826,7 +1826,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1853,8 +1853,8 @@
   {
     "id": "T038",
     "name": "Practical Necromancy",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Well-learned in practical applications of your magic, you have learned to do more than simply raise corpses and rip the life from beings. A multi-disciplinary approach gives you the ability to greatly modify skeletal materials, giving you tremendous flexibility in your craft. The added benefit of preparing them for animation also allows for a great deal of creativity in your day-to-day problem solving.",
     "condition": null,
@@ -1876,7 +1876,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1894,8 +1894,8 @@
   {
     "id": "T039",
     "name": "Quick Draw",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "You have an uncanny knack for both always having just what you need right at hand and having quick fingers readying your equipment.",
     "condition": null,
@@ -1917,7 +1917,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -1944,8 +1944,8 @@
   {
     "id": "T040",
     "name": "Re-purpose Materials",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "While many craftsmen can work with prepared materials you have a more pragmatic approach and are a deft hand at rendering finished products into serviceable materials for re-use.",
     "condition": null,
@@ -1987,8 +1987,8 @@
   {
     "id": "T041",
     "name": "Scrapcraft",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "You are in the habit of keeping a variety of half-completed spare parts in your pack, and in the practice of making common items from various odds and ends. After some time doing both of these, you can pull together anything from a sword to a lantern in a moment's notice.",
     "condition": null,
@@ -2010,7 +2010,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2028,8 +2028,8 @@
   {
     "id": "T042",
     "name": "Shadow's Path",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "A phantom in the shadows, the art of stealth comes so naturally to you that you can easily guide your allies while remaining hidden.",
     "condition": null,
@@ -2069,8 +2069,8 @@
   {
     "id": "T043",
     "name": "Street Runner",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "With a keen eye for the layout of alleys, tunnels, and bakeries, you know how to move through a city both unfettered and well-fed.",
     "condition": null,
@@ -2092,7 +2092,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": "Goblin Game",
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2110,8 +2110,8 @@
   {
     "id": "T044",
     "name": "Wisdom of the Woods",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "\"Tryin' to make the trek north to Rivera? That's a tricky one, after the rains this spring the roads aren't worn in the ground anymore up there, easy to get lost. Watch for broken branches, make sure you keep where you can see other people been passin' through. You're leavin' pretty late in the day too, you'll be at it part of the night at least, so make sure you got plenty of torches. What's that? No, your magic light-makin' won't help here, unless it's an actual fire it won't keep the wolves from gettin' curious enough to take a nibble at you. Oh, and make sure to pack some cinnamon too; that's not for the wolves or anything, you just want to keep your liver in good shape.\"",
     "condition": null,
@@ -2133,7 +2133,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2151,8 +2151,8 @@
   {
     "id": "T045",
     "name": "Analyze Stance",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "\"Based on how far down the handle he's holding his sword and the fact his left foot is forward but at a slight angle, he's likely a practitioner of the Descending Falcon style of swordplay. Keep your guard up and look for the downward slash; that's your opening to strike.\"",
     "condition": null,
@@ -2174,7 +2174,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2204,8 +2204,8 @@
   {
     "id": "T046",
     "name": "Artisan's Eye",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "Your discerning eye sees all when it comes to your craft. A moment's glance is enough to tell you exactly how an item was crafted and how it is designed to function.",
     "condition": null,
@@ -2227,7 +2227,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2256,8 +2256,8 @@
   {
     "id": "T047",
     "name": "Bespoke Masterpieces",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "While other artisans make impressive accessories and armaments, they're all cast from the same mold. Instead, yours take on unique shapes, infused with innovative qualities and powers as you bend them to match your vision.",
     "condition": null,
@@ -2279,7 +2279,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2297,8 +2297,8 @@
   {
     "id": "T048",
     "name": "Environmental Esoterica",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "\"How on earth did you find a sealed bottle of rum in the desert?\"\r\n\r\n\"Well you see, greenhorn, there's an old code that us travelers live by. If you're low on water, you don't want to be drinkin', 'cause that'll dry you out even more, right? So, in such a case, you're honor-bound to stash your fullest hooch under a rock, pay it forward-like, and if you do then the land'll shine on you and you'll find water soon.\"\r\n\r\n\"That doesn't make a bit of sense. Why not just… not drink the booze? And how does stuffing a glass bottle under a rock make you more likely to find a stream?\"\r\n\r\n\"If you're so smart, why'd I find the rum back there? And why, unless my eyes mistake me, do I spot a little oasis just over that dune?\"",
     "condition": null,
@@ -2320,7 +2320,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2338,8 +2338,8 @@
   {
     "id": "T049",
     "name": "Gather the Evidence",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "\"We're clearly missing something here. We've spoken to those townsfolk at the tavern, checked with a few merchants in the market, and no sign of... hold on a moment, those merchants had some runemetal athames. Judging from what that one woman said earlier, ever since goblins killed the mayor everyone's purses have been a bit light. In a town of this size, unless your economy is doing well you're not going to regularly stock runemetal, you'd go out of business... much less every merchant in town. They said that stock came in recently, too... why did they buy them? And from whom...?\"",
     "condition": null,
@@ -2361,7 +2361,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2379,8 +2379,8 @@
   {
     "id": "T050",
     "name": "Optimize Blood",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "By assessing the patient's pulse, bloodflow, and overall bodily state, you can determine how best to improve their short-term health and promote functions like clotting.",
     "condition": null,
@@ -2402,7 +2402,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2420,8 +2420,8 @@
   {
     "id": "T051",
     "name": "Preparation",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "The old saying goes \"an ounce of prevention is worth a pound of cure\", and likewise your boundless intellect and strategy frequently saves the day when you just so happen to have prepared the perfect solution to a problem.",
     "condition": null,
@@ -2443,7 +2443,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2461,8 +2461,8 @@
   {
     "id": "T052",
     "name": "Vanish",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "With a smoke bomb, great wave of a cloak, or some other obscuring act, you vanish from sight and disappear entirely from view.",
     "condition": null,
@@ -2502,8 +2502,8 @@
   {
     "id": "T053",
     "name": "Bottomless Bottles",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "Each week your fingers are stained a different color from different alchemical reagents. Each time one of your friends gets hurt, or needs a pick-me-up to help them finish writing an important letter, or wants a bottle of acid to clean something with, you have just the thing they need. As a resourceful and cunning mixologist, you always seem to have a little bit of something you can mix together.",
     "condition": null,
@@ -2563,8 +2563,8 @@
   {
     "id": "T054",
     "name": "One of Many Faces",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "You have mastered the art of infiltration and imitation. In a breath you can adjust your appearance slightly to blend into any crowd, and so complete is your immersion into the social fabric that you can influence others as the archetypal everyman.",
     "condition": "You are not being observed by anyone",
@@ -2604,8 +2604,8 @@
   {
     "id": "T055",
     "name": "Pressure Point Revitalization",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "Thanks to your almost encyclopedic knowledge of the human(oid) body, you can tell at a glance where someone's life force pools in their body. By delivering precise pressure to those areas, you can stoke their energy and use it to mend their wounds.",
     "condition": null,
@@ -2627,7 +2627,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2823,8 +2823,8 @@
   {
     "id": "T061",
     "name": "A Perfectly Good Explanation",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "\"You understand that taking anything without permission is thievery, and punishable by law, yes?\"\r\n\r\n\"This? I bought this.\"\r\n\r\n\"So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?\"\r\n\r\n\"Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time.\"",
     "condition": null,
@@ -2846,7 +2846,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2865,8 +2865,8 @@
   {
     "id": "T062",
     "name": "Cry of Victory",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "As you strike down an enemy you bellow out, shaking your foes to their bones and causing them to briefly hesitate.",
     "condition": null,
@@ -2906,8 +2906,8 @@
   {
     "id": "T063",
     "name": "Favorite Face",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Whether it's your good looks, winning smile, or overall pleasant demeanor, people always seem to view you in a better light than they might expect.",
     "condition": null,
@@ -2947,8 +2947,8 @@
   {
     "id": "T064",
     "name": "Heroic Inspiration",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "Invoking tales of great warriors, you wash away your comrades' worries and concern and push them to battle.",
     "condition": null,
@@ -2970,7 +2970,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2988,8 +2988,8 @@
   {
     "id": "T065",
     "name": "Rumormonger",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "You have a knack for gossip that borders on concerning, but which proves very useful whenever you need to gently fan the winds of a social situation.",
     "condition": null,
@@ -3029,8 +3029,8 @@
   {
     "id": "T066",
     "name": "Bolstering Refrain",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "Your words and songs uplift your allies, pushing away their weariness and straightening their backs to fight anew.",
     "condition": null,
@@ -3052,7 +3052,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3070,8 +3070,8 @@
   {
     "id": "T067",
     "name": "Exert Pressure",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Encounter",
     "description": "Standing strong, looming over your foes in combat, your presence in a pitched melee is impossible to ignore.",
     "condition": null,
@@ -3111,8 +3111,8 @@
   {
     "id": "T068",
     "name": "Dominate Mind",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Social, Theurgy Spell, Encounter, Subtle",
     "description": "A seemingly innocuous argument or remark serves as the vehicle for a powerful enchantment. The more you convince them, the more your enchantment warps their perception of everything you say, giving you incredibly powerful yet short-lived control over them.",
     "condition": null,
@@ -3161,8 +3161,8 @@
   {
     "id": "T069",
     "name": "Raise Spirits",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "No one person can do everything, but if you believe in your friends then you can accomplish anything.",
     "condition": null,
@@ -3184,7 +3184,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3211,8 +3211,8 @@
   {
     "id": "T070",
     "name": "Rally to Victory",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": null,
     "description": "In every great war story, when the battle is grim and the army is on the brink of defeat a hero will rise above the masses and inspire them to victory. When your friends are struggling against a great foe you appear as something out of a storybook, the great hero who pushes his companions to greatness.",
     "condition": null,
@@ -3234,7 +3234,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3375,7 +3375,7 @@
     "effects": "You may change how you wield a close-range weapon (0 AP, like drawing/sheathing). Wielding a one-handed weapon with two hands makes it two-handed (+1 damage). Wielding a two-handed weapon one-handed makes it one-handed (-1 damage).",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Might 2, Academics 1",
+    "prereqs": "Might 1, Academics 1",
     "relevant_skills": "Might, Academics",
     "use_cards": null,
     "healing": null,
@@ -3387,7 +3387,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3395,7 +3395,7 @@
           "Might"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -3466,7 +3466,7 @@
     "effects": "Make an Opportunity Attack against the target.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Academics 2, (Sorcery or Theurgy) 1",
+    "prereqs": "Academics 1, (Sorcery or Theurgy) 1",
     "relevant_skills": "Academics, Sorcery, Theurgy",
     "use_cards": null,
     "healing": null,
@@ -3478,7 +3478,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3486,7 +3486,7 @@
           "Academics"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -3548,8 +3548,8 @@
   {
     "id": "T077",
     "name": "Blinkstep",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial, Encounter",
     "description": "With a quick, fluid motion you dance around your enemies.",
     "condition": null,
@@ -3571,7 +3571,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3589,8 +3589,8 @@
   {
     "id": "T078",
     "name": "Perfect Strike",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial",
     "description": null,
     "condition": null,
@@ -3612,7 +3612,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3633,8 +3633,8 @@
   {
     "id": "T079",
     "name": "Cloak and Dagger",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Martial",
     "description": "\"Lord Radcliffe! How did you manage to convince the boss of that criminal gang to stop interfering in our trade routes?\"\r\n\r\n\"Well you see, my dear chamberlain, I agreed to meet the lady in her favorite ale house, and when I sat down at the table I projected an aura of firm confidence, never broke eye contact, and greeted her with a cordial yet strong voice. Then, when she was too busy trying to take the measure of my character, I stabbed her in the heart, arranged her cloak so it looked like she was simply napping on the table, and casually strolled out of the establishment.\"",
     "condition": null,
@@ -3715,8 +3715,8 @@
   {
     "id": "T081",
     "name": "Bear School - Boulder Toss",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial, Encounter",
     "description": null,
     "condition": "Your hands are empty",
@@ -3738,7 +3738,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3765,8 +3765,8 @@
   {
     "id": "T082",
     "name": "Great Old Oak School - Willow Springs Back",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline",
     "description": "\"It is told that, in the age before history, the ancient master Kodai was the first to temper the energy of the body. The tale is told across many villages, and few details are solidly known, save that Kodai's clan was a modest and self-reliant one pitted in war against a larger enemy clan. Kodai fasted and meditated in the harsh wilderness for many nights, and upon returning taught the secret to all the clan's warriors. With the overwhelming power of their greatest techniques, the clan fought off their enemy and lived in harmony into the mists of history.\"\r\n\r\n- Arcanists of Myth and Legend, Vol. I",
     "condition": null,
@@ -3788,7 +3788,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3806,8 +3806,8 @@
   {
     "id": "T083",
     "name": "Demon School - Sickness Takes the Flock",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Martial, Encounter",
     "description": "A corruption of traditional hand-to-hand ki maneuvers, you twist your victim's spirit and desecrate their life force.",
     "condition": null,
@@ -3829,7 +3829,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3856,8 +3856,8 @@
   {
     "id": "T084",
     "name": "Great Old Oak School - Oak Sheds Its Leaves",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline",
     "description": "Fighting styles and magics that induce weakness in the body frequently rely on exploiting simple yet effective pressure points. For a master of bodily energy, revitalizing these points immediately restores function and pushes the body onward.",
     "condition": null,
@@ -3879,7 +3879,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3897,8 +3897,8 @@
   {
     "id": "T085",
     "name": "Pranic Nourishment",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline",
     "description": "You can tune your body into the metaphysical weave of your surroundings, sustaining yourself off of the energy of the world around you in addition to that which exists within all matter. A small bite of food or sip of water is all you need to sustain yourself.",
     "condition": null,
@@ -3920,7 +3920,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": "Goblin Game",
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3938,8 +3938,8 @@
   {
     "id": "T086",
     "name": "Great Old Oak School - Bark Turns the Blade",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Encounter",
     "description": "As an attack weaves its way past your guard, you concentrate your energy into your skin to deflect the force of the blow.",
     "condition": null,
@@ -3961,7 +3961,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3979,8 +3979,8 @@
   {
     "id": "T087",
     "name": "Shugen School - Water Fills the Empty Vessel",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Encounter",
     "description": "Just as water rushes to fill an empty vessel, by regulating the flow of your ki you can pull your physical being through space to another's, and potentially pull them to where you were.",
     "condition": null,
@@ -4002,7 +4002,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4020,8 +4020,8 @@
   {
     "id": "T088",
     "name": "Snake School - Heelbiter",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial, Encounter",
     "description": "When an enemy tries to disengage from combat you creep around them and trip up their movement, steadily constricting them.",
     "condition": "Your hands are empty, and you are unarmored",
@@ -4043,7 +4043,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4070,8 +4070,8 @@
   {
     "id": "T089",
     "name": "Snake School - Slithering Hands",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Martial, Encounter",
     "description": "\"One of the most historically esteemed practitioners of the martial tradition of the Snake, Master Raha, is said to have been imprisoned by a local warring nation when he was a young man. Though he was strong in the art of the Snake, he was not a Master then, and he toiled in labor camps for long years under their oppressive regime. Every night and morning he meditated, looking for guidance and a way to free himself and others. One day his consciousness flowed outward into the manacles and chains that kept him hobbled, and he understood all tools and weapons as an extension of the bodies of others, and therefore their spirits. He broke his chains and defeated the guards, fighting with the chains they had placed on him as well as turning their own weapons against each other. After he freed the camp and returned to his monastery he taught of what he had learned, and the art of the Snake flourished for his wisdom.\"",
     "condition": "Your hands are empty, and you are unarmored",
@@ -4093,7 +4093,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4120,8 +4120,8 @@
   {
     "id": "T090",
     "name": "Corrupted Blood",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline",
     "description": "One belief that many civilizations across the land share is that, for a variety of reasons, they consider blood to be important, even sacred. Some monks take this importance and train it to the point of blasphemy, focusing the impurities of their blood into a venom that violently disquiets the balance of others.",
     "condition": null,
@@ -4170,8 +4170,8 @@
   {
     "id": "T091",
     "name": "Shugen School - Dawn Wind Bends the Grass",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Encounter",
     "description": "Drawing your breath down to your center and letting it go all at once, you send a wave of bright ki rolling out from your palms. Those caught in it feel their limbs grow heavy, as though wading against a current.",
     "condition": null,
@@ -4193,7 +4193,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4211,8 +4211,8 @@
   {
     "id": "T092",
     "name": "Snake School - Turn the Tables",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Martial, Encounter",
     "description": "With a certain limb-lock you can twist a creature you are grappling in the way of oncoming blows, allowing you to deflect some attacks by using your victim as a human(oid) shield.",
     "condition": "Your hands are empty, and you are unarmored",
@@ -4234,7 +4234,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4261,8 +4261,8 @@
   {
     "id": "T093",
     "name": "Great Old Oak School - Sap Seals the Wound",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline",
     "description": "A wounded tree doesn't heal the way flesh does. It seals the cut with sap and grows slowly over it, season after season. Settling your breath into that same patient rhythm, you let your body close its wounds a little at a time.",
     "condition": null,
@@ -4284,7 +4284,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4313,7 +4313,7 @@
     "effects": "Conjure up to X weapons, armor, or ammunition of a type you choose. Functions as regular equipment; lasts until dismissed. You may have no more than X conjured (X = times you know this Spell). When declaring an attack, you may cast this as part of that action (0 extra AP) to conjure a weapon for that attack only.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Sorcery or Theurgy) 2, Craft 1",
+    "prereqs": "(Sorcery or Theurgy) 1, Craft 1",
     "relevant_skills": "Sorcery, Theurgy, Craft",
     "use_cards": null,
     "healing": null,
@@ -4325,7 +4325,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4334,7 +4334,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -4364,7 +4364,7 @@
     "effects": "Conjure a magical force to move the target object(s), allowing manipulation up to [your Sorcery or Theurgy Skill Total] meters. Complex use costs 1 extra AP and requires relevant Skill flips. May not be used to attack. If you stop casting or spend a turn without casting, objects fall.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Sorcery or Theurgy) 2, Might 1",
+    "prereqs": "(Sorcery or Theurgy) 1, Might 1",
     "relevant_skills": "Sorcery, Theurgy, Might",
     "use_cards": null,
     "healing": null,
@@ -4376,7 +4376,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4385,7 +4385,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -4415,7 +4415,7 @@
     "effects": "Create a flame that fits in your empty hand, casting up to torchlight in any color you choose. Gently warm to your touch; affects others as a normal flame. Lasts until you use the hand, lose consciousness, or dismiss it. You may make it ethereal (only you see it) at will; spend 1 AP to toggle.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Sorcery or Theurgy) 2, Awareness 1",
+    "prereqs": "(Sorcery or Theurgy) 1, Awareness 1",
     "relevant_skills": "Sorcery, Theurgy, Awareness",
     "use_cards": null,
     "healing": null,
@@ -4427,7 +4427,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4436,7 +4436,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -4497,8 +4497,8 @@
   {
     "id": "T098",
     "name": "Raise Corpse",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "The cornerstone of popular necromancy and a timeless classic, this spell binds magical power into a dead body to animate it under your command.",
     "condition": null,
@@ -4520,7 +4520,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4548,8 +4548,8 @@
   {
     "id": "T099",
     "name": "Ritual Magic",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "An ancient practice from times of less refined spellcasting, certain magical techniques allow multiple casters to pool their energies to empower a single ritual.",
     "condition": null,
@@ -4571,7 +4571,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4600,8 +4600,8 @@
   {
     "id": "T100",
     "name": "Spellblade",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial",
     "description": "Your practice with both sorcery and martial combat has given you the ability to seamlessly integrate magic with your swordplay, archery, or fighting style of choice, mixing magical power in with your weapon strikes.",
     "condition": null,
@@ -4623,7 +4623,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4653,8 +4653,8 @@
   {
     "id": "T101",
     "name": "Summon Slime",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "You meld residual matter with ambient spiritual or elemental energies, creating a mindless animated blob you can guide with your magic.",
     "condition": null,
@@ -4676,7 +4676,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4704,8 +4704,8 @@
   {
     "id": "T102",
     "name": "Telepathic Link",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Duplicate",
     "description": "\"What does this weird spell do again?\"\r\n\r\n\"As was explained in the mission briefing, this will allow our entire team to maintain telepathic communication even across the entire-\"\r\n\r\n\"Woah woah woah, listen we've worked together for a while now but I don't want no witch reading my mind.\"\r\n\r\n\"...if I were to explain the difference between psychic refraction and infiltration to you, in the medium of arcane transmission, would it mean a thing to you?\"\r\n\r\n\"Nope.\"\r\n\r\n\"Okay, well, all you need to know is that it's more like having two cans with a string tied between them and yelling into it, except there are 6 cans and we each have one, and if you don't pick one up you're not getting paid. Just don't stuff the can into the place in your mind where you keep memories of your first kiss, and we'll all be better for it.\"",
     "condition": null,
@@ -4727,7 +4727,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4755,8 +4755,8 @@
   {
     "id": "T103",
     "name": "Summon Earthen Golem",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Encounter",
     "description": "You cause the earth itself to form a golem and fight by your side.",
     "condition": null,
@@ -4778,7 +4778,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4974,7 +4974,7 @@
     "effects": "Make a Theurgy spell attack against the Dodge Defense of each target. Each target hit is Pushed back [twice your Mind] + [Spades] meters.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Theurgy 2, Survival 1",
+    "prereqs": "Theurgy 1, Survival 1",
     "relevant_skills": "Theurgy, Survival",
     "use_cards": null,
     "healing": null,
@@ -4986,7 +4986,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -4994,7 +4994,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -5013,8 +5013,8 @@
   {
     "id": "T108",
     "name": "Beast Venom",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": null,
     "condition": null,
@@ -5063,8 +5063,8 @@
   {
     "id": "T109",
     "name": "Land's Bounty",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": "A staple of druids living in small towns and communes (which is a lot of them), this simple incantation allows a druid to stoke the energy of the land and cause it to bear fruit and other foods in a heartbeat. Constant use of this spell can cause harm to the land, however it does have other uses. In a pinch, this bog down your enemies in thick clumps of underbrush and shrubs, making them easy prey for you and your allies.",
     "condition": null,
@@ -5086,7 +5086,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": "Goblin Game",
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5113,8 +5113,8 @@
   {
     "id": "T110",
     "name": "Lifeline",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": "Extending your life force out to encompass a friend, you protect them from harm while taking the brunt of any attacks made against them.",
     "condition": null,
@@ -5136,7 +5136,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5154,8 +5154,8 @@
   {
     "id": "T111",
     "name": "Reckoning",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": null,
     "condition": null,
@@ -5177,7 +5177,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5195,8 +5195,8 @@
   {
     "id": "T112",
     "name": "Sculpt Stone",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": "You manipulate and shape the earth around you, allowing you to quickly break the earth to create barriers - or tear them down. Given time, however, you can work stone and dirt into sturdy walls and other formations with nothing other than your magic, equal to the labor of a dozen people.",
     "condition": null,
@@ -5218,7 +5218,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5245,8 +5245,8 @@
   {
     "id": "T113",
     "name": "Spectral Spiderwebs",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": null,
     "condition": null,
@@ -5268,7 +5268,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5295,8 +5295,8 @@
   {
     "id": "T114",
     "name": "Summon Spectre",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": "You summon a low-level shade, either bringing one from the Otherlands or forming one from ambient shadow energy. It aids you in combat, attempting to claw the life from your enemies.",
     "condition": null,
@@ -5318,7 +5318,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5345,8 +5345,8 @@
   {
     "id": "T115",
     "name": "Weatherworking",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Theurgy Spell, Encounter",
     "description": "Speaking to the earth, wind, and sky, you can wield the power of the weather itself, bringing rain to a parched land or even calming a raging storm.",
     "condition": null,
@@ -5368,7 +5368,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5395,8 +5395,8 @@
   {
     "id": "T116",
     "name": "Cloak of Awe",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Theurgy Spell, Encounter",
     "description": "Laying a mantle of flaring light over an ally, you stagger and shake enemies, driving them away from your friends.",
     "condition": null,
@@ -5418,7 +5418,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5436,8 +5436,8 @@
   {
     "id": "T117",
     "name": "Cloak of Command",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Theurgy Spell, Encounter",
     "description": "Wrapping an ally with bands of compelling power, you draw your enemies' attention away from others and towards them instead.",
     "condition": null,
@@ -5459,7 +5459,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5477,8 +5477,8 @@
   {
     "id": "T118",
     "name": "Earthquake",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Theurgy Spell, Encounter",
     "description": "Reaching into the depths of the earth with your power, you agitate the ground into a state of turmoil and uproar, quaking powerfully in a concentrated area and bringing anything on the surface crashing down.",
     "condition": null,
@@ -5500,7 +5500,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5687,7 +5687,7 @@
     "effects": "Cast a Sorcery Spell against the target. The Spell cannot take more than 2 AP to cast.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Sorcery 2, Insight 2",
+    "prereqs": "Sorcery 1, Insight 1",
     "relevant_skills": "Sorcery, Insight",
     "use_cards": null,
     "healing": null,
@@ -5699,7 +5699,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5707,7 +5707,7 @@
           "Sorcery"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -5716,7 +5716,7 @@
           "Insight"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       }
     ],
@@ -5726,8 +5726,8 @@
   {
     "id": "T123",
     "name": "Wall of Shadows",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Sorcery Spell, Encounter",
     "description": "You conjure a wave of swirling, opaque shadow to obscure an area from sight.",
     "condition": null,
@@ -5749,7 +5749,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5776,8 +5776,8 @@
   {
     "id": "T124",
     "name": "Warmage's Reserves",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Sorcery Spell",
     "description": "At the Warmage's Garrison in the cosmopolitan City of Five Ports, multidisciplinary study of elemental magic has led to impressive advancements. The first and most important of these, now a requirement for any graduate warmage, teaches an elementalist to develop a deep well of magical resources and flexibility.",
     "condition": null,
@@ -5799,7 +5799,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5826,8 +5826,8 @@
   {
     "id": "T125",
     "name": "Summon Elemental Warrior",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Sorcery Spell, Encounter",
     "description": "Twisting elemental magic into solid form, you bring an elemental into being - a creature of energy and magic that you can command to destroy your enemies.",
     "condition": null,
@@ -5849,7 +5849,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5867,8 +5867,8 @@
   {
     "id": "T126",
     "name": "Wall of Ice",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Sorcery Spell, Encounter",
     "description": "With a wave of your arms you raise a cliff of solid ice, splitting a skirmish in two, or boxing in an unfortunate enemy.",
     "condition": null,
@@ -5890,7 +5890,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5908,8 +5908,8 @@
   {
     "id": "T127",
     "name": "Wall of Fire",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Sorcery Spell, Encounter",
     "description": "You conjure a curtain of burning fire, threatening to incinerate anyone who passes through it.",
     "condition": null,
@@ -5931,7 +5931,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5949,8 +5949,8 @@
   {
     "id": "T128",
     "name": "Lawman's Hand",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "With some basic anatomic knowledge you know how to reliably incapacitate a foe instead of killing them, hopefully (for them) to stand trial in a formal legal process rather than for more nefarious purposes.",
     "condition": null,
@@ -5972,7 +5972,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -5990,8 +5990,8 @@
   {
     "id": "T129",
     "name": "Disciple of the Flowing Hand",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Thanks to your unarmored training, you easily flow like water around your weighed-down opponents.",
     "condition": "You are not wearing armor",
@@ -6013,7 +6013,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6032,8 +6032,8 @@
   {
     "id": "T130",
     "name": "Furious Rage",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "You keep your bloodrage on a short leash, and at a moment's notice you can let loose and become a fearsome but reckless warrior.",
     "condition": null,
@@ -6055,7 +6055,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6082,8 +6082,8 @@
   {
     "id": "T131",
     "name": "Hand of Chaos",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Allowing your hand to be guided by the subtle winds of fate, your fighting sometimes turns up surprising results.",
     "condition": null,
@@ -6105,7 +6105,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6123,8 +6123,8 @@
   {
     "id": "T132",
     "name": "Indomitable Phalanx",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "With a wide guard and intense focus, you can account for attacks from an entire squad of soldiers.",
     "condition": null,
@@ -6146,7 +6146,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6174,8 +6174,8 @@
   {
     "id": "T133",
     "name": "Placeholder's Lengthy Ley-weaving",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "\"...and so, as the story goes, the mighty Placeholder was so in-tune with the flow of magic that he could grasp the very lines of power that lie within the earth, controlling his spells through them as one does a marionette.\"",
     "condition": null,
@@ -6197,7 +6197,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6217,8 +6217,8 @@
   {
     "id": "T134",
     "name": "Lion School - Eternal Riposte",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "\"Our pirates boarded the ship to find the crew hiding belowdecks, and a single woman standing before us. She drew a solitary blade, a real modest affair, and simply said 'I always follow when dancing'. We thought she was trying to throw us so we just surrounded her and charged with our weapons, but she swept aside each attack and every poor bastard that took a swing at her got cut in return. By the end of it she was standing perfectly still, and we looked like we had all fallen into a pile of razors.\"",
     "condition": "You are wielding a non-shield weapon in one hand, and the other is empty",
@@ -6240,7 +6240,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6268,8 +6268,8 @@
   {
     "id": "T135",
     "name": "Shugen School - Spirit Hands",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "A fundamental practice of the spiritual arts, you actively circulate your energy throughout your body to deliver powerful blows backed by spiritual power.",
     "condition": "Your hands are empty",
@@ -6291,7 +6291,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6318,8 +6318,8 @@
   {
     "id": "T136",
     "name": "Tiger School - Storm of Blades",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "As a fighter perfects the art of two-weapon fighting, their style takes on a certain beauty. Every step carries one attack into another, blades dance about in a mesmerizing rhythm, and anyone who stands still to watch is sure to be cut to ribbons.",
     "condition": "You are wielding two non-shield weapons",
@@ -6341,7 +6341,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6454,8 +6454,8 @@
   {
     "id": "T139",
     "name": "Inexhaustible Guardian",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "As a pillar of courage and resilience on the battlefield, you never tire or falter under duress.",
     "condition": null,
@@ -6477,7 +6477,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6505,8 +6505,8 @@
   {
     "id": "T140",
     "name": "Overchanneling",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Many styles of warmage training focus on overwhelming power and raw eldritch offense over all else, and each of those that do have built their practices with this Style as a foundation. With a series of motions that leverage your entire body to gather magical energy and intricate double-handed gestures to keep control over it, you wring every last measure of potency from your incantations.",
     "condition": null,
@@ -6528,7 +6528,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6588,8 +6588,8 @@
   {
     "id": "T142",
     "name": "Gorger",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Glurk looked on, vaguely impressed, as his companion gobbled down an entire wolf’s remains, but what happened after truly amazed him. A bear arrived, drawn to the scent of meat, and surely would have caught a Goblin with an overstuffed belly. Instead, he bolted past Glurk as fast as a Goblin could scurry.",
     "condition": null,
@@ -6611,7 +6611,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Goblin Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6633,8 +6633,8 @@
   {
     "id": "T143",
     "name": "Street Runner",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "With a keen eye for the layout of alleys, tunnels, and bakeries, you know how to move through a city both unfettered and well-fed.",
     "condition": null,
@@ -6656,7 +6656,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Goblin Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6726,7 +6726,7 @@
     "effects": "Make an Unarmed weapon attack with Good Luck against the target's Dodge or Parry Defense. If it hits, you grapple the target, as the Grapple maneuver.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Brawl 2, Insight 1",
+    "prereqs": "Brawl 1, Insight 1",
     "relevant_skills": "Brawl, Insight",
     "use_cards": null,
     "healing": null,
@@ -6738,7 +6738,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6746,7 +6746,7 @@
           "Brawl"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -6765,8 +6765,8 @@
   {
     "id": "T146",
     "name": "Snake School - Chainbreaker",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial, Encounter",
     "description": null,
     "condition": "Your hands are empty, and you are unarmored",
@@ -6788,7 +6788,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6815,8 +6815,8 @@
   {
     "id": "T147",
     "name": "Bear School - Shattering Slam",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Martial, Encounter",
     "description": "Throwing the weight of your entire body into some poor soul, you slam into them with enough force to rattle their bones.",
     "condition": "Your hands are empty",
@@ -6838,7 +6838,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6865,8 +6865,8 @@
   {
     "id": "T148",
     "name": "Bear School - Swatting Paw",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Martial, Encounter",
     "description": "While lesser men hide behind armor and swing bits of metal at you, with the might of a bear you brush aside their puny attacks.",
     "condition": "Your hands are empty",
@@ -6888,7 +6888,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6915,8 +6915,8 @@
   {
     "id": "T149",
     "name": "Bear School - The Grizzly Awakens",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Martial, Encounter",
     "description": "With true mastery over the Bear school, you shatter the earth with the force of several bears and send a shockwave forward to violently destroy all in its path.",
     "condition": "Your hands are empty",
@@ -6938,7 +6938,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -6965,8 +6965,8 @@
   {
     "id": "T150",
     "name": "Demon School - Ripjaw Gambit",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Martial, Encounter",
     "description": "By tearing loose your own spirit's energy to fuel your attacks, you devastate your victim at a cost to yourself.",
     "condition": null,
@@ -6988,7 +6988,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7015,8 +7015,8 @@
   {
     "id": "T151",
     "name": "Demon School - Shepherd Opens the Gate",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Martial, Encounter",
     "description": "A corruption of traditional hand-to-hand ki maneuvers, by twisting your body's energy before unleashing it on your victim you pollute their vitality and sap the strength from their limbs.",
     "condition": null,
@@ -7038,7 +7038,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7065,8 +7065,8 @@
   {
     "id": "T152",
     "name": "Demon School - Circling Vulture",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline, Martial, Encounter",
     "description": "Abasi the Devil was known as a master of shadow magicks, but not commonly credited as a pioneer of the Demon school of supernatural arts. Unlike his contemporaries, however, he studied not in a monastery but instead from the corpses of hundreds of foes, torturing each to their last breath as he ripped their life from them. In doing so he perfected one of the zenith practices of the form, his so-called Wasting Claw that renders its victim so broken that many monks refuse to acknowledge it as a meditative practice at all, referring to it simply as base and terrible necromancy. The school later concealed his wisdom under a different name, but all Demon students know the circling vulture is no less dangerous than Abasi himself.",
     "condition": null,
@@ -7088,7 +7088,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7115,8 +7115,8 @@
   {
     "id": "T153",
     "name": "Shugen School - Swallow Skims the Water",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Martial, Encounter",
     "description": "Grasping the ephemeral threads of energy that flow around another's spirit you pull yourself towards them, seeming to flash and blink through the air as you do so.",
     "condition": null,
@@ -7138,7 +7138,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7165,8 +7165,8 @@
   {
     "id": "T154",
     "name": "Shugen School - Hand Rings the Bell",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Martial, Encounter",
     "description": "By striking a target's chakras with your ki you can disrupt the flow of their energy, interrupting their focus.",
     "condition": null,
@@ -7188,7 +7188,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7215,8 +7215,8 @@
   {
     "id": "T155",
     "name": "Shugen School - Tide Rolls Back the Shore",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Martial, Encounter",
     "description": "A cornerstone of the Shugen school, you strike your opponent with a burst of your energy to overwhelm their senses and render them defenseless.",
     "condition": null,
@@ -7238,7 +7238,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7265,8 +7265,8 @@
   {
     "id": "T156",
     "name": "Shugen School - Lantern Gutters in the Wind",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline, Martial, Encounter",
     "description": "A mark of true mastery, you focus a great weight of energy into your fists and aim for your foe's spiritual center, striking their metaphysical self instead of their physical body.",
     "condition": null,
@@ -7288,7 +7288,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7315,8 +7315,8 @@
   {
     "id": "T157",
     "name": "Shugen School - Great Wind Scatters the Leaves",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline, Encounter",
     "description": "Letting your energy burst from your body in a howling gale, you sweep your foes aside like autumn leaves while leaving your allies untouched.",
     "condition": null,
@@ -7338,7 +7338,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7397,8 +7397,8 @@
   {
     "id": "T159",
     "name": "Demon School - Thief Empties the Vessel",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Encounter",
     "description": "Shugen teaches that ki flows like water to fill an empty vessel. The Demon school noticed the flow runs both ways, and that a full vessel is easier to drink from.",
     "condition": null,
@@ -7420,7 +7420,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7438,8 +7438,8 @@
   {
     "id": "T160",
     "name": "Demon School - Dusk Wind Withers the Grass",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Encounter",
     "description": "Where the Shugen breath rolls out like a warm dawn wind, the Demon school exhales something older and colder. Grass bends to the one and does not rise from the other.",
     "condition": null,
@@ -7461,7 +7461,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7479,8 +7479,8 @@
   {
     "id": "T161",
     "name": "Demon School - Bell Tolls a Dirge",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Encounter",
     "description": "The Shugen strike rings a clear bell in the mind. The Demon school learned to crack it, and a cracked bell never rings true again.",
     "condition": null,
@@ -7502,7 +7502,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7520,8 +7520,8 @@
   {
     "id": "T162",
     "name": "Demon School - Fawn Left to the Wolves",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline, Encounter",
     "description": "Forming your energy into a torrent of barbs and unleashing them upon an enemy, you shred their ki and cause their life force to drain from them.",
     "condition": null,
@@ -7543,7 +7543,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7561,8 +7561,8 @@
   {
     "id": "T163",
     "name": "Great Old Oak School - Tree Withstands the Storm",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Martial, Encounter",
     "description": "The ancient school of hand-to-hand combat teaches one to stand strong, resist all that comes at you, then defeat your enemies once they are worn down.",
     "condition": null,
@@ -7584,7 +7584,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7611,8 +7611,8 @@
   {
     "id": "T164",
     "name": "Great Old Oak School - Oak Draws the Lightning",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Martial, Encounter",
     "description": "An ancient martial form that was the original cornerstone of the school, it is said to have been learned by a master who studied the energy of a great oak tree for an entire moon cycle. He taught his students to suffuse their bodies in power as they fought, dramatically improving their endurance.",
     "condition": null,
@@ -7634,7 +7634,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7661,8 +7661,8 @@
   {
     "id": "T165",
     "name": "Great Old Oak School - Old Growth Digs Deep",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Discipline, Martial, Encounter",
     "description": "The oldest oaks have weathered a thousand storms by reaching down, not up. Settling your stance and your breath into the earth, you let what your enemies have done to you drain away, and give it back to them.",
     "condition": null,
@@ -7684,7 +7684,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7711,8 +7711,8 @@
   {
     "id": "T166",
     "name": "Great Old Oak School - Seasons Pass the Forest",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Martial, Encounter",
     "description": "A forest has seen a thousand summers burn and a thousand winters freeze, and it is still standing. Steadying your breath like the slow turn of the year, you let the fire and frost of a sorcerer's spell wash over you and pass.",
     "condition": null,
@@ -7734,7 +7734,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7761,8 +7761,8 @@
   {
     "id": "T167",
     "name": "Shugen School - Gaze of Pale Moonlight",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Discipline, Encounter",
     "description": "Engaging your foe in a battle of wills, you meet their eyes with a stillness as cold and pale as moonlight. Their nerve falters, and their hands with it.",
     "condition": null,
@@ -7784,7 +7784,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7802,8 +7802,8 @@
   {
     "id": "T168",
     "name": "Shugen School - Arrow Finds Only Mist",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Encounter",
     "description": "By attuning your energies to those of the world around you, you can seemingly step through thin air as a volley of arrows fills the place you were standing just a moment ago.",
     "condition": null,
@@ -7825,7 +7825,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7843,8 +7843,8 @@
   {
     "id": "T169",
     "name": "Demon School - Blood Answers Blood",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline, Encounter",
     "description": "When an opponent draws your blood, you send your energy through it and turn it against them, opening wounds of their own to match yours.",
     "condition": null,
@@ -7866,7 +7866,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7884,8 +7884,8 @@
   {
     "id": "T170",
     "name": "Warpath",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Style",
     "description": "Once you've committed to the charge, nothing turns you aside. Every foe that falls only feeds the fury, and the ones still standing start looking for a way out.",
     "condition": null,
@@ -7907,7 +7907,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7934,8 +7934,8 @@
   {
     "id": "T171",
     "name": "Tiger School - Rending Claws",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "A tiger doesn't need one perfect blow. With a blade in each hand you keep cutting at the same guard from both sides until it gives way.",
     "condition": "You are wielding two non-shield weapons",
@@ -7957,7 +7957,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -7986,8 +7986,8 @@
   {
     "id": "T172",
     "name": "Demon School - Hands of Defilement",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "The Demon school's answer to Spirit Hands: the same circulation of energy through the body, turned rotten. Whatever your fists touch, the shadow follows in after them.",
     "condition": "Your hands are empty",
@@ -8009,7 +8009,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8036,8 +8036,8 @@
   {
     "id": "T173",
     "name": "Snake School - Infinite Coiling",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "A grapple is supposed to leave both wrestlers open. A Snake master's coils never loosen enough for anyone to find the gap.",
     "condition": null,
@@ -8059,7 +8059,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8086,8 +8086,8 @@
   {
     "id": "T174",
     "name": "Bear School - Furious Swipes",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "A bear doesn't fight neatly. Every swipe that lands tears something open, staggers its prey or shoves it back, and the next one is already coming.",
     "condition": "Your hands are empty",
@@ -8109,7 +8109,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8136,8 +8136,8 @@
   {
     "id": "T175",
     "name": "Great Old Oak School - Boughs Unbroken",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Branches bend in a storm and spring back. An Oak master holds the line the same way, giving a little to every blow and never breaking.",
     "condition": "Your hands are empty",
@@ -8159,7 +8159,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8186,8 +8186,8 @@
   {
     "id": "T176",
     "name": "Drunken Brawling",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "With a style of close quarters combat known affectionately as \"drunken brawling\", you sway and stagger through a fight, bumping and jostling everyone you pass until none of them can keep their guard straight.",
     "condition": null,
@@ -8209,7 +8209,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8236,8 +8236,8 @@
   {
     "id": "T177",
     "name": "Doubleshot",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Style",
     "description": "Through much practice you have learned how to handle multiple projectiles at once, throwing handfuls of daggers, firing multiple arrows, and single-handedly pinning foes down with your volleys.",
     "condition": "You are wielding a ranged weapon",
@@ -8259,7 +8259,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8287,8 +8287,8 @@
   {
     "id": "T178",
     "name": "Lend Bulwark",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "You keep close to your friends-in-arms and put yourself in the way of the blows meant for them.",
     "condition": null,
@@ -8310,7 +8310,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8349,7 +8349,7 @@
     "effects": "When an enemy adjacent to you moves or Shifts, you may Shift into each space it leaves, as long as it keeps moving.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Acrobatics 2, Insight 1",
+    "prereqs": "Acrobatics 1, Insight 1",
     "relevant_skills": "Acrobatics, Insight",
     "use_cards": null,
     "healing": null,
@@ -8361,7 +8361,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8369,7 +8369,7 @@
           "Acrobatics"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -8399,7 +8399,7 @@
     "effects": "When one of your weapon attacks hits, you may Push the target 1 meter.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Acrobatics, Archery, Brawl, or Melee) 2, Might 1",
+    "prereqs": "(Acrobatics, Archery, Brawl, or Melee) 1, Might 1",
     "relevant_skills": "Acrobatics, Archery, Brawl, Melee, Might",
     "use_cards": null,
     "healing": null,
@@ -8411,7 +8411,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8422,7 +8422,7 @@
           "Melee"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -8441,8 +8441,8 @@
   {
     "id": "T181",
     "name": "Lion School - Swashbuckler's Focus",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Versed in the art of singling an opponent out and reading their every move, when you are going toe-to-toe with a single foe you are at your peak... assuming there isn't anyone else trying to bash your head in at the same time.",
     "condition": null,
@@ -8464,7 +8464,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8503,7 +8503,7 @@
     "effects": "When you make a weapon attack, you may Shift 1 meter, either before or after the attack.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Archery, Brawl, or Melee) 2, Acrobatics 1",
+    "prereqs": "(Archery, Brawl, or Melee) 1, Acrobatics 1",
     "relevant_skills": "Acrobatics, Archery, Brawl, Melee",
     "use_cards": null,
     "healing": null,
@@ -8515,7 +8515,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8525,7 +8525,7 @@
           "Melee"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -8544,8 +8544,8 @@
   {
     "id": "T184",
     "name": "Crashing Wave Approach",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Driving forth with your shield, you descend on your foes like a rushing river of iron.",
     "condition": "You are wielding a shield",
@@ -8567,7 +8567,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8594,8 +8594,8 @@
   {
     "id": "T185",
     "name": "Deadeye's Shadow",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Once you've drawn a bead on someone, they can feel it. Every shot that lands tells them the same thing: deal with you first, or keep getting shot.",
     "condition": "You are wielding a ranged weapon",
@@ -8617,7 +8617,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8656,7 +8656,7 @@
     "effects": "Spaces within 2 meters of you have 1 degree of Difficult Terrain for your enemies.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Presence 2, Awareness 1",
+    "prereqs": "Presence 1, Awareness 1",
     "relevant_skills": "Presence, Awareness",
     "use_cards": null,
     "healing": null,
@@ -8668,7 +8668,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8676,7 +8676,7 @@
           "Presence"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -8706,7 +8706,7 @@
     "effects": "At the start of your turn, each enemy within 3 meters of you gains Necrotic.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Meditation, Sorcery, or Theurgy) 2, Presence 1",
+    "prereqs": "(Meditation, Sorcery, or Theurgy) 1, Presence 1",
     "relevant_skills": "Meditation, Sorcery, Theurgy, Presence",
     "use_cards": null,
     "healing": null,
@@ -8718,7 +8718,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8728,7 +8728,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -8747,8 +8747,8 @@
   {
     "id": "T188",
     "name": "Adrenaline High",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Pushing your strength to its limit with every swing, you turn that energy inward and revitalize yourself in the midst of a frenzied fracas.",
     "condition": null,
@@ -8770,7 +8770,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8841,8 +8841,8 @@
   {
     "id": "T190",
     "name": "Lifeward",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Your care doesn't wait for wounds. A healer who keeps the party topped up sends them into each blow with something to spare.",
     "condition": null,
@@ -8864,7 +8864,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -8955,8 +8955,8 @@
   {
     "id": "T192",
     "name": "Seize the Moment",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "However slow you start, you're always a step ahead by the time it matters.",
     "condition": null,
@@ -8978,7 +8978,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9016,7 +9016,7 @@
     "effects": "When your turn would start, you may first Stagger yourself up to three times. Your attacks on that turn have Good Luck once for each place you moved down.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Awareness or Stealth) 2, Insight 1",
+    "prereqs": "(Awareness or Stealth) 1, Insight 1",
     "relevant_skills": "Awareness, Stealth, Insight",
     "use_cards": null,
     "healing": null,
@@ -9037,7 +9037,7 @@
           "Stealth"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -9056,8 +9056,8 @@
   {
     "id": "T194",
     "name": "Ambush Predator",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "You strike before your prey is ready.",
     "condition": null,
@@ -9079,7 +9079,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9118,7 +9118,7 @@
     "effects": "At the start of your turn, each ally within 3 meters of you is Hasted.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "(Performance or Presence) 2, Rapport 1",
+    "prereqs": "(Performance or Presence) 1, Rapport 1",
     "relevant_skills": "Performance, Presence, Rapport",
     "use_cards": null,
     "healing": null,
@@ -9130,7 +9130,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9139,7 +9139,7 @@
           "Presence"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -9158,8 +9158,8 @@
   {
     "id": "T196",
     "name": "Lead by Example",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "You don't call the target. You hit it, and everyone knows where to swing next.",
     "condition": null,
@@ -9181,7 +9181,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9210,8 +9210,8 @@
   {
     "id": "T197",
     "name": "Command the Tempo",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Every blow you land buys your side a moment, and you spend it where it counts.",
     "condition": null,
@@ -9233,7 +9233,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9261,8 +9261,8 @@
   {
     "id": "T198",
     "name": "Commander's Gambit",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Style",
     "description": "The opening you make is never just for you. One shout, and someone's already moving to take it.",
     "condition": null,
@@ -9284,7 +9284,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9312,8 +9312,8 @@
   {
     "id": "T199",
     "name": "Intimidating Presence",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Once you've landed a blow, nobody's eager to give you a reason to land another.",
     "condition": null,
@@ -9335,7 +9335,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9362,8 +9362,8 @@
   {
     "id": "T200",
     "name": "Dread Reputation",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Stories travel ahead of you, and they aren't kind ones. Anyone who recognizes you thinks twice about getting close.",
     "condition": null,
@@ -9385,7 +9385,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9412,8 +9412,8 @@
   {
     "id": "T201",
     "name": "Pack Leader",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "Whatever answers your call fights better for it, sharper and surer with you behind it.",
     "condition": null,
@@ -9435,7 +9435,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9464,8 +9464,8 @@
   {
     "id": "T202",
     "name": "Grasping Earth",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "Roots, mud and loose stone answer to you. Anyone caught in the rough ground finds it clinging to their every step.",
     "condition": null,
@@ -9487,7 +9487,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9514,8 +9514,8 @@
   {
     "id": "T203",
     "name": "Twin Spell",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "You pour two spells' worth of power into a single casting, and it lands twice.",
     "condition": null,
@@ -9537,7 +9537,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9564,8 +9564,8 @@
   {
     "id": "T204",
     "name": "Exploit the Opening",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "The moment someone's guard drops to answer a blow, yours is already on its way in.",
     "condition": null,
@@ -9587,7 +9587,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9615,8 +9615,8 @@
   {
     "id": "T205",
     "name": "Suppressing Fire",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Style",
     "description": "You don't need to hit them to keep their heads down. Every shot that whistles past makes the next swing a little less sure.",
     "condition": "You are wielding a ranged weapon",
@@ -9638,7 +9638,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -9666,8 +9666,8 @@
   {
     "id": "T206",
     "name": "Warding Circle",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Style",
     "description": "You keep a ward turning around you like a slow wheel, and anyone standing close enough stands inside it.",
     "condition": null,
@@ -9717,8 +9717,8 @@
   {
     "id": "T207",
     "name": "Wellspring",
-    "level_min": 4,
-    "level_max": 4,
+    "level_min": 5,
+    "level_max": 5,
     "tags": "Style",
     "description": "The spirits you've tended don't wait to be asked any more. Whatever you give to one of your friends spills over onto the next.",
     "condition": null,
@@ -9894,8 +9894,8 @@
   {
     "id": "T211",
     "name": "Focused Casting",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "For one breath there's nothing in the world but the shape of the working and the place it has to go.",
     "condition": null,
@@ -9937,8 +9937,8 @@
   {
     "id": "T212",
     "name": "Walk Without Footprints",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Discipline",
     "description": "The body sits where you left it. The rest of you has gone to see a friend.",
     "condition": null,
@@ -10039,7 +10039,7 @@
     "effects": "Until your next full night's rest, you and the target each feel it when the other loses Health or is Downed, at any distance. Each of you also has a vague sense of which way the other is and how far, to the nearest step of 1, 10, 100, or 1,000 meters: \"that way, somewhere between 100 and 1,000 meters\". You may only have one such bond at a time.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Meditation 2, Rapport 1",
+    "prereqs": "Meditation 1, Rapport 1",
     "relevant_skills": "Meditation, Rapport",
     "use_cards": null,
     "healing": null,
@@ -10059,7 +10059,7 @@
           "Meditation"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -10160,8 +10160,8 @@
   {
     "id": "T217",
     "name": "Cover Story",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "\"We were at the Gilded Hen all night. You had the fish. You hated the fish.\"",
     "condition": null,
@@ -10201,8 +10201,8 @@
   {
     "id": "T218",
     "name": "The Long Con",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Social",
     "description": "A lie is only a lie for the first day. After that it's just something everybody knows.",
     "condition": null,
@@ -10251,8 +10251,8 @@
   {
     "id": "T219",
     "name": "Dead Ringer",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Social",
     "description": "The walk is the hard part. Anyone can borrow a face; it takes a week of watching to borrow the way a man carries his shoulders.",
     "condition": null,
@@ -10301,8 +10301,8 @@
   {
     "id": "T220",
     "name": "Wear It Well",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "An amateur puts a disguise on. A professional just stops being the other person for a while.",
     "condition": null,
@@ -10383,8 +10383,8 @@
   {
     "id": "T222",
     "name": "I Know a Guy",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "\"He owes me a favor. Well. I owe him one. Either way, he'll open the door.\"",
     "condition": null,
@@ -10433,8 +10433,8 @@
   {
     "id": "T223",
     "name": "Safe House",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 4,
+    "level_max": 4,
     "tags": null,
     "description": "Every city has a room nobody asks about. The trick is being the sort of person who gets told where it is.",
     "condition": null,
@@ -10474,8 +10474,8 @@
   {
     "id": "T224",
     "name": "Ear to the Ground",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Social",
     "description": "Every city talks to itself all day long. You've just learned which corners to stand on.",
     "condition": null,
@@ -10556,8 +10556,8 @@
   {
     "id": "T226",
     "name": "Part of the Scenery",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Stay still long enough and people stop seeing a person and start seeing a place where nothing is happening.",
     "condition": null,
@@ -10649,7 +10649,7 @@
     "effects": "You can make and drink Mutagens.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Mixology 2, Resilience 1",
+    "prereqs": "Mixology 1, Resilience 1",
     "relevant_skills": "Mixology, Resilience",
     "use_cards": null,
     "healing": null,
@@ -10669,7 +10669,7 @@
           "Mixology"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -10688,8 +10688,8 @@
   {
     "id": "T229",
     "name": "Saboteur",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "The wheel turns fine. The hinge holds. Right up until the moment you'd rather it didn't.",
     "condition": null,
@@ -10749,7 +10749,7 @@
     "effects": "If you get a close look at a key, a signet ring, a seal, or anything else that could be copied from an impression, you can make a working copy of it later without needing the impression. Getting the look takes a few moments and no check. Making the copy takes an hour and a Tinker's Kit, and a Craft check with Good Luck. For a key, the difficulty is the difficulty to pick the lock it opens; for anything else, the GM sets it the same way, by its quality and detail. On a success, the copy works just like the original. On a failure, the copy doesn't work, and you need another close look at the original before you can try again.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Stealth 2, Craft 2",
+    "prereqs": "Stealth 1, Craft 1",
     "relevant_skills": "Stealth, Craft",
     "use_cards": null,
     "healing": null,
@@ -10769,7 +10769,7 @@
           "Stealth"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -10778,7 +10778,7 @@
           "Craft"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       }
     ],
@@ -10799,7 +10799,7 @@
     "effects": "With ten minutes and a Tinker's Kit, you can build a hidden compartment into an object you own, like a boot heel, a walking stick, a chest or a cart, without a check. It can hold anything that fits inside the object with room to spare. Checks to conceal something in a compartment you built have Good Luck, and Awareness checks to find it have Bad Luck.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Craft 2, Stealth 2",
+    "prereqs": "Craft 1, Stealth 1",
     "relevant_skills": "Craft, Stealth",
     "use_cards": null,
     "healing": null,
@@ -10819,7 +10819,7 @@
           "Craft"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -10828,7 +10828,7 @@
           "Stealth"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       }
     ],
@@ -10849,7 +10849,7 @@
     "effects": "You can craft wherever you've made camp with a fire going, without a table or a smithy. You still need your School's tools, and crafting takes as long as it normally would.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Craft 2, Survival 1",
+    "prereqs": "Craft 1, Survival 1",
     "relevant_skills": "Craft, Survival",
     "use_cards": null,
     "healing": null,
@@ -10869,7 +10869,7 @@
           "Craft"
         ],
         "threshold": {
-          "base": 2
+          "base": 1
         }
       },
       {
@@ -10954,7 +10954,7 @@
     "effects": "With an hour's work, you can split a material into several smaller materials of the same Types. Their Levels must add up to the original's Level, and each is at least Level 1. A Level 4 Fire material might become two Level 2s, or one Level 2 and two Level 1s.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Craft 3",
+    "prereqs": "Craft 2",
     "relevant_skills": "Craft",
     "use_cards": null,
     "healing": null,
@@ -10974,7 +10974,7 @@
           "Craft"
         ],
         "threshold": {
-          "base": 3
+          "base": 2
         }
       }
     ],
@@ -10984,8 +10984,8 @@
   {
     "id": "T235",
     "name": "Tune-Up",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "A whetstone across every edge, a buckle swapped, a bowstring waxed.",
     "condition": null,
@@ -11066,8 +11066,8 @@
   {
     "id": "T237",
     "name": "Instantaneous Observation",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": "Encounter",
     "description": "One long look, and the room gives up its secrets.",
     "condition": null,
@@ -11118,7 +11118,7 @@
     "effects": "Your Awareness checks to notice hidden creatures, Traps, or anything out of place have Good Luck, and you can make them while asleep or busy with something else, like talking, crafting or keeping watch over a fire. When you notice an ambush before it's sprung, you can call a warning, and nobody who hears you starts the fight unaware.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Awareness 3",
+    "prereqs": "Awareness 2",
     "relevant_skills": "Awareness",
     "use_cards": null,
     "healing": null,
@@ -11138,7 +11138,7 @@
           "Awareness"
         ],
         "threshold": {
-          "base": 3
+          "base": 2
         }
       }
     ],
@@ -11148,8 +11148,8 @@
   {
     "id": "T239",
     "name": "Practiced Physician",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "Smell the breath, check the eyes, read the wound, and reach for the right vial.",
     "condition": null,
@@ -11189,8 +11189,8 @@
   {
     "id": "T240",
     "name": "Work the Crowd",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "By the second verse, the whole tavern is singing along, and nobody wants to go home.",
     "condition": null,
@@ -11230,8 +11230,8 @@
   {
     "id": "T241",
     "name": "Walking Library",
-    "level_min": 2,
-    "level_max": 2,
+    "level_min": 3,
+    "level_max": 3,
     "tags": null,
     "description": "\"Third dynasty, by the ironwork. And that crest was struck from the records two hundred years ago.\"",
     "condition": null,

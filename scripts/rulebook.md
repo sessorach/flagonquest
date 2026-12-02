@@ -23,7 +23,7 @@ A Skill point costs Experience equal to the new point total (you buy each point 
 
 A Stat point costs Experience equal to twice the new point total (same).
 
-Learning a Technique costs Experience equal to three times the Level of the Technique.
+Learning a Technique costs Experience equal to twice the Level of the Technique.
 
 Stats and Skills each cap at 5 ranks.
 
@@ -31,7 +31,7 @@ Example: Beornhard just got some Experience, and wants to round out his stats. H
 
 Example: Beornhard has two points in Academics, and wants to buy two more points with Experience. The first point he buys brings him to 3 Academics, so it costs 3 Experience. He then buys a fourth point, which costs 4 Experience, for a total of 7 Experience to go from 2 to 4 Academics.
 
-Example: Beornhard wants to buy another copy of Flame Lance, his favorite spell. It’s a Level 2 Technique, so it costs 2 x 3 = 6 Experience.
+Example: Beornhard wants to learn Warmage’s Reserves, so he can keep his favorite spells coming. It’s a Level 3 Technique, so it costs 3 x 2 = 6 Experience.
 
 ### Learning Techniques
 

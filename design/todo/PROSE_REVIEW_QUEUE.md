@@ -298,4 +298,9 @@ things off in order.
   against the party; each time, the GM can add 1 Pressure). Approved in
   chat 2026-12-02. Commit "Rivals in social encounters, and Exert
   Pressure's stare-down".
+- **`## Spending Experience`** (rulebook) — a Technique now costs twice
+  its Level (was three times), and the example is Beornhard learning
+  Warmage's Reserves at Level 3 for 6 XP (the old Flame Lance no longer
+  exists). Designer's decision 2026-12-02. Commit "Techniques cost 2 XP
+  a Level".
 
