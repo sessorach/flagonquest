@@ -20,7 +20,7 @@ Technique,T018,Strength from the Slain,Base Game,,3,4,9,8,"Might:3,Resilience:3"
 Technique,T019,Toughened Resolve,Base Game,Duplicate,3,4,9,8,(Resilience|Composure):4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T020,Lay On Hands,Base Game,,4,5,12,10,"Composure:3,Presence:3",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10,"Level 5, justified as is (Second Wind 6 + ally + cleanse - 1 AP ~ 8-10). Prereqs stay Composure 3, Presence 3: a beginner keystone, bought at character start (designer, 2026-12-02)"
 Technique,T021,Mind and Body Unbroken,Base Game,,4,5,12,10,(Resilience|Composure|Meditation):5,,trim or justify: Value ~12 vs 10,"Level 5 unchanged: sim 10-28 pass +1.66 morning Health on Felix, ~0.17 per XP at 10 XP, level with Second Wind (designer, 2026-12-02)"
-Technique,T022,Solemn Covenant,Base Game,,4,5,12,10,"Technique:Solemn Perseverance,AnySkill:5",,trim or justify: Value ~12 vs 10,applied
+Technique,T022,Solemn Covenant,Base Game,,4,5,12,10,"Technique:Solemn Perseverance,AnySkill:5",,trim or justify: Value ~12 vs 10,"Level 5 unchanged: 4 Vigor at 3 a point = 12 full, ~10 realized (designer, 2026-12-02)"
 Technique,T023,Toughened Spirit,Base Game,Duplicate,4,5,12,10,(Resilience|Composure):5,,trim or justify: Value ~12 vs 10,applied
 Technique,T024,Artisanal Training,Base Game,Duplicate,1,1,3,2,School{Smithing|Carving|Tailoring|Jewelrymaking=Craft:2; Alchemy=Mixology:2; Cooking=(Mixology|Survival):2},,,applied
 Technique,T025,Extensive Background,Base Game,Duplicate,1,1,3,2,None,,,applied
@@ -244,4 +244,4 @@ Item,I079,Focusing Band of [Technique],,,1-5,,,,,,ITEM/LEVEL LINK: the Technique
 Item,I104,Apocalyptic Staff,,,5,,,,,,ITEM/LEVEL LINK: casts War Magic (Level 4); War Magic's Levels change,
 Item,I171,Wizardly Hat of Tam the Tipsy,,,3,,,,,,ITEM/LEVEL LINK: refunds an Encounter Technique up to the Alcohol's Level,
 Item,Potion/Grenade/Poison/Trap,consumable yardstick,,,,,,,,,"ITEM/LEVEL LINK: a consumable of Level L was priced as a Technique of Level L per use; items stay 3 a Level, so it's now about 1.5 Technique Levels",
-Rule,Vigor,Vigor (glossary),,,,,,,,,"ITEM/LEVEL LINK: Vigor is spent equal to a Technique's Level to regain it, so with Levels relabeled the same Vigor buys back less (worth 3 a point, was 4.5). Sources: Solemn Covenant 4/encounter, Warpath 3 per Down, Soul Soup [Level]+1",
+Rule,Vigor,Vigor (glossary),,,,,,,,,"ITEM/LEVEL LINK: Vigor is spent equal to a Technique's Level to regain it, so with Levels relabeled the same Vigor buys back less (worth 3 a point, was 4.5). Sources: Solemn Covenant 4/encounter, Warpath 3 per Down, Soul Soup [Level]+1","Weight repriced 4.5 -> 3 a point; rule unchanged. Soul Soup to the item review (designer, 2026-12-02)"

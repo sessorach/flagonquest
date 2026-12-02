@@ -518,7 +518,7 @@ Current values from `design/balance_weights.csv`. **Locked** rows:
 | Range, permanent | 3.44 a meter | | | |
 | Sift (daily) / Hand Filtering | 0.60 / 1.66 a card | | | |
 | Difficult Terrain, degrees 1 / 2+ | 2.75 / 8.25 | | | |
-| Vigor | 4.5 a point | | | |
+| Vigor | 3 a point (4.5 before Techniques moved to 2 XP a Level, 2026-12-02) | | | |
 
 - **Which column to use** (2026-10-22). Delivery decides most of it. A rider that lands on whatever you hit: **Weak**. Control the player aims, or a rider they can hold for the right target: **Average**. **Strong is a ceiling, not a price**; a boss-only Technique priced at its value when used lands between Average and Strong. Value hasn't been switched to these yet; that's the designer's call. (→ balance.md, "Weak, Average and Strong: which number to use")
 - **Check the carrier.** Taunted's cells are the tank's; from a fragile PC it can cost the party (Sable's aimed Taunt loses about 7 a fight). Protected and Physical Resist are worth little on a PC enemies leave alone. (→ balance.md, same section; balance_weights_notes, "Weak, Average and Strong, re-measured (2026-10-29)")

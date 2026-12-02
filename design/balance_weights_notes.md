@@ -11965,3 +11965,7 @@ Set a Trap for 4 AP; spend 1 AP to trigger a Trap you set that you can see, choo
 Tune-Up (T235, Level 2, 2026-11-28): Good Luck on the first weapon attack of up to four creatures, yourself included, after ten minutes' work. Good Luck on a first attack measured 1.9 a fight (Average); four is 7.6; with ten minutes to spare before about three fights in four, about 5.7 a fight against Target 6. The cap of four keeps the value from growing with party size.
 
 Caltrops (I277, Trap, Level 1-5) and Scraptrops (T236, Level 1), 2026-11-28: by comparison, not simulated. Slowed twice is about 3.3 (THE TABEL); each creature moving in is attacked at 3 + Level against Vigilant, about half land, so about 1.6 a creature, and a few walk in. That's in the range of a Level 1 consumable, but area denial depends on the map. Scraptrops trades a material worth its Level in Gold for Caltrops costing 2 Gold a Level, so it saves a purchase, not value.
+
+## Vigor repriced to 3 a point (2026-12-02)
+
+Techniques moved to 2 XP a Level with Target 2 x Level, so refunding a Level N Technique is worth 1.5 x 2N = 3N (the refund rule) for N Vigor: 3 a point at every Level, down from 4.5. The rule (spend Vigor equal to the Level) stays. Sources at 3: Solemn Covenant, 4 a fight, 12 at full use and about 10 realized, on its Level 5 Target of 10, unchanged; Warpath, 3 a Down, checked at its trim; Soul Soup, [Level] + 1, now 6 at Level 1 (was 9), on the item review list.
