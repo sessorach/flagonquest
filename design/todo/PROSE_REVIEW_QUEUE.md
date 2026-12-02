@@ -293,4 +293,9 @@ things off in order.
   2026-12-02; the card rewordings (One of Many Faces, Favorite Face,
   Rumormonger, Dominate Mind, Straight Face, Stoic Collar) are mine.
   Commit "Social encounters: plain checks, no Statements".
+- **`### Pressure`** (rulebook) — one added sentence defining a rival
+  (anyone at the scene other than the person being convinced who speaks
+  against the party; each time, the GM can add 1 Pressure). Approved in
+  chat 2026-12-02. Commit "Rivals in social encounters, and Exert
+  Pressure's stare-down".
 

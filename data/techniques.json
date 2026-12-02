@@ -3080,7 +3080,7 @@
     "target": "Any number of creatures within 2 meters of you",
     "effects": "Make a Presence attack against the Mental Defense of each target. You Taunt each target hit 3 + [Hearts] times.",
     "builder_notes": null,
-    "special": null,
+    "special": "Once per social encounter, when a rival would add Pressure, you can stare them down: make a Presence attack against their Mental Defense. If it hits, that Pressure doesn't land, and the rival keeps quiet for the rest of the encounter.",
     "prereqs": "Presence 4",
     "relevant_skills": "Presence",
     "use_cards": null,

@@ -610,7 +610,7 @@ Some goals take more than one go - talking down a magistrate who wants you hange
 
 ### Pressure
 
-Things can turn against the party as a conversation goes on - a disguise that doesn’t quite fit, a story starting to fray, a rival talking over them, or simply taking too long. The GM tracks this as Pressure, and the party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure.
+Things can turn against the party as a conversation goes on - a disguise that doesn’t quite fit, a story starting to fray, a rival talking over them, or simply taking too long. The GM tracks this as Pressure, and the party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure. A rival is anyone at the scene, other than the person the party is trying to convince, who speaks up against them. Each time a rival does, the GM can add 1 Pressure.
 
 Some effects let you ignore Pressure, and some remove it. Ignoring it means the Bad Luck doesn’t apply to you, but the Pressure is still there; removing it clears it away for the whole party.
 
