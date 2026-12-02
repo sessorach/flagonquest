@@ -215,7 +215,7 @@ Who buys a Skill's Techniques (designer, 2026-11-28 onward; see "Design a Techni
 | Performance | The bard who works a crowd | Work the Crowd |
 | Academics | The scholar who always seems to know | Walking Library, Gather the Evidence |
 | Persuasion | The con artist; the advocate/negotiator, the all-purpose core | Straight Face, Stall, Cover Story, The Long Con; the advocate is being drafted |
-| Presence | The intimidator; the inspiring hero (kept to a card or two outside a fight) | Cry of Victory, Follower |
+| Presence | The intimidator; the inspiring hero (kept to a card or two outside a fight) | Out-of-combat ribbons on the combat cards (2026-12-02): Challenge (call someone out), Cry of Victory (a win carries into the scene), Exert Pressure (stare down a rival), The Gatekeeper (hold a gate); Follower |
 | Rapport | The charmer; the paladin's bonds (a prereq more than a home) | Favorite Face, I Know a Guy; Fast Friends drafted |
 
 ### Techniques and Styles
