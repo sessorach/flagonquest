@@ -18,7 +18,7 @@ Technique,T016,Skin of Stone,Base Game,Encounter,3,4,9,8,Resilience:4,,odd: 4 (T
 Technique,T017,Solemn Perseverance,Base Game,,3,4,9,8,"Technique:Solemn Pact,(Resilience|Presence):3",main prereq 3 vs [Level] 4,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T018,Strength from the Slain,Base Game,,3,4,9,8,"Might:3,Resilience:3",main prereq 3 vs [Level] 4,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T019,Toughened Resolve,Base Game,Duplicate,3,4,9,8,(Resilience|Composure):4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T020,Lay On Hands,Base Game,,4,5,12,10,"Composure:3,Presence:3",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10,applied
+Technique,T020,Lay On Hands,Base Game,,4,5,12,10,"Composure:3,Presence:3",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10,"Level 5, justified as is (Second Wind 6 + ally + cleanse - 1 AP ~ 8-10). Prereqs stay Composure 3, Presence 3: a beginner keystone, bought at character start (designer, 2026-12-02)"
 Technique,T021,Mind and Body Unbroken,Base Game,,4,5,12,10,(Resilience|Composure|Meditation):5,,trim or justify: Value ~12 vs 10,applied
 Technique,T022,Solemn Covenant,Base Game,,4,5,12,10,"Technique:Solemn Perseverance,AnySkill:5",,trim or justify: Value ~12 vs 10,applied
 Technique,T023,Toughened Spirit,Base Game,Duplicate,4,5,12,10,(Resilience|Composure):5,,trim or justify: Value ~12 vs 10,applied
