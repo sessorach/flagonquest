@@ -2714,7 +2714,7 @@
     "target": "A hostile creature within [Presence Skill Total] meters",
     "effects": "Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times.",
     "builder_notes": null,
-    "special": null,
+    "special": "Outside a fight, you can call out someone who can hear you, in front of others: make a Presence attack against their Mental Defense. If it hits, they have to answer you then and there: take up the challenge, back down, or lose face in front of everyone watching.",
     "prereqs": "Presence 2",
     "relevant_skills": "Presence",
     "use_cards": null,

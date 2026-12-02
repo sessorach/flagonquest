@@ -1202,6 +1202,12 @@ Two recurring environment quirks worth knowing:
   often talks through ideas by voice note; take the broad principles
   in those messages into DESIGNER_NOTES and here, not just the
   Technique at hand.
+- **Adversarial checks are attacks against a Defense** (designer,
+  2026-12-02, standing rule in DESIGNER_NOTES): Vigilant to mislead or
+  distract, Mental to control or intimidate, Vital for the body. I'd
+  drafted Challenge's call-out as a GM-difficulty check; it became a
+  Presence attack against Mental Defense. Friendly checks stay a GM
+  difficulty.
 - **In any Technique review, check its suits** (designer, 2026-11-16).
   A suit named on the card (a `[Suit]` bonus, "if you discarded a
   Spade") should match the governing suit of the Skill it's tied to,
