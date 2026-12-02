@@ -9,6 +9,8 @@ a stale duplicate sitting in both places.
 
 ## Reviewed and declined
 
+- **Social Maneuver** (T057, retired 2026-12-02) and its 18 Features. A Buildable Battle Maneuver for talk, from when social scenes were meant to play like combat; they don't at the table (designer). Its Approach swaps were Skill substitution and are gone. Ideas looted into persona Techniques: New Best Friend → Fast Friends (Rapport, drafted); Setup & Follow → Silver Tongue (Persuasion, drafted); Plant the Idea, Leading Question, Foot in the Door → the con artist and advocate cards; Bully into Submission, Upstage → a Presence card; Friendly-Faced, Clear the Air → Pressure control on the charmer's card. Careful Delivery, Airtight Argument and Practiced Comeback dropped. Pricing history in balance_weights_notes, "Social Maneuver Features priced against the Social Encounter Baseline". Taunting and Frightening in a social encounter (Challenge, Cry of Victory, Exert Pressure's Special lines, Single Out) went with it.
+
 A running log of ideas that got a real look and were explicitly decided
 against — distinct from the rest of this file, which is ideas still
 queued to draft. Kept rather than deleted: "decided against for now"

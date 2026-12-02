@@ -284,4 +284,13 @@ things off in order.
   dropped from both, since diseases were cut (designer, 2026-11-29).
   The [Poison] treating paragraph now says the Medicinal Supply is used
   up. Commit "Practiced Physician; disease phased out of the Base Game".
+- **`## Social Challenges`** (rulebook, rewritten) — Statements, the
+  three endings and the three results are gone: a social encounter is an
+  extended check against a GM-set difficulty, with Pressure as Bad Luck
+  and a short How It Ends; new example with Carrick and Ashleigh. Plus
+  glossary **[Fleeting]** (no social clause), **Pressure** (reworded)
+  and **[Subtle]** ("a persuasive remark"). Approved in chat
+  2026-12-02; the card rewordings (One of Many Faces, Favorite Face,
+  Rumormonger, Dominate Mind, Straight Face, Stoic Collar) are mine.
+  Commit "Social encounters: plain checks, no Statements".
 

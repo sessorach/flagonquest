@@ -104,7 +104,7 @@ Encounter abilities are expended when you use them, and you regain their use whe
 
 #### [Fleeting]
 
-At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. In social encounters, remove 1 stack after each Statement your party makes. Outside of either, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal — it starts losing stacks normally from your next turn.
+At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal — it starts losing stacks normally from your next turn.
 
 #### [Food]
 
@@ -148,7 +148,7 @@ You may enter or leave a Style at the start of your turn, before anything else h
 
 #### [Subtle]
 
-Others cannot tell when this ability is being used, discern its effects, or take Interrupt actions in response to it, regardless of success or failure. This does not extend to immediate results of the ability, such as damage or effects suffered by a person after the fact, but their source or cause might not be obvious. Effectively, a Subtle version of an action, such as a weapon attack or social statement, will appear in every way to be a generic action of that kind until its results happen.
+Others cannot tell when this ability is being used, discern its effects, or take Interrupt actions in response to it, regardless of success or failure. This does not extend to immediate results of the ability, such as damage or effects suffered by a person after the fact, but their source or cause might not be obvious. Effectively, a Subtle version of an action, such as a weapon attack or a persuasive remark, will appear in every way to be a generic action of that kind until its results happen.
 
 #### [Trap]
 
@@ -297,11 +297,7 @@ A bonus success gained from Gambling or other sources, on top of the 1 success a
 
 #### Pressure
 
-Circumstances piling up against the party during a social encounter, adding Bad Luck on Statements and Support checks alike, equal to the current total. Some effects let a character ignore Pressure (the Bad Luck doesn’t apply, but it keeps piling up toward the failure point) or remove it outright (it’s actually cleared) — removing is rarer and stronger. If it climbs high enough, the GM may end the check in failure outright.
-
-# Goblin Game Terms {Goblin Game}
-
-Terms specific to the Goblin Game supplement’s rules — see Food System, Bingus and Golden Bingus, and The Great Game in the Rulebook.
+Circumstances piling up against the party during a social encounter. The party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure. Some effects let a character ignore Pressure (the Bad Luck doesn’t apply, but the Pressure is still there) or remove it (it’s cleared away); removing is rarer and stronger. If it climbs high enough, the GM may end the encounter in failure.
 
 #### Bingus
 

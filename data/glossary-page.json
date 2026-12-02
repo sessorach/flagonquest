@@ -151,7 +151,7 @@
     "level": 4,
     "title": "[Fleeting]",
     "supplement": "Base Game",
-    "body": "At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. In social encounters, remove 1 stack after each Statement your party makes. Outside of either, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal — it starts losing stacks normally from your next turn."
+    "body": "At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal — it starts losing stacks normally from your next turn."
   },
   {
     "id": "food",
@@ -214,7 +214,7 @@
     "level": 4,
     "title": "[Subtle]",
     "supplement": "Base Game",
-    "body": "Others cannot tell when this ability is being used, discern its effects, or take Interrupt actions in response to it, regardless of success or failure. This does not extend to immediate results of the ability, such as damage or effects suffered by a person after the fact, but their source or cause might not be obvious. Effectively, a Subtle version of an action, such as a weapon attack or social statement, will appear in every way to be a generic action of that kind until its results happen."
+    "body": "Others cannot tell when this ability is being used, discern its effects, or take Interrupt actions in response to it, regardless of success or failure. This does not extend to immediate results of the ability, such as damage or effects suffered by a person after the fact, but their source or cause might not be obvious. Effectively, a Subtle version of an action, such as a weapon attack or a persuasive remark, will appear in every way to be a generic action of that kind until its results happen."
   },
   {
     "id": "trap",
@@ -438,41 +438,34 @@
     "level": 4,
     "title": "Pressure",
     "supplement": "Base Game",
-    "body": "Circumstances piling up against the party during a social encounter, adding Bad Luck on Statements and Support checks alike, equal to the current total. Some effects let a character ignore Pressure (the Bad Luck doesn’t apply, but it keeps piling up toward the failure point) or remove it outright (it’s actually cleared) — removing is rarer and stronger. If it climbs high enough, the GM may end the check in failure outright."
-  },
-  {
-    "id": "goblin-game-terms",
-    "level": 1,
-    "title": "Goblin Game Terms",
-    "supplement": "Goblin Game",
-    "body": "Terms specific to the Goblin Game supplement’s rules — see Food System, Bingus and Golden Bingus, and The Great Game in the Rulebook."
+    "body": "Circumstances piling up against the party during a social encounter. The party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure. Some effects let a character ignore Pressure (the Bad Luck doesn’t apply, but the Pressure is still there) or remove it (it’s cleared away); removing is rarer and stronger. If it climbs high enough, the GM may end the encounter in failure."
   },
   {
     "id": "bingus",
     "level": 4,
     "title": "Bingus",
-    "supplement": "Goblin Game",
+    "supplement": "Base Game",
     "body": "A small reward for good roleplay, a successful (or successfully foiled) scheme, or a significant accomplishment — spend one for Good Luck on a single flip."
   },
   {
     "id": "golden-bingus",
     "level": 4,
     "title": "Golden Bingus",
-    "supplement": "Goblin Game",
+    "supplement": "Base Game",
     "body": "Like a Bingus, but grants Good Luck on every flip for the rest of your turn, or the rest of the scene outside of combat."
   },
   {
     "id": "fullness",
     "level": 4,
     "title": "Fullness",
-    "supplement": "Goblin Game",
+    "supplement": "Base Game",
     "body": "A Goblin’s hunger resource, gained by eating Food Material. Up to 15 can be stored (more with some Techniques); 10 is spent taking a full night’s rest properly. Going without doesn’t hurt until -10 Fullness, when a Goblin gets Bad Luck on any flip that won’t immediately get them a meal, worsening to starving to death at -30. Going over 10 makes a Goblin Too Full instead."
   },
   {
     "id": "too-full",
     "level": 4,
     "title": "Too Full",
-    "supplement": "Goblin Game",
+    "supplement": "Base Game",
     "body": "Goblins who are over 10 Fullness are Too Full — they have Bad Luck on Reflex and Awareness flips until their Fullness is less than 10."
   }
 ]

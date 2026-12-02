@@ -602,59 +602,23 @@ If the whole party agrees, they can push the pace to close more ground than a le
 
 ## Social Challenges
 
-In many cases, social interactions to convince, impress, or trick someone are resolved with a single Rapport, Presence, or Persuasion check, and the GM determines a difficulty for the check as normal. However, sometimes convincing someone takes more than one check.
+Most of the time, convincing, impressing or tricking someone comes down to a single Persuasion, Presence or Rapport check, against a difficulty the GM sets for how hard that person is to sway. Persuasion convinces someone of what you’re saying, Presence moves them by your bearing - whether that’s a threat or an inspiration - and Rapport gets them to like you.
 
 ### Social Encounters
 
-Some social goals take more than one Statement to pull off - winning someone over, talking your way past a guard, negotiating a good price. These work as an extended check, the same as any other: the GM sets a number of successes needed, and the party earns successes toward it with Statements.
-
-A Statement is a flip using Presence, Rapport, or Persuasion, made against the target’s Mental or Vigilant Defense. Persuasion targets Vigilant Defense; Presence and Rapport both target Mental Defense.
+Some goals take more than one go - talking down a magistrate who wants you hanged, winning a guild’s backing, keeping a suspicious captain from searching the wagon. The GM can run these as a social encounter. They set a difficulty and a number of successes the party needs, and each time someone in the party speaks up, they make a Persuasion, Presence or Rapport check toward it, with any Extra Successes counting too. Allies can Support these checks the same as any other.
 
 ### Pressure
 
-The GM can track Pressure over a social encounter - circumstances piling up against the party, like a mismatched disguise, a story straining under scrutiny, or simply taking too long. The party has Bad Luck on Statements equal to their current Pressure, added for things like:
+Things can turn against the party as a conversation goes on - a disguise that doesn’t quite fit, a story starting to fray, a rival talking over them, or simply taking too long. The GM tracks this as Pressure, and the party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure.
 
-- A rough starting circumstance, such as impersonating a guard without the uniform.
-- An NPC actively working against the party: a check of their own (any fitting Skill) against the party’s Mental or Vigilant Defense, adding Pressure on a hit.
-- Simply taking too long - Pressure may build up the longer a scene drags on.
+Some effects let you ignore Pressure, and some remove it. Ignoring it means the Bad Luck doesn’t apply to you, but the Pressure is still there; removing it clears it away for the whole party.
 
-This Bad Luck applies to Support checks made toward a Statement just as much as the Statement itself - the same mounting tension makes it just as hard to find your opening to back someone up as it is to speak up yourself.
+### How It Ends
 
-Some abilities and items let a character shrug off Pressure’s weight without truly resolving the underlying trouble - the wearer of a certain charm might feel steady and unbothered even as the room keeps closing in around them. These effects say specifically whether they let you ignore Pressure or remove it. Ignoring Pressure means the Bad Luck it would cause doesn’t apply, but the Pressure itself is still there, piling up the same as ever toward the point where the GM may end the encounter outright. Removing Pressure actually clears it away, buying the party real breathing room, not just a personal sense of calm - a rarer and more valuable trick.
+The party wins when it reaches the successes it needs, and gets what it was after, whether that’s the guild’s backing or the captain waving the wagon through. If Pressure piles up too high, the GM may end it in failure. Either side can also walk away or start a fight, though walking away loses face, and a fight ends the talking.
 
-Once Pressure stacks high enough, the GM may end the check in failure outright.
-
-### Ending the Encounter
-
-There are three ways that a social encounter can end:
-
-#### One Party Wins
-
-When a side wins the social encounter, they may choose what outcome will occur (based on their initial goal): Win Over, Disrespect, or Agreement.
-
-#### Interrupted Encounter
-
-If one side deliberately interrupts and ends the social encounter, violently or otherwise, that side suffers the Disrespected result. That side may also suffer additional consequences depending on how they interrupt the encounter.
-
-#### Mutual Ending
-
-When both sides agree to end the social encounter, or when some outside event interrupts it, then the encounter ends and neither side suffers any consequences as a result. This may occur if the sides decide to reach an Agreement, as per the result.
-
-In some situations, this ending can occur when the encounter no longer represents interest from both sides - if one side no longer has a stake in the discussion, or a side begins acting ridiculously or unreasonably, they might choose to simply end the conversation. This represents a dramatic case, such as one side in a negotiation suddenly demanding twice their previous suggested offer, where the other side wouldn’t lose face by just shrugging and leaving.
-
-### Results of a Social Encounter
-
-#### Win Over
-
-The winning side has earned the respect of the other side for the rest of the day, give or take. As long as nothing happens to upset them, then during this time the other side will give the winning side the bulk of their attention and might go out of their way to help them. They will not take more than a small risk on behalf of the winning side, however, and while they might risk upsetting someone else they usually won’t do anything illegal or dangerous if there’s a chance they will be caught.
-
-#### Disrespect
-
-The winning side has made the other side look foolish, unrefined, or otherwise at odds with the overall social fabric of the surroundings for the next hour. All members of the other side have Bad Luck on any Persuasion, Presence, or Rapport flips during this time, and may suffer additional consequences. They will also likely avoid all members of the winning side, and depending on how the encounter ended might be Frightened of the winning side.
-
-#### Agreement
-
-The winning side has convinced the other side to agree with them or otherwise accomplish the goal they declared at the start of the social encounter. The exact nature of this outcome will depend on the goal declared and the overall situation, but will represent that the other side has genuinely been convinced to agree with the winning side, or at least work with them towards their goal.
+Example: A border captain wants to search the party’s wagon, and the GM calls for a social encounter with a difficulty of 12, needing 3 successes. Carrick speaks first with her Persuasion Skill Total of 4 and flips an 8, for 12 - one success. The captain then notices the wagon smells of smoke, and the GM adds 1 Pressure, so every check from here has Bad Luck. Carrick tries again and flips a 4 and a 10, keeping the 4 for an 8, which fails. Ashleigh steps in with her Rapport Skill Total of 6 and Gambles once; she flips a Queen and a King, keeps the Queen’s 12, and gets 12 + 6 - 2 = 16. That succeeds with an Extra Success, bringing the party to 3, and the captain waves them through.
 
 # Creating Items
 

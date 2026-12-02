@@ -2571,7 +2571,7 @@
     "action": "4 AP",
     "cost": null,
     "target": null,
-    "effects": "Instantly assume a disguise with Masquerade as though you flipped a 13, but as a generic nondescript person. While in this disguise, you have Good Luck on Masquerade flips, and in a social encounter you may make Statements using Masquerade against the target’s Vigilant Defense.",
+    "effects": "Instantly assume a disguise with Masquerade as though you flipped a 13, but as a generic nondescript person. While in this disguise, you have Good Luck on Masquerade flips, and in a social encounter you may make your checks with Masquerade.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Masquerade 5",
@@ -2586,7 +2586,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2702,64 +2702,6 @@
     "choice_effects": null
   },
   {
-    "id": "T057",
-    "name": "Social Maneuver",
-    "level_min": 1,
-    "level_max": 4,
-    "tags": "Social, Buildable, Encounter",
-    "description": null,
-    "condition": null,
-    "action": "Statement",
-    "cost": null,
-    "target": null,
-    "effects": "Apply this Technique’s features to the Statement.",
-    "builder_notes": "When you learn this, choose features that apply (see Features sheet). Points: Level 1: 2 basic; Level 2: 4 basic; Level 3: 6 basic/advanced; Level 4: 8 basic/advanced.",
-    "special": null,
-    "prereqs": "Insight [Level]",
-    "relevant_skills": "Insight",
-    "use_cards": null,
-    "healing": null,
-    "features": true,
-    "free_text": null,
-    "shallow_health_bonus": null,
-    "deep_health_bonus": null,
-    "fullness_bonus": null,
-    "fullness_threshold_bonus": null,
-    "supplement": "Base Game",
-    "excluded_by": null,
-    "patch": "1.1",
-    "prereq_check": [
-      {
-        "type": "skill",
-        "options": [
-          "Insight"
-        ],
-        "threshold": {
-          "level_offset": 0
-        }
-      }
-    ],
-    "feature_budget": {
-      "1": {
-        "points": 2,
-        "advanced": false
-      },
-      "2": {
-        "points": 4,
-        "advanced": false
-      },
-      "3": {
-        "points": 6,
-        "advanced": true
-      },
-      "4": {
-        "points": 8,
-        "advanced": true
-      }
-    },
-    "choice_effects": null
-  },
-  {
     "id": "T058",
     "name": "Challenge",
     "level_min": 1,
@@ -2772,7 +2714,7 @@
     "target": "A hostile creature within [Presence Skill Total] meters",
     "effects": "Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times.",
     "builder_notes": null,
-    "special": "When one of your Statements succeeds, you may expend this to Taunt its target once.",
+    "special": null,
     "prereqs": "Presence 2",
     "relevant_skills": "Presence",
     "use_cards": null,
@@ -2785,7 +2727,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2933,7 +2875,7 @@
     "target": "Any number of hostile creatures within [Presence Skill Total] meters",
     "effects": "Make a Presence attack against the Mental Defense of each target. You Frighten each target hit 2 + [Hearts] times.",
     "builder_notes": null,
-    "special": "When one of your Statements succeeds, you may expend this to Frighten its target once.",
+    "special": null,
     "prereqs": "Presence 3",
     "relevant_skills": "Presence",
     "use_cards": null,
@@ -2946,7 +2888,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -2972,7 +2914,7 @@
     "action": "Passive",
     "cost": null,
     "target": null,
-    "effects": "Being a new or unfamiliar face never adds Pressure for your party. Once per social encounter, one of your Rapport Statements has Good Luck twice. If your party wins a social encounter and chooses Disrespect, neither the other side nor onlookers view your party poorly - they view you with sympathy and may grant Good Luck.",
+    "effects": "Being a new or unfamiliar face never adds Pressure for your party. Once per social encounter, one of your Rapport checks in it has Good Luck twice.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Rapport 3",
@@ -2987,7 +2929,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3054,7 +2996,7 @@
     "action": "Passive",
     "cost": null,
     "target": null,
-    "effects": "You have Good Luck on Streetwise flips to spread rumors and change opinions. Successful rumors spread to the immediate venue within an hour, then spread further each day. You also have Good Luck on flips to gather information about the rumor after the fact. Once per social encounter, you may use the rumor for Good Luck twice on one of your Statements (if relevant and believed).",
+    "effects": "You have Good Luck on Streetwise flips to spread rumors and change opinions. Successful rumors spread to the immediate venue within an hour, then spread further each day. You also have Good Luck on flips to gather information about the rumor after the fact. Once per social encounter, you may use the rumor for Good Luck twice on one of your checks in it (if relevant and believed).",
     "builder_notes": null,
     "special": null,
     "prereqs": "Streetwise 3",
@@ -3069,7 +3011,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3138,7 +3080,7 @@
     "target": "Any number of creatures within 2 meters of you",
     "effects": "Make a Presence attack against the Mental Defense of each target. You Taunt each target hit 3 + [Hearts] times.",
     "builder_notes": null,
-    "special": "When one of your Statements succeeds, you may expend this to Taunt every member of the other side once.",
+    "special": null,
     "prereqs": "Presence 4",
     "relevant_skills": "Presence",
     "use_cards": null,
@@ -3151,7 +3093,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -3174,10 +3116,10 @@
     "tags": "Social, Theurgy Spell, Encounter, Subtle",
     "description": "A seemingly innocuous argument or remark serves as the vehicle for a powerful enchantment. The more you convince them, the more your enchantment warps their perception of everything you say, giving you incredibly powerful yet short-lived control over them.",
     "condition": null,
-    "action": "Statement",
+    "action": "A check in a social encounter",
     "cost": null,
     "target": null,
-    "effects": "Make the Statement using Theurgy against the target’s Mental Defense. If the Statement succeeds and your party ultimately wins the social encounter, that person is dominated for the rest of the day, and at the start of each later day you may discard a card to extend it. While dominated, the person treats anything you say as from a close trusted friend and will follow reasonable requests. Once the effect ends, they believe they acted of their own free will.",
+    "effects": "In a social encounter, make a Theurgy check in place of a Persuasion, Presence or Rapport check. If it succeeds and your party wins the encounter, that person is dominated for the rest of the day, and at the start of each later day you may discard a card to extend it. While dominated, the person treats anything you say as from a close trusted friend and will follow reasonable requests. Once the effect ends, they believe they acted of their own free will.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Theurgy 5, Insight 4",
@@ -3192,7 +3134,7 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": "1.2",
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
@@ -10144,7 +10086,7 @@
     "action": "Passive",
     "cost": null,
     "target": null,
-    "effects": "When a Persuasion check or Statement of yours fails, the target believes you were honestly mistaken, not lying.",
+    "effects": "When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Persuasion 2",

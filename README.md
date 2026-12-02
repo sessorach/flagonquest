@@ -13,6 +13,10 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-02 — Social scenes, simplified
+
+Social encounters are now plain Persuasion, Presence or Rapport checks toward a number of successes, with Pressure as the only extra rule; Statements, the special endings and Social Maneuver are gone, and its best ideas are being rebuilt as Techniques for specific kinds of characters.
+
 ### 2026-12-01 — Medicine, Performance and Academics
 
 Anyone can now treat a Poison with a Medicine check, and diseases are gone from the base game. New Techniques: Practiced Physician treats Poisons mid-fight and reads what happened to a body, Work the Crowd sways a crowd and stirs it to act, and Walking Library gives a scholar perfect memory and one guaranteed answer a day.

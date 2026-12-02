@@ -286,6 +286,19 @@ stay a clean decision record.
   doesn't carry) goes in that file's `simNotes`, never silently. A
   prereq the build misses is fine to leave: these are benchmarks, per
   the designer (2026-10-24).
+- **The named cast's roles, for rulebook examples** (designer,
+  2026-12-02: match the example to who'd actually do it). From the
+  sim's sample characters (`design/enemy_sim/SHEETS.md` has their full
+  Skill Totals; check there before quoting a number): Hilde, barbarian,
+  Body melee, Might and Presence; Browndog, fighter, Agility melee,
+  Brawl and Might; Carrick, rogue, Acrobatics/Stealth/Streetwise, the
+  party's Persuasion (4) and Craft; Jackal, alchemist, Mixology and
+  Academics; Felix, monk, Brawl and Meditation, some Rapport; Enith,
+  duelist and warlock, Insight and Sorcery, some Persuasion; Ashleigh,
+  bard and leader, Performance and Rapport (6 each) and Presence;
+  Sable, archer, Archery, Stealth, Insight; Beornhard, old wizard,
+  Sorcery, Academics, Composure; Hanforth, Theurgy healer. A social
+  example goes to Carrick or Ashleigh, not Hilde.
 - **The named cast's pronouns** (for rulebook examples): Hilde,
   Browndog, Carrick, Jackal, Sable, Enith and Ashleigh are she/her;
   Beornhard (an old wizard), Felix and Hanforth are he/him. Per the

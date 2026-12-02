@@ -20,7 +20,6 @@ OUT_OF_COMBAT.update({
     "T040": "Re-purpose Materials", "T043": "Street Runner", "T044": "Wisdom of the Woods",
     "T046": "Artisan's Eye", "T047": "Bespoke Masterpieces", "T048": "Environmental Esoterica",
     "T049": "Gather the Evidence", "T051": "Preparation", "T054": "One of Many Faces",
-    "T057": "Social Maneuver (a Statement's Features)",
     "T061": "A Perfectly Good Explanation", "T085": "Pranic Nourishment",
     "T212": "Walk Without Footprints",
     "T213": "Still as Stone", "T214": "Thread Between Us",
