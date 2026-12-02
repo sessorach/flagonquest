@@ -2875,7 +2875,7 @@
     "target": "Any number of hostile creatures within [Presence Skill Total] meters",
     "effects": "Make a Presence attack against the Mental Defense of each target. You Frighten each target hit 2 + [Hearts] times.",
     "builder_notes": null,
-    "special": null,
+    "special": "When you Down the last enemy of a fight while others are watching, your Presence checks and attacks against anyone who saw it have Good Luck for the rest of the scene, whether you mean to cow them or rally them.",
     "prereqs": "Presence 3",
     "relevant_skills": "Presence",
     "use_cards": null,
