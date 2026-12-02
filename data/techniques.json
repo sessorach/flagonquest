@@ -2612,7 +2612,7 @@
     "action": "2 AP",
     "cost": "Discard a card",
     "target": "A willing humanoid patient adjacent to you",
-    "effects": "Make a Medicine flip with difficulty 11. If you succeed, gain 1 extra success for each 2 you beat the difficulty by; X = total successes. Your target may discard up to X cards, then heals 1 Health for each card discarded, plus 1 Health for each unique suit among cards discarded.",
+    "effects": "Make a Medicine check against a difficulty of 11. If it succeeds, X is 1 plus its Extra Successes. Your target may discard up to X cards, then heals 1 Health for each card discarded, plus 1 Health for each different suit among them.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Medicine 5",
