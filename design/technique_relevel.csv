@@ -17,7 +17,7 @@ Technique,T015,Trout Seeming,Base Game,,2,3,6,6,Athletics:3,,,applied
 Technique,T016,Skin of Stone,Base Game,Encounter,3,4,9,8,Resilience:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T017,Solemn Perseverance,Base Game,,3,4,9,8,"Technique:Solemn Pact,(Resilience|Presence):3",main prereq 3 vs [Level] 4,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T018,Strength from the Slain,Base Game,,3,4,9,8,"Might:3,Resilience:3",main prereq 3 vs [Level] 4,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T019,Toughened Resolve,Base Game,Duplicate,3,5,9,10,(Resilience|Composure):4,,odd: 4 (Target 8) or 5 (10) by Value 9,"Level 5 (18 = 1.8 x Target); sim had it strongest of the family (designer, 2026-12-02)"
+Technique,T019,Toughened Resolve,Base Game,Duplicate,3,5,9,10,(Resilience|Composure):4,,odd: 4 (Target 8) or 5 (10) by Value 9; REVIEW: prereq (Resilience|Composure) 4 under the Level 5 standard,"Level 5 (18 = 1.8 x Target); sim had it strongest of the family (designer, 2026-12-02)"
 Technique,T020,Lay On Hands,Base Game,,4,5,12,10,"Composure:3,Presence:3",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10,"Level 5, justified as is (Second Wind 6 + ally + cleanse - 1 AP ~ 8-10). Prereqs stay Composure 3, Presence 3: a beginner keystone, bought at character start (designer, 2026-12-02)"
 Technique,T021,Mind and Body Unbroken,Base Game,,4,5,12,10,(Resilience|Composure|Meditation):5,,trim or justify: Value ~12 vs 10,"Level 5 unchanged: sim 10-28 pass +1.66 morning Health on Felix, ~0.17 per XP at 10 XP, level with Second Wind (designer, 2026-12-02)"
 Technique,T022,Solemn Covenant,Base Game,,4,5,12,10,"Technique:Solemn Perseverance,AnySkill:5",,trim or justify: Value ~12 vs 10,"Level 5 unchanged: 4 Vigor at 3 a point = 12 full, ~10 realized (designer, 2026-12-02)"
@@ -51,7 +51,7 @@ Technique,T049,Gather the Evidence,Base Game,,3,4,9,8,Academics:4,,odd: 4 (Targe
 Technique,T050,Optimize Blood,Base Game,,3,4,9,8,Medicine:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T051,Preparation,Base Game,,3,4,9,8,Streetwise:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T052,Vanish,Base Game,Encounter,2,3,6,6,Stealth:3,,,applied
-Technique,T053,Bottomless Bottles,Base Game,,4,5,12,10,"Mixology:3,(Streetwise|Academics|Medicine):3,Resilience:2",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10; ITEM/LEVEL LINK: Gold budget tied to Level/X,applied
+Technique,T053,Bottomless Bottles,Base Game,,4,5,12,10,"Mixology:3,(Streetwise|Academics|Medicine):3,Resilience:2",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10; ITEM/LEVEL LINK: Gold budget tied to Level/X,"Level 5, unchanged at 3 Gold a card: 94-110% of the new 20-a-day Target at 6-10 cards with 20% wasted (designer, 2026-12-02)"
 Technique,T054,One of Many Faces,Base Game,,4,5,12,10,Masquerade:5,,trim or justify: Value ~12 vs 10,applied
 Technique,T055,Pressure Point Revitalization,Base Game,,4,5,12,10,Medicine:5,,trim or justify: Value ~12 vs 10,applied
 Technique,T056,Preternatural Reflexes,Base Game,,5,5,15,10,"Awareness:5,Insight:5,Composure:5",,trim: Value ~15 vs 10,applied

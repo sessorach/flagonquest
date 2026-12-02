@@ -15,93 +15,170 @@ full log. See `git log` for the commit-by-commit detail.
 
 ### 2026-12-02 — Social scenes simplified, and cheaper Techniques
 
-Social encounters are now plain Persuasion, Presence or Rapport checks toward a number of successes, with Pressure as the only extra rule, and Presence's combat Techniques picked up uses outside a fight. Techniques now cost 2 XP a Level instead of 3, so no single Technique ties up more than 10 XP; every Technique was re-Leveled to keep its price, and the biggest ones are being trimmed to fit.
+Social scenes got simpler, and Techniques got cheaper.
+
+- Social encounters are now plain Persuasion, Presence or Rapport checks toward a number of successes, with Pressure as the only extra rule.
+- Statements, the special endings and Social Maneuver are gone, and Social Maneuver's best ideas are being rebuilt as Techniques for specific kinds of characters.
+- Presence's combat Techniques picked up uses outside a fight, like calling someone out or holding a gate.
+- Techniques now cost 2 XP a Level instead of 3, so no single Technique ties up more than 10 XP; everything was re-Leveled to keep its price, and the biggest ones are being trimmed to fit.
 
 ### 2026-12-01 — Medicine, Performance and Academics
 
-Anyone can now treat a Poison with a Medicine check, and diseases are gone from the base game. New Techniques: Practiced Physician treats Poisons mid-fight and reads what happened to a body, Work the Crowd sways a crowd and stirs it to act, and Walking Library gives a scholar perfect memory and one guaranteed answer a day.
+New ways to use three Skills outside a fight.
+
+- Anyone can now treat a Poison with a Medicine check, and diseases are gone from the base game.
+- Practiced Physician treats Poisons mid-fight and reads what happened to a body.
+- Work the Crowd sways a crowd and stirs it to act.
+- Walking Library gives a scholar perfect memory and one guaranteed answer a day.
 
 ### 2026-11-29 — Crafting and Awareness Techniques
 
-Crafters can now work at a campsite or bare-handed (Campfire Forge, then Craftsman Needs No Tools), split materials into smaller ones, tune the party's weapons before a fight, and make Caltrops out of scrap; Re-purpose Materials now says plainly what you get back. Awareness got its first non-combat Techniques: Instantaneous Observation searches a room at a glance, and Ever Watchful keeps you from being caught off guard.
+More for crafters, and Awareness's first Techniques outside a fight.
+
+- Crafters can work at a campsite (Campfire Forge) or bare-handed (Craftsman Needs No Tools), split materials into smaller ones, and tune the party's weapons before a fight.
+- Scraptrops makes Caltrops out of scrap, and Re-purpose Materials now says plainly what you get back.
+- Instantaneous Observation searches a room at a glance, and Ever Watchful keeps you from being caught off guard.
 
 ### 2026-11-27 — Rogue tools: Saboteur, Wax Impression, Hidden Compartment
 
-Three new Techniques for the Craft and Stealth rogue: Saboteur sets Traps in moments and springs them on cue, Wax Impression copies a key or seal from a close look, and Hidden Compartment builds hiding places into your gear. Mundane objects can now be rigged as Traps by anyone, Traps are a little harder to spot, and the Poison Techniques (Beast Venom, Corrupted Blood) were reworked for the new Poison rules.
+Three new Techniques for the Craft and Stealth rogue, and a few Trap and Poison updates.
+
+- Saboteur sets Traps in moments and springs them on cue.
+- Wax Impression copies a key or seal from a close look.
+- Hidden Compartment builds hiding places into your gear.
+- Anyone can now rig a mundane object as a Trap, Traps are a little harder to spot, and Beast Venom and Corrupted Blood were reworked for the new Poison rules.
 
 ### 2026-11-25 — Poisons, tidied
 
-Poisons now work one way: prepare a weapon ahead of time and it stays poisoned through its next fight, with every Poison's strength set by its Level instead of a separate Potency and Concentration. The seven Poisons are each their own item now, tuned against the simulator, and the Techniques and items that use them were rewritten to match.
+Poisons now work one way.
+
+- Prepare a weapon ahead of time and it stays poisoned through its next fight.
+- Each Poison's strength comes from its Level, with no separate Potency or Concentration.
+- The seven Poisons are each their own item now, tuned against the simulator.
+- The Techniques and items that use Poisons were rewritten to match.
 
 ### 2026-11-24 — Traps, and version 1.3
 
-Traps are a new kind of item: each has a spot difficulty, an attack against Vigilant Defense and a disarm difficulty, and can be set again after it goes off. The first five are Tripwire Bells, the Grenade Rig, the Snare, the Bear Trap and the Needle Lock, and the Teleport rules now say what a teleport leaves behind and what it takes along. Everything on this branch since the last site update is now tagged version 1.3.
+Traps are a new kind of item, and this branch's work is now version 1.3.
+
+- Each Trap has a spot difficulty, an attack against Vigilant Defense and a disarm difficulty, and can be set again after it goes off.
+- The first five are Tripwire Bells, the Grenade Rig, the Snare, the Bear Trap and the Needle Lock.
+- The Teleport rules now say what a teleport leaves behind and what it takes along.
 
 ### 2026-11-23 — A read through Athletics, and a Show available toggle
 
-The Techniques tab on the live site now has a Meet prereqs filter that lists only what your character can take, and stops listing a Technique you already know unless it can be taken again. Wounded no longer lowers Speed: it's Bad Luck on all flips and -2 to all Defenses, after the simulator showed the Speed penalty changed almost nothing but felt punishing at the table. On this branch, started reading through the Athletics Techniques: Bound Across Mountains, Canopy Creeper and Trout Seeming now match the current jumping, climbing and swimming rules. Earthen Mantle Approach was cut, since flat elemental Resist kept stacking toward immunity.
+A filter on the live site, a lighter Wounded, and an Athletics read-through.
+
+- The Techniques tab has a Meet prereqs filter, and stops listing a Technique you already know unless it can be taken again.
+- Wounded no longer lowers Speed: the simulator showed it changed almost nothing but felt punishing at the table.
+- Bound Across Mountains, Canopy Creeper and Trout Seeming now match the current jumping, climbing and swimming rules.
+- Earthen Mantle Approach was cut, since flat elemental Resist kept stacking toward immunity.
 
 ### 2026-11-20 — Mutagens for alchemists
 
-Added Mutagenesis, a Level 1 Technique that lets an alchemist brew Mutagens only they can drink: an hour of something they don't normally carry. There are thirteen so far, from Tough Hide (heavy armor without the Might for it) and Quickened Blood (a free move every turn) and Bestial Claws to small utilities like Night Eyes and Gills. Also made Reformulate's change wear off at the end of the encounter, so it can't turn one material's goods into another's for good.
+Alchemists can brew Mutagens only they can drink.
+
+- Mutagenesis is a Level 1 Technique, and each Mutagen gives an hour of something you don't normally carry.
+- There are thirteen so far, from Tough Hide (heavy armor without the Might for it), Quickened Blood (a free move every turn) and Bestial Claws to small utilities like Night Eyes and Gills.
+- Reformulate's change now wears off at the end of the encounter, so it can't turn one material's goods into another's for good.
 
 ### 2026-11-19 — Alchemists get cheaper bottles and a way to change their minds
 
-Bottomless Bottles now makes 3 Gold of alchemy items per card instead of 4, bringing it close to what a Level 4 Technique should be worth over a day, with prereqs low enough to take at character creation. New Level 1 Technique Reformulate turns one potion or Grenade you're holding into another once a fight, for the alchemist who packed the wrong thing.
+Two alchemist changes.
+
+- Bottomless Bottles now makes 3 Gold of alchemy items per card instead of 4, close to what its Level should be worth over a day, with prereqs low enough to take at character creation.
+- Reformulate turns one potion or Grenade you're holding into another once a fight, for the alchemist who packed the wrong thing.
 
 ### 2026-11-18 — Alchemists keep pace
 
-Started Mixology's review: Mighty Mixologist now grows with your Mixology, giving Grenades +1 damage (+2 at higher Mixology) and more range, so an alchemist's bombs keep up with a spellcaster's damage later in the game.
+Started Mixology's review.
+
+- Mighty Mixologist now grows with your Mixology, giving Grenades +1 damage (+2 at higher Mixology) and more range, so an alchemist's bombs keep up with a spellcaster's.
 
 ### 2026-11-17 — Stealth review finished, and a check on the new Techniques' Levels
 
-Finished the one-at-a-time read of Stealth (Part of the Scenery in, Quiet Work and Second Shadow benched), then checked the Levels of everything added this week. Warding Circle dropped to Level 2 with no stacking, and cards spent on cheap card-spending Techniques are now priced as the spare cards they usually are.
+Finished Stealth and checked the week's new Levels.
+
+- Part of the Scenery is in; Quiet Work and Second Shadow are benched.
+- Warding Circle dropped to Level 2 with no stacking.
+- Cards spent on cheap card-spending Techniques are now priced as the spare cards they usually are.
 
 ### 2026-11-16 — A read through Stealth, and combat gets its own chapter heading
 
-Went through the Stealth Techniques one at a time: tidied Legerdemain, Shadow's Path and Distraction, added Up Your Sleeve, and made Vanish a Level 2 escape so it no longer does the same job as Cloak and Dagger. In the rulebook, the fighting rules now sit under their own Combat heading, with Making an Attack laid out as three steps.
+A one-at-a-time read of Stealth, and a tidier combat chapter.
+
+- Legerdemain, Shadow's Path and Distraction were tidied, and Up Your Sleeve was added.
+- Vanish is now a Level 2 escape, so it no longer does the same job as Cloak and Dagger.
+- The fighting rules sit under their own Combat heading, with Making an Attack laid out as three steps.
 
 ### 2026-11-15 — What each Skill is for, with new Techniques for Meditation and Persuasion
 
-Wrote down a guarded core for every Skill so new Techniques land in the right one, then started filling the thinnest Skills. Meditation got an out-of-combat identity and three odd Techniques; Persuasion, which had almost nothing of its own, got four Techniques and two Social Maneuver Features.
+Wrote down a guarded core for every Skill so new Techniques land in the right one, then started filling the thinnest Skills.
 
 - Meditation: Walk Without Footprints (send a visible image of yourself to talk at a distance), Still as Stone (a trance that passes for death), Thread Between Us (two people who feel when the other is hurt), and Minor Oracle can now be done with it.
-- Persuasion: Straight Face, Stall, Cover Story and The Long Con, plus Foot in the Door and Plant the Idea as Social Maneuver Features.
-- Masquerade: Dead Ringer, for passing as a real, specific person, and Wear It Well, which makes a prepared disguise quick to put on and hard to slip out of.
+- Persuasion: Straight Face, Stall, Cover Story and The Long Con, plus two Social Maneuver Features.
+- Masquerade: Dead Ringer, for passing as a real, specific person, and Wear It Well, for a prepared disguise that's quick to put on.
 - Streetwise: Read the Room, I Know a Guy, Safe House and Ear to the Ground, for the people side of a city.
 - Fixed the Athletics and Stealth descriptions to match their identities.
 
 ### 2026-11-14 — Back to content: two Theurgist Styles and four ways to spend a card
 
-Finished the Styles pass with Warding Circle and Wellspring for the Theurgist, then added four cheap Techniques that give any character something to spend a card on: Quick Step (a free move), Roll With It (Bad Luck on an attack against you), Shake It Off (clear debuffs) and Focused Casting (Good Luck on a spell).
+Finished the Styles pass and added cheap card-spending Techniques.
+
+- Warding Circle and Wellspring finish the Theurgist's Styles.
+- Quick Step (a free move), Roll With It (Bad Luck on an attack against you), Shake It Off (clear debuffs) and Focused Casting (Good Luck on a spell) give any character something to spend a card on.
 
 ### 2026-11-13 — Checking the value table from the ground up
 
-Measured what a point of each base stat is worth by changing it on a character and replaying the same days, then held the results against the balance table. Damage being worth two Accuracy holds, and so do Good Luck, extra attacks and Physical Resist on a hard day; Health, Defense and Speed prices need another look.
+Measured what a point of each base stat is worth by changing it on a character and replaying the same days.
+
+- Damage being worth two Accuracy holds, and so do Good Luck, extra attacks and Physical Resist on a hard day.
+- Health, Defense and Speed prices need another look.
 
 ### 2026-11-12 — Where Crippled and Slowed pay, and luck instead of minus numbers
 
-Tested Crippled and Slowed against mixed enemy groups: they do little against a crowd of small enemies and as much as a skill rank against one big enemy when the party plays around them. Then tried the designer's simpler versions: Crippled as Bad Luck and Vulnerable as Good Luck make one stack worth twice as much, and Hasted as a free first move works where +1 Speed didn't; all still proposals.
+Tested Crippled and Slowed against mixed enemy groups, then the designer's simpler versions.
+
+- They do little against a crowd of small enemies, and as much as a skill rank against one big enemy when the party plays around them.
+- Crippled as Bad Luck and Vulnerable as Good Luck make one stack worth twice as much.
+- Hasted as a free first move works where +1 Speed didn't; all of these are still proposals.
 
 ### 2026-11-11 — Debuffs pushed to the limit, and a tidier simulator
 
-Tried every rule change for Crippled and Slowed we could think of, and none makes one Wing Clip or Hamstring worth a skill rank; the two best (Crippled stops an enemy attacking at 3 stacks, Slowed also lowers Dodge) get to about half. Also cleared out the simulator: one enemy builder instead of four, finished studies archived, every result checked unchanged against fixed-seed runs.
+Tried every rule change for Crippled and Slowed we could think of, and cleaned up the simulator.
+
+- None makes one Wing Clip or Hamstring worth a skill rank; the two best (Crippled stops an enemy attacking at 3 stacks, Slowed also lowers Dodge) get to about half.
+- The simulator now has one enemy builder instead of four, finished studies are archived, and every result checked unchanged against fixed-seed runs.
 
 ### 2026-11-10 — What a few more XP buy
 
-Measured every effect over whole adventuring days made threatening with an extra enemy or two, and what 3 or 6 more XP buy when the party loses a quarter of its days: a skill rank or a Stat saves more days than a debuff Battle Maneuver, at Level 2 and Level 3.
+Measured every effect over whole adventuring days made threatening with an extra enemy or two.
+
+- When the party loses a quarter of its days, a skill rank or a Stat saves more days than a debuff Battle Maneuver, at Level 2 and Level 3.
 
 ### 2026-11-09 — Potions in the simulator
 
-Gave the sample parties two Healing Potions each (worth a lot, mostly drunk between fights or fed to a Downed friend, which the [Potion] tag now allows) and rebuilt the enemy table around firm targets for how often each side hits and how hard. The simulator now plays a whole adventuring day as one pool of cards, enemies attack once a turn, an audit fixed a handful of places where it didn't follow the rules, and every test now fights the monster manual's enemies.
+Gave the sample parties Healing Potions and rebuilt the enemy table around firm targets.
+
+- Each party carries two Healing Potions, worth a lot, mostly drunk between fights or fed to a Downed friend, which the [Potion] tag now allows.
+- The enemy table is built around firm targets for how often each side hits and how hard.
+- The simulator plays a whole day as one pool of cards, enemies attack once a turn, an audit fixed a few places that didn't follow the rules, and every test fights the monster manual's enemies.
 
 ### 2026-11-08 — Heavy armor from Level 3, a flatter enemy curve
 
-Enemies only wear Heavy armor from Level 3, which made the slow armored fights at Levels 1-2 shorter and safer; then pencilled in a flatter enemy table from Level 2, a little less Defense and Resist paid back in Health, which lets a party at the bottom of its XP band win far more days. Re-measured every enemy Ability, gave monsters area attacks and pushes, and pencilled in harder enemy hits (fewer, two to three times as big).
+Enemy armor and the enemy curve got easier at low Levels.
+
+- Enemies only wear Heavy armor from Level 3, which made the slow armored fights at Levels 1-2 shorter and safer.
+- A flatter enemy table from Level 2 (a little less Defense and Resist, paid back in Health) lets a party at the bottom of its XP band win far more days.
+- Every enemy Ability was re-measured, monsters got area attacks and pushes, and harder enemy hits (fewer, two to three times as big) are pencilled in.
 
 ### 2026-11-07 — Elites and debuffs
 
-Elites and solo bosses can no longer buy their way out of debuffs, which was most of what made a heavily armored elite knight such a slog, and two of the sample characters now carry Fire weapons, the game's answer to heavy armor; a point more enemy budget, now the default, wins back the notch of danger those took off. Every enemy's armor and gear now comes out of its Ability budget with nothing paid out of Health, and Heavy armor costs more, which trims the slowest armored fights.
+Elites lost their way out of debuffs, and enemy armor is paid for from the Ability budget.
+
+- Elites and solo bosses can no longer buy their way out of debuffs, which was most of what made a heavily armored elite knight such a slog.
+- Two sample characters carry Fire weapons, the game's answer to heavy armor, and a point more enemy budget wins back the danger those took off.
+- Enemy armor and gear come out of the Ability budget with nothing paid from Health, and Heavy armor costs more.
 
 ### 2026-11-06 — Bigger budgets for elites and bosses
 

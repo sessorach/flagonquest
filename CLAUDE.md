@@ -1123,6 +1123,10 @@ Two recurring environment quirks worth knowing:
     estimates for the simulator, then retuned the simulator's own math
     to match." That's the whole point of the entry; the reader should be
     able to stop there.
+  - **Use bullets** (designer, 2026-12-02): a month of entries went
+    out as one paragraph and were harder to scan, so the body is a
+    one-line gist plus bullets, each a single sentence, within the
+    limits below. Fragments are fine.
   - **Bullets** (optional, only if the summary alone loses something
     worth keeping): one bullet per genuinely separate piece of work that
     day, each a single plain sentence. A simple day-spanning change
