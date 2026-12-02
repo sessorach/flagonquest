@@ -11969,3 +11969,5 @@ Caltrops (I277, Trap, Level 1-5) and Scraptrops (T236, Level 1), 2026-11-28: by 
 ## Vigor repriced to 3 a point (2026-12-02)
 
 Techniques moved to 2 XP a Level with Target 2 x Level, so refunding a Level N Technique is worth 1.5 x 2N = 3N (the refund rule) for N Vigor: 3 a point at every Level, down from 4.5. The rule (spend Vigor equal to the Level) stays. Sources at 3: Solemn Covenant, 4 a fight, 12 at full use and about 10 realized, on its Level 5 Target of 10, unchanged; Warpath, 3 a Down, checked at its trim; Soul Soup, [Level] + 1, now 6 at Level 1 (was 9), on the item review list.
+
+The Toughened family at 2 XP a Level (2026-12-02): pool value (Shallow 5, Deep 4) over Target. Body +3 Deep, 12, Level 3: 2.0. Resolve +2 Shallow +2 Deep, 18, moved to Level 5: 1.8 (the sim's 10-28 pass had it the strongest of the three, so a little under is fine). Spirit +5 Shallow trimmed to +4, 20, Level 5: 2.0. The old family ran at about 2.0-2.1.
