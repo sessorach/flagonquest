@@ -5526,11 +5526,11 @@
     "action": "0 AP - Interrupt (any time)",
     "cost": "Discard a card",
     "target": null,
-    "effects": "Choose another Theurgy Spell you know with Level no greater than 4 and taking no more than 2 AP to cast. This Spell has the same effects as that Spell; if that Spell has costs you must also pay them; that Spell is not expended.",
+    "effects": "Cast a copy of another Theurgy Spell you know, of Level 4 or lower and taking no more than 2 AP. The copy takes no AP, but you still pay that Spell's other costs. That Spell isn't expended, and you can copy it even if it already is.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Theurgy 5, Sorcery 5",
-    "relevant_skills": "Theurgy, Sorcery",
+    "prereqs": "Theurgy 5",
+    "relevant_skills": "Theurgy",
     "use_cards": true,
     "healing": null,
     "features": null,
@@ -5541,21 +5541,12 @@
     "fullness_threshold_bonus": null,
     "supplement": "Base Game",
     "excluded_by": null,
-    "patch": null,
+    "patch": "1.3",
     "prereq_check": [
       {
         "type": "skill",
         "options": [
           "Theurgy"
-        ],
-        "threshold": {
-          "base": 5
-        }
-      },
-      {
-        "type": "skill",
-        "options": [
-          "Sorcery"
         ],
         "threshold": {
           "base": 5
