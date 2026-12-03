@@ -124,7 +124,7 @@ Technique,T123,Wall of Shadows,Base Game,"Sorcery Spell, Encounter",2,3,6,6,"Sor
 Technique,T124,Warmage's Reserves,Base Game,Sorcery Spell,2,3,6,6,"Sorcery:3,Academics:2",,ITEM/LEVEL LINK: refund by Level,applied
 Technique,T125,Summon Elemental Warrior,Base Game,"Sorcery Spell, Encounter",3,4,9,8,Sorcery:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T126,Wall of Ice,Base Game,"Sorcery Spell, Encounter",3,4,9,8,Sorcery:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T127,Wall of Fire,Base Game,"Sorcery Spell, Encounter",4,5,12,10,Sorcery:5,,trim or justify: Value ~12 vs 10,applied
+Technique,T127,Wall of Fire,Base Game,"Sorcery Spell, Encounter",4,4,12,8,Sorcery:4,,trim or justify: Value ~12 vs 10,"Level 4: the walls sit at 1-2, 3 and 4, not a capstone (designer, 2026-12-03). No AP escape; the wall attacks Vital at Accuracy 7 (3 + Level) on appearing, on each space entered and on ending a turn there, for 3 + [Mind] Fire. Priced on 3 attacks a fight vs Vital ~16 (38%) and Fire Resist 5: ~7-9 vs 8; each extra attack ~2.3"
 Technique,T128,Lawman's Hand,Base Game,Style,2,3,6,6,Medicine:3,,,applied
 Technique,T129,Disciple of the Flowing Hand,Base Game,Style,3,4,9,8,(Acrobatics|Brawl):4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T130,Furious Rage,Base Game,Style,2,3,6,6,"Might:3,Resilience:2",,,applied

@@ -14,6 +14,10 @@ stale duplicate here.
 
 Per the designer: when a player's check would be "opposed" by an NPC (hiding something from the town guard, sneaking past a lookout), the player makes the check and the NPC is a fixed difficulty, about 8 + the NPC's Skill Total, the way Defenses are worked out. The GM doesn't flip. Not very perceptive guards might count as Awareness 3-4, so a player who clears 11-12 gets past them. The designer keeps this as GM guidance, not a rule: it's downstream of how checks already work. The rulebook's "Stealth and Being Aware" still describes opposed checks, so the two read differently for now.
 
+## Hazards ignore most luck (2026-12-03)
+
+A hazard is a neutral part of the battlefield, not a creature: a Trap, a Poison, Earthquake's tremors, a Wall of Fire. It makes its own attacks at a fixed Accuracy, with no Skill and so no suit, so it never scores Extra Successes. As a soft guideline it also ignores most sources of Good and Bad Luck: a Frightened creature's Bad Luck against whoever Frightened it, or a Technique that gives an ally Good Luck on their next attack, has nothing to latch onto. The GM can still rule that something specifically about the hazard (a ward against fire, a creature that's blinded) changes it. (→ DESIGNER_NOTES, "A runaway hazard makes its own attacks")
+
 ## Planning loot: Materials vs. Gold
 
 Surfaced while reviewing whether Crafting Schools' XP cost pays off

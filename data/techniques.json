@@ -5890,18 +5890,18 @@
   {
     "id": "T127",
     "name": "Wall of Fire",
-    "level_min": 5,
-    "level_max": 5,
+    "level_min": 4,
+    "level_max": 4,
     "tags": "Sorcery Spell, Encounter",
     "description": "You conjure a curtain of burning fire, threatening to incinerate anyone who passes through it.",
     "condition": null,
     "action": "2 AP",
     "cost": null,
     "target": "Up to [Sorcery Skill Total] connected spaces within [Sorcery Skill Total] meters; each 3 meters tall",
-    "effects": "You summon a wall of fire lasting for the scene. Creatures in the area when it begins may spend 1 AP (interrupt) to Shift 1 meter. Anyone in the area when the wall appears, moves/is Pushed into the area, or ends their turn there takes 3 + [your Mind] Fire damage.",
+    "effects": "You summon a wall of fire lasting for the encounter. The wall makes an attack against a creature's Vital Defense, with an Accuracy of 7, when the wall appears in its space, each time it enters one of the wall's spaces, and when it ends its turn in one. If it hits, it deals 3 + [your Mind] Fire damage.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Sorcery 5",
+    "prereqs": "Sorcery 4",
     "relevant_skills": "Sorcery",
     "use_cards": null,
     "healing": null,
@@ -5921,7 +5921,7 @@
           "Sorcery"
         ],
         "threshold": {
-          "base": 5
+          "base": 4
         }
       }
     ],
