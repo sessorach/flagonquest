@@ -54,7 +54,7 @@ Technique,T052,Vanish,Base Game,Encounter,2,3,6,6,Stealth:3,,,applied
 Technique,T053,Bottomless Bottles,Base Game,,4,5,12,10,"Mixology:3,(Streetwise|Academics|Medicine):3,Resilience:2",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10; ITEM/LEVEL LINK: Gold budget tied to Level/X,"Level 5, unchanged at 3 Gold a card: 94-110% of the new 20-a-day Target at 6-10 cards with 20% wasted (designer, 2026-12-02)"
 Technique,T054,One of Many Faces,Base Game,,4,4,12,8,Masquerade:5,,trim or justify: Value ~12 vs 10,"Level 4; cut ""make your checks with Masquerade"" in a social encounter (Skill substitution) (designer, 2026-12-02). REVIEW: prereq Masquerade 5 above the Level 4 standard"
 Technique,T055,Pressure Point Revitalization,Base Game,,4,5,12,10,Medicine:5,,trim or justify: Value ~12 vs 10,"Level 5, ~1.5x Second Wind (~9-10). Reworded to standard Extra Successes (designer, 2026-12-02)"
-Technique,T056,Preternatural Reflexes,Base Game,,5,5,15,10,"Awareness:5,Insight:5,Composure:5",,trim: Value ~15 vs 10,applied
+Technique,T056,Preternatural Reflexes,Base Game,,5,5,15,10,"Awareness:5,Insight:5,Composure:5",,trim: Value ~15 vs 10,"Level 5, effect unchanged (~9-10: 3 AP head start + awareness); prereqs Awareness 5, Insight 4 (was Awareness, Insight, Composure 5) (designer, 2026-12-03)"
 Technique,T058,Challenge,Base Game,"Encounter, Social",1,1,3,2,Presence:2,"L1 prereqs: 1 Skill(s), top 2",,applied
 Technique,T059,Follower,Base Game,,1,1,3,2,(Presence|Rapport):2,"L1 prereqs: 1 Skill(s), top 2",,applied
 Technique,T060,Follower: Knack,Base Game,Duplicate,1,1,3,2,Technique:Follower,,,applied
