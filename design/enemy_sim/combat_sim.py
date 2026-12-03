@@ -1081,7 +1081,8 @@ def _perfect_strike(pc, need, importance, skill):
 def _raise_spirits(attacker, pcs, need, big):
     """Raise Spirits (T069): "For 1 AP as an interrupt when an ally within
     [Performance Skill Total] meters declares an attack, you may give them
-    Good Luck on the attack." Per the designer (2026-10-09) she boosts
+    Good Luck twice on the attack" (twice since 2026-12-03; tunables
+    RAISE_SPIRITS_LUCK = 1 is the old card). Per the designer (2026-10-09) she boosts
     anyone, but holds her last AP for a big attack (an Encounter
     Technique, like Beornhard's War Magic) while an ally still has one.
     Spends from her persistent AP pool. Returns the Good Luck given."""
@@ -1100,7 +1101,7 @@ def _raise_spirits(attacker, pcs, need, big):
         b['ap_bank'] -= 1
         b['raises'] = b.get('raises', 0) + 1
         _note(attacker, f"Good Luck from {b['name']}'s Raise Spirits")
-        return 1
+        return T.RAISE_SPIRITS_LUCK
     return 0
 
 

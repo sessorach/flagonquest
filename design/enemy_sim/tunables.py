@@ -600,6 +600,11 @@ PROTECTED_DECAYS = True
 # A run can set any of these without editing this file:
 # SIM_SET="HEALING_MAGIC_ENCOUNTER=1,TRACK_SHARES=True" python3 ...
 # (pool workers inherit the environment, so they get it too).
+# Raise Spirits' Good Luck per 1 AP (designer, 2026-12-03: twice, so each
+# AP pays; 1 is the old card, which lost value per use).
+RAISE_SPIRITS_LUCK = 2
+
+
 def _env_overrides():
     import ast
     import os

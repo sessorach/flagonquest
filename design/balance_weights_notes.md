@@ -11971,3 +11971,8 @@ Caltrops (I277, Trap, Level 1-5) and Scraptrops (T236, Level 1), 2026-11-28: by 
 Techniques moved to 2 XP a Level with Target 2 x Level, so refunding a Level N Technique is worth 1.5 x 2N = 3N (the refund rule) for N Vigor: 3 a point at every Level, down from 4.5. The rule (spend Vigor equal to the Level) stays. Sources at 3: Solemn Covenant, 4 a fight, 12 at full use and about 10 realized, on its Level 5 Target of 10, unchanged; Warpath, 3 a Down, checked at its trim; Soul Soup, [Level] + 1, now 6 at Level 1 (was 9), on the item review list.
 
 The Toughened family at 2 XP a Level (2026-12-02): pool value (Shallow 5, Deep 4) over Target. Body +3 Deep, 12, Level 3: 2.0. Resolve +2 Shallow +2 Deep, 18, moved to Level 5: 1.8 (the sim's 10-28 pass had it the strongest of the three, so a little under is fine). Spirit +5 Shallow trimmed to +4, 20, Level 5: 2.0. The old family ran at about 2.0-2.1.
+
+## Raise Spirits at Good Luck twice (2026-12-03, sim)
+
+The designer kept it an AP use (it gives a bard with weak combat stats something to do) and made the 1 AP Interrupt give Good Luck twice: by THE TABEL, 3.6 for 2.75 of AP. `tunables.RAISE_SPIRITS_LUCK` (2; 1 is the old card). Measured with `tools/technique_pass.py --ids T069 --score day --all-hosts -n 600` on Ashleigh (L3, proposed), taking it off, in morning Health a day: Good Luck once -0.33, twice -0.28, three times -0.18 (each +-0.07). She fires it about 11 times a fight. So in the sim the card still costs her party a little at any payoff: what changes is how she spends AP and where she stands, not the Good Luck. The sim's Raise Spirits play (when she spends, whether she'd do better attacking) is worth a look before trusting the number.
+

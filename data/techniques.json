@@ -3160,7 +3160,7 @@
     "action": "Passive (or 1 AP Interrupt)",
     "cost": null,
     "target": null,
-    "effects": "You may always use Performance to Support an ally (even when it makes little sense), with Good Luck on the flip. For 1 AP as an interrupt when an ally within [Performance Skill Total] meters declares an attack, you may give them Good Luck on the attack.",
+    "effects": "You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Performance 3, Presence 3",
