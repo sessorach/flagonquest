@@ -86,7 +86,7 @@ Technique,T085,Pranic Nourishment,Base Game,Discipline,2,3,6,6,Meditation:3,,,ap
 Technique,T086,Great Old Oak School - Bark Turns the Blade,Base Game,"Discipline, Encounter",2,3,6,6,Meditation:3,,,applied
 Technique,T087,Shugen School - Water Fills the Empty Vessel,Base Game,"Discipline, Encounter",2,3,6,6,Meditation:3,,,applied
 Technique,T088,Snake School - Heelbiter,Base Game,"Martial, Encounter",2,3,6,6,"Brawl:3,Insight:2",,,applied
-Technique,T089,Snake School - Slithering Hands,Base Game,"Martial, Encounter",4,5,12,10,"Brawl:5,Insight:4",,trim or justify: Value ~12 vs 10,applied
+Technique,T089,Snake School - Slithering Hands,Base Game,"Martial, Encounter",4,5,12,10,"Brawl:5,Insight:4",,trim or justify: Value ~12 vs 10,"Level 5 unchanged: 9.3-14.1 a use vs Target 10.8 (with the unarmored +0.8), 86-130% funded (designer, 2026-12-03)"
 Technique,T090,Corrupted Blood,Base Game,Discipline,3,4,9,8,"Meditation:4,Resilience:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T091,Shugen School - Dawn Wind Bends the Grass,Base Game,"Discipline, Encounter",3,4,9,8,Meditation:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T092,Snake School - Turn the Tables,Base Game,"Martial, Encounter",3,4,9,8,"Brawl:4,Insight:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
