@@ -4260,7 +4260,7 @@
     "action": "1 AP",
     "cost": "Discard X cards (maximum [half your Meditation Skill Total])",
     "target": null,
-    "effects": "At the start of each of your next X turns, you heal 2 Health. You also heal 1 Health immediately for each Heart discarded.",
+    "effects": "At the start of each of your next X turns, you heal 1 Health. You also heal 1 Health immediately for each Heart discarded.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Meditation 5",

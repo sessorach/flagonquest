@@ -90,7 +90,7 @@ Technique,T089,Snake School - Slithering Hands,Base Game,"Martial, Encounter",4,
 Technique,T090,Corrupted Blood,Base Game,Discipline,3,4,9,8,"Meditation:4,Resilience:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T091,Shugen School - Dawn Wind Bends the Grass,Base Game,"Discipline, Encounter",3,4,9,8,Meditation:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T092,Snake School - Turn the Tables,Base Game,"Martial, Encounter",3,4,9,8,"Brawl:4,Insight:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T093,Great Old Oak School - Sap Seals the Wound,Base Game,Discipline,4,5,12,10,Meditation:5,,trim or justify: Value ~12 vs 10,applied
+Technique,T093,Great Old Oak School - Sap Seals the Wound,Base Game,Discipline,4,5,12,10,Meditation:5,,trim or justify: Value ~12 vs 10,"Level 5; heals 1 a turn, not 2 (spare-card pricing: X=3 86%, X=4 120% of 10) (designer, 2026-12-03)"
 Technique,T094,Conjure Armament,Base Game,Duplicate,1,1,3,2,"(Sorcery|Theurgy):2,Craft:1","L1 prereqs: 2 Skill(s), top 2","REVIEW: L1 prereq (Sorcery|Theurgy):2,Craft:1 -> (Sorcery|Theurgy):1,Craft:1 (Full: (Sorcery or Theurgy) 1, Craft 1)",applied
 Technique,T095,Placeholder's Tender Telekinesis,Base Game,Duplicate,1,1,3,2,"(Sorcery|Theurgy):2,Might:1","L1 prereqs: 2 Skill(s), top 2","REVIEW: L1 prereq (Sorcery|Theurgy):2,Might:1 -> (Sorcery|Theurgy):1,Might:1 (Full: (Sorcery or Theurgy) 1, Might 1)",applied
 Technique,T096,Placeholder's Wizardly Witchlight,Base Game,,1,1,3,2,"(Sorcery|Theurgy):2,Awareness:1","L1 prereqs: 2 Skill(s), top 2","REVIEW: L1 prereq (Sorcery|Theurgy):2,Awareness:1 -> (Sorcery|Theurgy):1,Awareness:1 (Full: (Sorcery or Theurgy) 1, Awareness 1)",applied
