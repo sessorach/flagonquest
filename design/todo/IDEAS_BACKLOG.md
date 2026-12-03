@@ -464,6 +464,10 @@ Kept Artisanal Training as is for now (designer, 2026-11-28). When Backgrounds g
 
 At Good Luck twice per AP, Raise Spirits still reads slightly negative on Ashleigh (-0.28 morning Health a day; -0.18 even at three times). Check how the sim plays it before trusting that: she fires on any attack that could miss (`need > 1`), holds 1 AP for an ally's big attack, and spends leftover AP on staying in range. A smarter version saves it for allies' big attacks. If it's still negative, the card needs another shape (e.g. its Support half covering allies' attacks). Notes: balance_weights_notes, "Raise Spirits at Good Luck twice".
 
+## Summons pass (2026-12-03)
+
+None of the summoned creatures has a stat block: the Earthen Golem, the Slime, the Spectre, the Elemental Warrior and the rest are only names, so the nine Summon Techniques can't be priced. Write a stat block for each, scaled to its Technique's Level (the enemy point-buy in ENEMY_ENCOUNTER_DESIGN.md is the obvious starting place), price each Technique against it, and pick up the Summoner Style and Druid summon capstone ideas from "Style coverage by archetype" while there. Summon Earthen Golem sits at Level 5 provisionally until then (technique_relevel.csv).
+
 ## Paladin pass (2026-12-01)
 
 Rapport is meant to be shared with the paladin archetype, but none of the paladin-flavored cards use it: Lay On Hands asks Composure and Presence, Solemn Pact and Solemn Perseverance have no Rapport. Rapport only shows up as a secondary prereq on bond and leader cards (Follower, Forward!, Commander's Gambit, Wellspring, Telepathic Link, Thread Between Us). Look at how a paladin is built and where Rapport belongs.

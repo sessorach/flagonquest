@@ -100,7 +100,7 @@ Technique,T099,Ritual Magic,Base Game,Style,2,3,6,6,"(Sorcery|Theurgy):3,(Medita
 Technique,T100,Spellblade,Base Game,Martial,2,3,6,6,"(Acrobatics|Archery|Melee):3,(Sorcery|Theurgy):3",,,applied
 Technique,T101,Summon Slime,Base Game,Encounter,2,3,6,6,"(Sorcery|Theurgy):3,Resilience:2",,,applied
 Technique,T102,Telepathic Link,Base Game,Duplicate,2,3,6,6,"(Sorcery|Theurgy):3,Rapport:2",,,applied
-Technique,T103,Summon Earthen Golem,Base Game,Encounter,4,5,12,10,"(Sorcery|Theurgy):5,Survival:4",,trim or justify: Value ~12 vs 10,applied
+Technique,T103,Summon Earthen Golem,Base Game,Encounter,4,5,12,10,"(Sorcery|Theurgy):5,Survival:4",,trim or justify: Value ~12 vs 10,"Level 5 provisional; deferred to the summons pass: no Earthen Golem stat block exists to price it against (designer, 2026-12-03)"
 Technique,T104,Spirit Blessing,Base Game,"Theurgy Spell, Buildable, Encounter",1-4,scaled,,,Theurgy:[Level]+1,,Level range 1-4: rescale per-Level budget,not applied (range)
 Technique,T105,Healing Magic,Base Game,"Theurgy Spell, Buildable",1-4,scaled,,,Theurgy:[Level]+1,,Level range 1-4: rescale per-Level budget,not applied (range)
 Technique,T106,From the Brink of Death,Base Game,Theurgy Spell,1,1,3,2,Theurgy:2,"L1 prereqs: 1 Skill(s), top 2",,applied
