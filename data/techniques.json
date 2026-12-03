@@ -6893,7 +6893,7 @@
     "tags": "Martial, Encounter",
     "description": "With true mastery over the Bear school, you shatter the earth with the force of several bears and send a shockwave forward to violently destroy all in its path.",
     "condition": "Your hands are empty",
-    "action": "3 AP",
+    "action": "2 AP",
     "cost": null,
     "target": "All creatures and large, unattended objects in a 3-meter cone. The area passes through objects and isn't blocked by them.",
     "effects": "Make an Unarmed weapon attack against the Dodge Defense of each target creature. If it hits, it deals no damage; instead the target gains 3 stacks of Bleeding, plus 1 for each Extra Success, and is Slowed once. Any target object large enough to be affected is treated as though you had tried to knock it over or batter it down, using your Brawl Skill Total.",

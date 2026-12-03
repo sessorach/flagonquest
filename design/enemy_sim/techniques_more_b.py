@@ -1007,14 +1007,14 @@ def _cone_targets(pc, c, length):
 
 @hooks.on('pc_turn_start', "Bear School - The Grizzly Awakens", order=24)
 def _grizzly(pc, c):
-    """T149 (3 AP, Encounter, a 3-meter cone): "Make an Unarmed weapon
+    """T149 (2 AP, Encounter, a 3-meter cone): "Make an Unarmed weapon
     attack against the Dodge Defense of each target creature. If it hits,
     it deals no damage; instead the target gains 3 stacks of Bleeding,
     plus 1 for each Extra Success, and is Slowed once." Objects don't
     come up in the sim."""
     cs = tq.cs
     name = "Bear School - The Grizzly Awakens"
-    if tq.encounter.left(pc, name) <= 0 or c.ap < 3 or not c.movement_on:
+    if tq.encounter.left(pc, name) <= 0 or c.ap < 2 or not c.movement_on:
         return 0
     targets = _cone_targets(pc, c, 3)
     if not targets:
@@ -1030,7 +1030,7 @@ def _grizzly(pc, c):
             cs._gain(e, 'slowed', 1)
             notes.append(f"Bleeding +{n}, Slowed +1")
         _log_strike(c.log, pc, e, r, "The Grizzly Awakens", notes)
-    return 3
+    return 2
 
 
 @hooks.on('pc_turn_start', "Demon School - Dusk Wind Withers the Grass", order=25)
