@@ -5476,7 +5476,7 @@
     "action": "2 AP",
     "cost": null,
     "target": "Burst [Theurgy Skill Total], centered on a point within [twice Theurgy Skill Total] meters (no line of sight required)",
-    "effects": "Create powerful tremors lasting for the encounter. All affected terrain has 1 level of Difficult Terrain. Any creature in the area when the Spell begins, moves/is Pushed into it, or ends their turn there is Crippled twice and Harried twice. At encounter's end, structures and terrain may suffer permanent damage.",
+    "effects": "Create powerful tremors in the area, lasting for the encounter. The quake is out of your control and affects every creature in the area, you and your allies included. The area has 1 degree of Difficult Terrain. When you cast this, the quake makes an attack against the Vital Defense of each creature in the area, with an Accuracy of 8. If it hits, the creature is Crippled twice and Harried twice. Whenever a creature ends its turn in the area, the quake makes the same attack against it. If it hits, the creature is Crippled twice. At the encounter's end, structures and terrain in the area may suffer permanent damage.",
     "builder_notes": null,
     "special": null,
     "prereqs": "Theurgy 5, Survival 4",
