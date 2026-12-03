@@ -5708,19 +5708,19 @@
   {
     "id": "T123",
     "name": "Wall of Shadows",
-    "level_min": 3,
-    "level_max": 3,
+    "level_min": 2,
+    "level_max": 2,
     "tags": "Sorcery Spell, Encounter",
     "description": "You conjure a wave of swirling, opaque shadow to obscure an area from sight.",
     "condition": null,
-    "action": "2 AP",
+    "action": "1 AP",
     "cost": null,
     "target": "Up to [Sorcery Skill Total] connected spaces, each within [Sorcery Skill Total] meters; each 3 meters tall",
     "effects": "You summon a wall of swirling shadows for the scene. Creatures cannot see through the wall or anything within it, but it is not solid. Attacks into or through the wall treat it as Heavy Cover.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Sorcery 3, Resilience 2",
-    "relevant_skills": "Sorcery, Resilience",
+    "prereqs": "Sorcery 2",
+    "relevant_skills": "Sorcery",
     "use_cards": null,
     "healing": null,
     "features": null,
@@ -5737,15 +5737,6 @@
         "type": "skill",
         "options": [
           "Sorcery"
-        ],
-        "threshold": {
-          "base": 3
-        }
-      },
-      {
-        "type": "skill",
-        "options": [
-          "Resilience"
         ],
         "threshold": {
           "base": 2
