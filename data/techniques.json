@@ -3208,7 +3208,7 @@
     "description": "In every great war story, when the battle is grim and the army is on the brink of defeat a hero will rise above the masses and inspire them to victory. When your friends are struggling against a great foe you appear as something out of a storybook, the great hero who pushes his companions to greatness.",
     "condition": null,
     "action": "1 AP",
-    "cost": "Discard a card for each target",
+    "cost": "Discard a card",
     "target": "Any number of willing allies who can see or hear you",
     "effects": "Each target Sifts X cards (X = [half your Performance Skill Total]), then discards up to X cards, then draws a card for each one discarded.",
     "builder_notes": null,
