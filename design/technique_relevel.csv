@@ -65,7 +65,7 @@ Technique,T064,Heroic Inspiration,Base Game,Encounter,2,3,6,6,Performance:3,,,ap
 Technique,T065,Rumormonger,Base Game,Social,2,3,6,6,Streetwise:3,,,applied
 Technique,T066,Bolstering Refrain,Base Game,,3,4,9,8,Performance:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T067,Exert Pressure,Base Game,Encounter,3,4,9,8,Presence:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T068,Dominate Mind,Base Game,"Social, Theurgy Spell, Encounter, Subtle",4,5,12,10,"Theurgy:5,Insight:4",,trim or justify: Value ~12 vs 10,applied
+Technique,T068,Dominate Mind,Base Game,"Social, Theurgy Spell, Encounter, Subtle",4,5,12,10,"Theurgy:5,Insight:4",,trim or justify: Value ~12 vs 10,"Level 5; rewritten as a standalone Subtle spell attack against Mental Defense (no Skill substitution, no social encounter needed), with its effects spelled out from the old Dominate Person (designer, 2026-12-03)"
 Technique,T069,Raise Spirits,Base Game,,4,5,12,10,"Performance:3,Presence:3",main prereq 3 vs [Level] 5,trim or justify: Value ~12 vs 10,applied
 Technique,T070,Rally to Victory,Base Game,,4,5,12,10,Performance:5,,trim or justify: Value ~12 vs 10,applied
 Technique,T071,The Gatekeeper,Base Game,Encounter,5,5,15,10,"Presence:5,(Composure|Meditation):5",,trim: Value ~15 vs 10,applied
