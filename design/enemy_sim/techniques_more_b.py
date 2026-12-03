@@ -875,8 +875,8 @@ def _circling_vulture(pc, c):
     """T152 (1 AP Interrupt, "you hit with an Unarmed weapon attack"):
     "Make a Meditation attack against the target's Vital Defense. If it
     hits, remove all stacks of Bleeding, Necrotic, and Vulnerable from the
-    target. It loses Health equal to the number of stacks removed, up to
-    [Meditation Skill Total]." Cashed in once there are 4 or more."""
+    target. It loses Health equal to twice the number of stacks removed."
+    Cashed in once there are 4 or more."""
     cs = tq.cs
     name = "Demon School - Circling Vulture"
     last, t = pc.get('_last_b'), c.target
@@ -895,7 +895,7 @@ def _circling_vulture(pc, c):
         for k in ('bleeding', 'necrotic', 'vulnerable'):
             t[k] = 0
             t.pop('skip_' + k, None)
-        loss = min(stacks, med, t['health'])
+        loss = min(2 * stacks, t['health'])
         t['health'] -= loss
         cs._damaged_by_pc(pc, t, loss)
         notes.append(f"removed {stacks} stacks, lost {loss} Health")
