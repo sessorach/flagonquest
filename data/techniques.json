@@ -3254,7 +3254,7 @@
     "effects": "Make a Presence attack against the Mental Defense of each target. You Taunt each target hit an infinite number of times. These stacks are removed at the end of the encounter.",
     "builder_notes": null,
     "special": "Outside a fight, when you stand in a gate, on a bridge or across a road, you can make a Presence attack against the Mental Defense of each creature that means to get past you. Those hit won't try to push past you. They'll talk, wait, or look for another way, unless someone attacks them or someone they fear more orders them through.",
-    "prereqs": "Presence 5, (Composure or Meditation) 5",
+    "prereqs": "Presence 5, (Composure or Meditation) 4",
     "relevant_skills": "Presence, Composure, Meditation",
     "use_cards": null,
     "healing": null,
@@ -3284,7 +3284,7 @@
           "Meditation"
         ],
         "threshold": {
-          "base": 5
+          "base": 4
         }
       }
     ],

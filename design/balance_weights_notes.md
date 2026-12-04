@@ -11987,3 +11987,7 @@ Level 5 monk strikes side by side (2026-12-03, sim): Felix (L3, proposed) with B
 Great Wind Scatters the Leaves, same setup (2026-12-03, sim, pending a decision): as written (2 AP, 2 + [Mind] Brilliant) -0.8 +-0.4 against Brawl 5 alone; 1 AP with 3 + [Mind] +0.0; the same with no Push at all +0.1. Brilliant Resist is 5 on every Level 3-5 enemy, so its damage barely lands, and the Push comes out even in the sim (no ledges, hazards or surrounded allies to push from). Proposed: 1 AP, 3 + [Mind], Push "up to" the distance; ~10.75 by hand (damage ~8, Push ~5.5, minus 1 AP). Variants were tried by editing the hook in a scratch copy and restoring it.
 
 Old Growth Digs Deep, same setup (2026-12-04, sim, pending a decision): +0.3 +-0.3 over Brawl 5 alone, a little under the other Level 5 monk strikes but within noise. The sim doesn't model its "can't be moved" clause.
+
+## The Gatekeeper and Challenge by carrier (2026-12-04, sim)
+
+Each added on top of a Level 3 build, 150 fights a mix, Health left a fight, paired: Browndog (party U, the carrier Taunted's weights were measured on) The Gatekeeper +0.4 +-0.1, Challenge +0.0; Hilde (party H, a hitter) The Gatekeeper -0.8 +-0.3, Challenge -0.5 +-0.2. By THE TABEL The Gatekeeper reads ~14 (infinite Taunt ~ 5 rounds x 2.2 = 11 a target, 3 targets x 0.5, minus 1 AP). The hand price counts every Taunted turn as gain; the sim says it's only what the tank absorbs better than whoever would have been hit. Kept as is at Level 5. Scripts: scratchpad gate_sweep.py, gate_sweep_bd.py.
