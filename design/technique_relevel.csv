@@ -167,7 +167,7 @@ Technique,T166,Great Old Oak School - Seasons Pass the Forest,Base Game,"Discipl
 Technique,T167,Shugen School - Gaze of Pale Moonlight,Base Game,"Discipline, Encounter",2,3,6,6,Meditation:3,,,applied
 Technique,T168,Shugen School - Arrow Finds Only Mist,Base Game,"Discipline, Encounter",3,4,9,8,Meditation:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T169,Demon School - Blood Answers Blood,Base Game,"Discipline, Encounter",3,4,9,8,Meditation:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T170,Warpath,Base Game,Style,4,5,12,10,"Might:5,Resilience:4",,trim or justify: Value ~12 vs 10,applied
+Technique,T170,Warpath,Base Game,Style,4,5,12,10,"Might:5,Resilience:4",,trim or justify: Value ~12 vs 10,"Level 5 as is, 3 Vigor per Down (designer, 2026-12-04). Style Target 12 an encounter; by hand ~10: Vigor ~7 (1.3 Downs x 3 x 3, 60% used), ignoring Wounded ~5, Taunted/Frightened ~1, Frighten on Down ~1, no Parry ~-4 (Hilde 17 -> Dodge 13). Unsimmed (Vigor, Wounded)"
 Technique,T171,Tiger School - Rending Claws,Base Game,Style,2,3,6,6,"(Acrobatics|Brawl|Melee):3,Acrobatics:2",,,applied
 Technique,T172,Demon School - Hands of Defilement,Base Game,Style,3,4,9,8,"Brawl:4,Meditation:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T173,Snake School - Infinite Coiling,Base Game,Style,2,3,6,6,"Brawl:3,Insight:2",,,applied
