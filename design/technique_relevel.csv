@@ -159,7 +159,7 @@ Technique,T158,Demon School - Firefly Dies in the Hand,Base Game,"Discipline, En
 Technique,T159,Demon School - Thief Empties the Vessel,Base Game,"Discipline, Encounter",2,3,6,6,Meditation:3,,,applied
 Technique,T160,Demon School - Dusk Wind Withers the Grass,Base Game,"Discipline, Encounter",3,4,9,8,Meditation:4,,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T161,Demon School - Bell Tolls a Dirge,Base Game,"Discipline, Encounter",2,3,6,6,Meditation:3,,,applied
-Technique,T162,Demon School - Fawn Left to the Wolves,Base Game,"Discipline, Encounter",4,5,12,10,Meditation:5,,trim or justify: Value ~12 vs 10,applied
+Technique,T162,Demon School - Fawn Left to the Wolves,Base Game,"Discipline, Encounter",4,5,12,10,Meditation:5,,trim or justify: Value ~12 vs 10,"Level 5 as is (designer, 2026-12-04). Sim: +0.5 over Brawl 5 alone on Felix L3, level with the other Level 5 monk strikes; sets up Circling Vulture"
 Technique,T163,Great Old Oak School - Tree Withstands the Storm,Base Game,"Discipline, Martial, Encounter",2,3,6,6,"Brawl:3,Meditation:2",,,applied
 Technique,T164,Great Old Oak School - Oak Draws the Lightning,Base Game,"Discipline, Martial, Encounter",3,4,9,8,"Brawl:4,Meditation:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T165,Great Old Oak School - Old Growth Digs Deep,Base Game,"Discipline, Martial, Encounter",4,5,12,10,"Brawl:5,Meditation:4",,trim or justify: Value ~12 vs 10,applied
