@@ -467,7 +467,7 @@ At Good Luck twice per AP, Raise Spirits still reads slightly negative on Ashlei
 ## Next, once the Level 4-5 trims are done (designer, 2026-12-04)
 
 - **The Level breakdown of all Techniques.** An overall look at how many there are at each Level, by Skill and archetype, now that everything's re-Leveled.
-- **A Common Effects pass.** Streamline the keywords (Bleeding, Crippled, Frightened, Harried, Hasted, Necrotic, Protected, Slowed, Taunted, Vulnerable, Ward), and add a new Weakness mechanic as a counterpart to Elemental Ward.
+- **A Common Effects pass.** Streamline the keywords (Bleeding, Crippled, Frightened, Harried, Hasted, Necrotic, Protected, Slowed, Taunted, Vulnerable, Ward), and add a new Weakness mechanic as a counterpart to Elemental Ward. Also whether the Opportunity Attack keyword earns its place (it lets a weapon-attack Technique stand in and caps the cost at 2 AP; Commander's Gambit dropped it for a plain weapon attack on 12-04, and Magehunter, Parting Shot and Eternal Riposte still use it).
 
 ## Summons pass (2026-12-03)
 
