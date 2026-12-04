@@ -194,7 +194,7 @@ Technique,T194,Ambush Predator,Base Game,Style,3,4,9,8,"(Awareness|Stealth):4,In
 Technique,T195,Forward!,Base Game,Style,1,1,3,2,"(Performance|Presence):2,Rapport:1","L1 prereqs: 2 Skill(s), top 2","REVIEW: L1 prereq (Performance|Presence):2,Rapport:1 -> (Performance|Presence):1,Rapport:1 (Full: (Performance or Presence) 1, Rapport 1)",applied
 Technique,T196,Lead by Example,Base Game,Style,2,3,6,6,"(Archery|Brawl|Melee):3,Presence:2",,,applied
 Technique,T197,Command the Tempo,Base Game,Style,3,4,9,8,"(Performance|Presence):4,Insight:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
-Technique,T198,Commander's Gambit,Base Game,Style,4,5,12,10,"(Performance|Presence):5,Rapport:4",,trim or justify: Value ~12 vs 10,applied
+Technique,T198,Commander's Gambit,Base Game,Style,4,5,12,10,"(Performance|Presence):5,Rapport:4",,trim or justify: Value ~12 vs 10,"Level 5; the ally's attack is a plain weapon attack at 0 AP, not a 1 AP Opportunity Attack (designer, 2026-12-04). Sim L3 x1.75: as written ~0 everywhere (Ashleigh 0.0, Browndog -0.1, Hilde +0.1, firing ~1.1 a fight for Hilde); 0 AP +0.4 +-0.3 with Hilde and Carrick, 0.0 with Browndog's ranged allies. By hand ~10.6 vs 12"
 Technique,T199,Intimidating Presence,Base Game,Style,2,3,6,6,"Presence:3,Might:2",,,applied
 Technique,T200,Dread Reputation,Base Game,Style,3,4,9,8,"Presence:4,Insight:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied
 Technique,T201,Pack Leader,Base Game,Style,3,4,9,8,"(Sorcery|Survival|Theurgy):4,Insight:3",,odd: 4 (Target 8) or 5 (10) by Value 9,applied

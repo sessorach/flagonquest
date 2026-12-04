@@ -468,21 +468,20 @@ def _lead_by_example_luck(pc, c):
 @hooks.on('after_hit', "Commander's Gambit", order=65)
 def _commanders_gambit(pc, c):
     """T198: "Once per round, when one of your attacks hits, an ally within
-    5 meters of you may spend 1 AP to make an Opportunity Attack against
-    the target." The hardest hitter whose Weapon reaches it and who has
-    an Interrupt AP left."""
+    5 meters of you may make a weapon attack against the target as a 0 AP
+    Interrupt." The hardest hitter whose Weapon reaches it (2026-12-04; was
+    1 AP)."""
     cs = tq.cs
     t = c.target
     if pc.get('gambit_round_b') == c.rnd or t['health'] <= 0 or 'pos' not in pc:
         return
     ready = [p for p in c.pcs if p is not pc and p['health'] > 0 and not p.get('weapon_is_spell')
              and cs._distance(pc['pos'], p['pos']) <= 5 and cs._distance(p['pos'], t['pos']) <= cs.effective_range(p)
-             and _irq_ap(p) >= 1]
+             ]
     if not ready:
         return
     ally = max(ready, key=lambda p: p['damage'])
     pc['gambit_round_b'] = c.rnd
-    _irq_spend(ally, 1)
     ally['gambits_b'] = ally.get('gambits_b', 0) + 1
     cs._reaction_attack(ally, t, c.pcs, f"{ally['weapon_name']} (Commander's Gambit)", None, c.log)
 

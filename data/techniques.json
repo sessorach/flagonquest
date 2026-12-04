@@ -9242,7 +9242,7 @@
     "action": "Passive (Style)",
     "cost": null,
     "target": null,
-    "effects": "Once per round, when one of your attacks hits, an ally within 5 meters of you may spend 1 AP to make an Opportunity Attack against the target.",
+    "effects": "Once per round, when one of your attacks hits, an ally within 5 meters of you may make a weapon attack against the target as a 0 AP Interrupt.",
     "builder_notes": null,
     "special": null,
     "prereqs": "(Performance or Presence) 5, Rapport 4",
