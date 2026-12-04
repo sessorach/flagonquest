@@ -1060,16 +1060,16 @@ def _dusk_wind(pc, c):
 
 @hooks.on('pc_turn_start', "Shugen School - Great Wind Scatters the Leaves", order=26)
 def _great_wind(pc, c):
-    """T157 (2 AP, Encounter, "Any number of creatures within 2 meters of
+    """T157 (1 AP, Encounter, "Any number of creatures within 2 meters of
     you"): "Choose a direction, then make a Meditation attack against each
-    target's Mental Defense. If it hits, it deals 2 + [Mind] Brilliant
-    damage and the target is Pushed [Meditation Skill Total] + [Spades]
-    meters in that direction. If it misses, the target is Pushed 2 meters
-    in that direction." Every enemy that close, pushed away from the rest
+    target's Mental Defense. If it hits, it deals 3 + [Mind] Brilliant
+    damage and you may Push the target up to [Meditation Skill Total] +
+    [Spades] meters in that direction. If it misses, you may Push the target
+    up to 2 meters in that direction." The sim always pushes the full way. Every enemy that close, pushed away from the rest
     of the party; two or more, or one from round 3."""
     cs = tq.cs
     name = "Shugen School - Great Wind Scatters the Leaves"
-    if tq.encounter.left(pc, name) <= 0 or c.ap < 2 or not c.movement_on:
+    if tq.encounter.left(pc, name) <= 0 or c.ap < 1 or not c.movement_on:
         return 0
     targets = [e for e in c.enemies if e['health'] > 0 and cs._distance(pc['pos'], e['pos']) <= 2]
     if not (len(targets) >= 2 or (targets and c.rnd >= 3)):
@@ -1085,7 +1085,7 @@ def _great_wind(pc, c):
     tq.encounter.spend(pc, name)
     med = pc['skill_totals']["Meditation"]
     for e in targets:
-        r = _resolve(pc, e, c.pcs, skill_total=med, opp_def='Mental', damage=2 + pc['stats']['Mind'],
+        r = _resolve(pc, e, c.pcs, skill_total=med, opp_def='Mental', damage=3 + pc['stats']['Mind'],
                      dmg_type='Brilliant', skill='Meditation')
         notes = []
         if e['health'] > 0:
@@ -1094,7 +1094,7 @@ def _great_wind(pc, c):
             _push_from(pc, e, (e['pos'][0] - dx, e['pos'][1] - dy), n, c.pcs, c.log, notes,
                        "Great Wind Scatters the Leaves")
         _log_strike(c.log, pc, e, r, "Great Wind Scatters the Leaves", notes)
-    return 2
+    return 1
 
 
 @hooks.on('pc_hit', "Demon School - Blood Answers Blood", order=20)

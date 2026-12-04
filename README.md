@@ -13,6 +13,15 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-03 — Trimming the top-Level Techniques
+
+Went through the biggest Techniques one at a time to fit the new 10 XP ceiling.
+
+- Earthquake and Wall of Fire became hazards that make their own attacks on everyone caught in them, allies and caster included.
+- The three walls moved down to Levels 2, 3 and 4, and Wall of Shadows now takes 1 AP.
+- Several monk Techniques got cheaper or stronger to match their price, checked side by side in the simulator.
+- Spiritual Intervention is a plain Theurgy capstone now, and summoned creatures are waiting on a pass of their own.
+
 ### 2026-12-02 — Social scenes simplified, and cheaper Techniques
 
 Social scenes got simpler, and Techniques got cheaper.
