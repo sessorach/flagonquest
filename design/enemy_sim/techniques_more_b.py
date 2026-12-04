@@ -408,13 +408,6 @@ def _exploit_the_opening(pc, c):
     return 1 if c.target.get('harried', 0) > 0 and pc.get('opp_def') in ('Parry/Dodge', 'Dodge') else 0
 
 
-@hooks.on('attack_luck', "Doubleshot", order=38)
-def _doubleshot_luck(pc, c):
-    # T177: "Your ranged weapon attacks have Bad Luck" - counted against
-    # the attack's Good Luck (the flip nets them, cards.flip_for).
-    return -1 if _is_ranged_weapon(pc, c.substitute) else 0
-
-
 def _aura_log(pc, c, via, units, effect):
     if units and c.log:
         c.log(unit=pc['name'], action='technique', via=via, target=', '.join(u['name'] for u in units),
@@ -569,12 +562,16 @@ def _plain_repeat():
 
 @hooks.on('after_attack', "Doubleshot", order=20)
 def _doubleshot(pc, c):
-    # T177: "...and you Repeat each one."
+    # T177: "When you make a ranged weapon attack, you may spend an extra
+    # 1 AP to Repeat it." Taken whenever the target is still standing and
+    # the AP is there (2026-12-04; was Bad Luck on every shot and a free
+    # Repeat).
     last = pc.get('_last_b')
-    if (last and not last.repeat and last.target is c.target and c.target['health'] > 0
+    if (last and not last.repeat and last.target is c.target and c.target['health'] > 0 and c.ap >= 1
             and not pc.get('_repeat') and _is_ranged_weapon(pc, last.sub)):
         pc['_repeat'] = last.mv or _plain_repeat()
         pc['repeats_b'] = pc.get('repeats_b', 0) + 1
+        return 1
     return 0
 
 

@@ -464,6 +464,11 @@ Kept Artisanal Training as is for now (designer, 2026-11-28). When Backgrounds g
 
 At Good Luck twice per AP, Raise Spirits still reads slightly negative on Ashleigh (-0.28 morning Health a day; -0.18 even at three times). Check how the sim plays it before trusting that: she fires on any attack that could miss (`need > 1`), holds 1 AP for an ally's big attack, and spends leftover AP on staying in range. A smarter version saves it for allies' big attacks. If it's still negative, the card needs another shape (e.g. its Support half covering allies' attacks). Notes: balance_weights_notes, "Raise Spirits at Good Luck twice".
 
+## Next, once the Level 4-5 trims are done (designer, 2026-12-04)
+
+- **The Level breakdown of all Techniques.** An overall look at how many there are at each Level, by Skill and archetype, now that everything's re-Leveled.
+- **A Common Effects pass.** Streamline the keywords (Bleeding, Crippled, Frightened, Harried, Hasted, Necrotic, Protected, Slowed, Taunted, Vulnerable, Ward), and add a new Weakness mechanic as a counterpart to Elemental Ward.
+
 ## Summons pass (2026-12-03)
 
 None of the summoned creatures has a stat block: the Earthen Golem, the Slime, the Spectre, the Elemental Warrior and the rest are only names, so the nine Summon Techniques can't be priced. Write a stat block for each, scaled to its Technique's Level (the enemy point-buy in ENEMY_ENCOUNTER_DESIGN.md is the obvious starting place), price each Technique against it, and pick up the Summoner Style and Druid summon capstone ideas from "Style coverage by archetype" while there. Summon Earthen Golem sits at Level 5 provisionally until then (technique_relevel.csv).

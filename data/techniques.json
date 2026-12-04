@@ -8217,7 +8217,7 @@
     "action": "Passive (Style)",
     "cost": null,
     "target": null,
-    "effects": "Your ranged weapon attacks have Bad Luck, and you Repeat each one.",
+    "effects": "When you make a ranged weapon attack, you may spend an extra 1 AP to Repeat it.",
     "builder_notes": null,
     "special": null,
     "prereqs": "(Acrobatics or Archery) 5, Acrobatics 4",
