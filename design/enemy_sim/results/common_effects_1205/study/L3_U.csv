@@ -1,0 +1,1401 @@
+level,party,set,mult,test,effect,carrier,value,se,applied,per_pc,base_rounds,base_losses
+3,U,standard,1.75,"crippled 1, first hit",crippled,Browndog (L3),0.509,0.163,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, first hit",crippled,"Ashleigh (L3, proposed)",0.051,0.107,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, first hit",crippled,"Sable (L3, proposed)",-0.004,0.004,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, first hit",crippled,Beornhard (L3),0.364,0.153,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 2, first hit",crippled,Browndog (L3),0.788,0.231,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 2, first hit",crippled,"Ashleigh (L3, proposed)",0.098,0.084,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 2, first hit",crippled,"Sable (L3, proposed)",-0.002,0.005,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 2, first hit",crippled,Beornhard (L3),0.673,0.242,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 3, first hit",crippled,Browndog (L3),0.761,0.231,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 3, first hit",crippled,"Ashleigh (L3, proposed)",0.031,0.102,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 3, first hit",crippled,"Sable (L3, proposed)",-0.002,0.005,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 3, first hit",crippled,Beornhard (L3),0.708,0.243,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4, first hit",crippled,Browndog (L3),0.837,0.237,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4, first hit",crippled,"Ashleigh (L3, proposed)",0.074,0.106,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4, first hit",crippled,"Sable (L3, proposed)",-0.002,0.005,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4, first hit",crippled,Beornhard (L3),0.845,0.228,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 6, first hit",crippled,Browndog (L3),0.927,0.229,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 6, first hit",crippled,"Ashleigh (L3, proposed)",0.094,0.098,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 6, first hit",crippled,"Sable (L3, proposed)",-0.002,0.005,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 6, first hit",crippled,Beornhard (L3),0.849,0.229,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, every hit",crippled,Browndog (L3),0.714,0.192,4.915,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, every hit",crippled,"Ashleigh (L3, proposed)",0.049,0.106,0.419,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, every hit",crippled,"Sable (L3, proposed)",0.092,0.046,5.562,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1, every hit",crippled,Beornhard (L3),1.242,0.206,5.129,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog (L3),0.424,0.16,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",0.569,0.175,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",0.608,0.186,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Beornhard (L3),0.419,0.158,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog (L3),1.074,0.222,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",1.195,0.24,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",1.344,0.241,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Beornhard (L3),0.921,0.21,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, first hit",slowed,Browndog (L3),0.129,0.105,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, first hit",slowed,"Ashleigh (L3, proposed)",0.031,0.049,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, first hit",slowed,"Sable (L3, proposed)",0.372,0.123,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, first hit",slowed,Beornhard (L3),0.315,0.14,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 2, first hit",slowed,Browndog (L3),0.319,0.179,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 2, first hit",slowed,"Ashleigh (L3, proposed)",0.145,0.071,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 2, first hit",slowed,"Sable (L3, proposed)",0.356,0.136,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 2, first hit",slowed,Beornhard (L3),0.608,0.177,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 3, first hit",slowed,Browndog (L3),0.168,0.22,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 3, first hit",slowed,"Ashleigh (L3, proposed)",0.217,0.087,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 3, first hit",slowed,"Sable (L3, proposed)",0.546,0.197,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 3, first hit",slowed,Beornhard (L3),1.058,0.24,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4, first hit",slowed,Browndog (L3),-0.108,0.252,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4, first hit",slowed,"Ashleigh (L3, proposed)",0.223,0.131,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4, first hit",slowed,"Sable (L3, proposed)",0.792,0.19,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4, first hit",slowed,Beornhard (L3),1.518,0.282,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 6, first hit",slowed,Browndog (L3),-0.102,0.251,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 6, first hit",slowed,"Ashleigh (L3, proposed)",0.383,0.15,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 6, first hit",slowed,"Sable (L3, proposed)",1.033,0.224,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 6, first hit",slowed,Beornhard (L3),1.925,0.295,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, every hit",slowed,Browndog (L3),0.184,0.124,4.952,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, every hit",slowed,"Ashleigh (L3, proposed)",0.086,0.054,0.421,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, every hit",slowed,"Sable (L3, proposed)",0.462,0.157,5.527,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1, every hit",slowed,Beornhard (L3),0.565,0.173,5.12,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog (L3),0.366,0.135,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",0.575,0.147,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",1.232,0.183,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Beornhard (L3),0.514,0.156,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog (L3),1.989,0.286,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",2.545,0.266,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",4.037,0.323,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Beornhard (L3),2.465,0.282,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, first hit",harried,Browndog (L3),0.065,0.088,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, first hit",harried,"Ashleigh (L3, proposed)",0.088,0.093,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, first hit",harried,"Sable (L3, proposed)",0.248,0.174,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, first hit",harried,Beornhard (L3),0.293,0.128,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"harried 2, first hit",harried,Browndog (L3),0.303,0.126,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 2, first hit",harried,"Ashleigh (L3, proposed)",0.229,0.107,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"harried 2, first hit",harried,"Sable (L3, proposed)",0.827,0.207,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 2, first hit",harried,Beornhard (L3),0.393,0.16,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"harried 3, first hit",harried,Browndog (L3),0.27,0.14,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 3, first hit",harried,"Ashleigh (L3, proposed)",0.186,0.108,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"harried 3, first hit",harried,"Sable (L3, proposed)",1.015,0.197,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 3, first hit",harried,Beornhard (L3),0.616,0.179,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4, first hit",harried,Browndog (L3),0.428,0.151,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4, first hit",harried,"Ashleigh (L3, proposed)",0.194,0.115,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4, first hit",harried,"Sable (L3, proposed)",1.49,0.21,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4, first hit",harried,Beornhard (L3),0.829,0.183,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"harried 6, first hit",harried,Browndog (L3),0.577,0.157,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 6, first hit",harried,"Ashleigh (L3, proposed)",0.331,0.127,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"harried 6, first hit",harried,"Sable (L3, proposed)",1.856,0.227,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 6, first hit",harried,Beornhard (L3),1.203,0.206,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, every hit",harried,Browndog (L3),0.184,0.108,4.771,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, every hit",harried,"Ashleigh (L3, proposed)",0.104,0.094,0.416,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, every hit",harried,"Sable (L3, proposed)",0.405,0.182,5.558,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1, every hit",harried,Beornhard (L3),0.597,0.155,5.096,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog (L3),0.213,0.205,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",0.338,0.186,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.389,0.204,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Beornhard (L3),0.454,0.206,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog (L3),1.389,0.216,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",1.201,0.2,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4 on the boss, first turn",aim_harried,"Sable (L3, proposed)",1.991,0.258,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Beornhard (L3),1.659,0.238,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, first hit",vulnerable,Browndog (L3),0.002,0.002,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, first hit",vulnerable,"Sable (L3, proposed)",0.01,0.01,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, first hit",vulnerable,Beornhard (L3),0.012,0.01,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 2, first hit",vulnerable,Browndog (L3),0.002,0.002,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 2, first hit",vulnerable,"Ashleigh (L3, proposed)",-0.002,0.002,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 2, first hit",vulnerable,"Sable (L3, proposed)",0.018,0.013,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 2, first hit",vulnerable,Beornhard (L3),0.023,0.013,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 3, first hit",vulnerable,Browndog (L3),-0.006,0.008,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 3, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.003,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 3, first hit",vulnerable,"Sable (L3, proposed)",0.012,0.014,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 3, first hit",vulnerable,Beornhard (L3),0.029,0.016,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4, first hit",vulnerable,Browndog (L3),0.004,0.025,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4, first hit",vulnerable,"Ashleigh (L3, proposed)",0.027,0.03,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4, first hit",vulnerable,"Sable (L3, proposed)",-0.012,0.048,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4, first hit",vulnerable,Beornhard (L3),0.201,0.131,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 6, first hit",vulnerable,Browndog (L3),0.014,0.034,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 6, first hit",vulnerable,"Ashleigh (L3, proposed)",0.133,0.079,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 6, first hit",vulnerable,"Sable (L3, proposed)",0.329,0.125,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 6, first hit",vulnerable,Beornhard (L3),0.37,0.162,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, every hit",vulnerable,Browndog (L3),0.002,0.002,4.888,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, every hit",vulnerable,"Ashleigh (L3, proposed)",-0.002,0.002,0.419,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, every hit",vulnerable,"Sable (L3, proposed)",0.01,0.012,5.562,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1, every hit",vulnerable,Beornhard (L3),0.014,0.011,5.128,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog (L3),0.023,0.013,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.004,0.003,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.012,0.01,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog (L3),0.198,0.103,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.117,0.082,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.043,0.033,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.137,0.091,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1, first hit",taunt,Browndog (L3),0.407,0.115,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1, first hit",taunt,"Ashleigh (L3, proposed)",0.536,0.177,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1, first hit",taunt,"Sable (L3, proposed)",-2.046,0.419,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1, first hit",taunt,Beornhard (L3),-0.602,0.264,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4, first hit",taunt,Browndog (L3),0.7,0.142,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4, first hit",taunt,"Ashleigh (L3, proposed)",0.512,0.184,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4, first hit",taunt,"Sable (L3, proposed)",-1.954,0.438,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4, first hit",taunt,Beornhard (L3),-0.507,0.315,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog (L3),1.686,0.243,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",0.436,0.272,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-1.107,0.379,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Beornhard (L3),-0.209,0.268,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog (L3),3.024,0.287,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",0.192,0.297,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-1.502,0.449,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Beornhard (L3),-0.241,0.323,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1, first hit",fright,Browndog (L3),-0.62,0.254,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1, first hit",fright,"Ashleigh (L3, proposed)",-0.1,0.156,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1, first hit",fright,"Sable (L3, proposed)",0.172,0.203,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1, first hit",fright,Beornhard (L3),0.176,0.087,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4, first hit",fright,Browndog (L3),-1.156,0.288,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4, first hit",fright,"Ashleigh (L3, proposed)",-0.254,0.168,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4, first hit",fright,"Sable (L3, proposed)",0.11,0.204,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4, first hit",fright,Beornhard (L3),0.176,0.095,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog (L3),-0.094,0.269,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",-0.311,0.236,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.133,0.203,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Beornhard (L3),0.241,0.098,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog (L3),-0.125,0.304,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",-0.057,0.273,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.106,0.207,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Beornhard (L3),0.286,0.11,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, first hit",bleeding,Browndog (L3),0.092,0.113,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, first hit",bleeding,"Ashleigh (L3, proposed)",0.162,0.086,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, first hit",bleeding,"Sable (L3, proposed)",0.708,0.2,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, first hit",bleeding,Beornhard (L3),0.37,0.142,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 4, first hit",bleeding,Browndog (L3),0.471,0.173,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 4, first hit",bleeding,"Ashleigh (L3, proposed)",0.235,0.097,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 4, first hit",bleeding,"Sable (L3, proposed)",1.369,0.261,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 4, first hit",bleeding,Beornhard (L3),0.739,0.173,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, every hit",bleeding,Browndog (L3),0.307,0.122,4.712,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, every hit",bleeding,"Ashleigh (L3, proposed)",0.231,0.103,0.414,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, every hit",bleeding,"Sable (L3, proposed)",1.117,0.225,5.291,0.978,5.95,0.007
+3,U,standard,1.75,"bleeding 1, every hit",bleeding,Beornhard (L3),0.569,0.155,5.078,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 1, first hit",necrotic,Browndog (L3),0.061,0.031,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 1, first hit",necrotic,"Ashleigh (L3, proposed)",0.039,0.039,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 1, first hit",necrotic,"Sable (L3, proposed)",0.123,0.058,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 1, first hit",necrotic,Beornhard (L3),0.184,0.096,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 4, first hit",necrotic,Browndog (L3),0.158,0.08,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 4, first hit",necrotic,"Ashleigh (L3, proposed)",0.127,0.078,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 4, first hit",necrotic,"Sable (L3, proposed)",0.716,0.149,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"necrotic 4, first hit",necrotic,Beornhard (L3),0.303,0.114,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, first hit",weak_fire,Browndog (L3),0.309,0.125,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, first hit",weak_fire,"Ashleigh (L3, proposed)",0.18,0.086,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, first hit",weak_fire,"Sable (L3, proposed)",0.53,0.105,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, first hit",weak_fire,Beornhard (L3),0.732,0.178,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4, first hit",weak_fire,Browndog (L3),0.694,0.193,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4, first hit",weak_fire,"Ashleigh (L3, proposed)",0.376,0.117,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4, first hit",weak_fire,"Sable (L3, proposed)",1.778,0.228,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4, first hit",weak_fire,Beornhard (L3),0.988,0.207,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, every hit",weak_fire,Browndog (L3),0.626,0.166,4.682,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, every hit",weak_fire,"Ashleigh (L3, proposed)",0.172,0.088,0.415,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, every hit",weak_fire,"Sable (L3, proposed)",1.197,0.182,5.273,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1, every hit",weak_fire,Beornhard (L3),1.215,0.201,5.063,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog (L3),1.357,0.213,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",1.046,0.188,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",0.884,0.165,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Beornhard (L3),2.132,0.261,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog (L3),1.817,0.241,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",1.76,0.239,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",2.249,0.264,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Beornhard (L3),2.443,0.279,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, every hit",badluck,Browndog (L3),1.485,0.272,4.92,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, every hit",badluck,"Ashleigh (L3, proposed)",0.172,0.167,0.427,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, every hit",badluck,"Sable (L3, proposed)",1.426,0.296,5.512,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, every hit",badluck,Beornhard (L3),2.292,0.274,5.126,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog (L3),1.228,0.279,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Ashleigh (L3, proposed)",1.093,0.292,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Sable (L3, proposed)",1.334,0.319,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Beornhard (L3),1.078,0.275,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, first turn",hasted,Browndog (L3),2.312,0.301,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, first turn",hasted,"Ashleigh (L3, proposed)",0.201,0.324,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, first turn",hasted,"Sable (L3, proposed)",0.25,0.43,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, first turn",hasted,Beornhard (L3),-0.049,0.34,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 2, first turn",hasted,Browndog (L3),2.533,0.303,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 2, first turn",hasted,"Ashleigh (L3, proposed)",0.045,0.339,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 2, first turn",hasted,"Sable (L3, proposed)",0.027,0.44,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 2, first turn",hasted,Beornhard (L3),-0.057,0.33,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 4, first turn",hasted,Browndog (L3),2.523,0.299,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 4, first turn",hasted,"Ashleigh (L3, proposed)",0.008,0.339,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 4, first turn",hasted,"Sable (L3, proposed)",-0.037,0.449,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 4, first turn",hasted,Beornhard (L3),-0.098,0.331,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 6, first turn",hasted,Browndog (L3),2.609,0.302,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 6, first turn",hasted,"Ashleigh (L3, proposed)",0.037,0.336,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 6, first turn",hasted,"Sable (L3, proposed)",0.053,0.444,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 6, first turn",hasted,Beornhard (L3),-0.037,0.333,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, every turn",hasted,Browndog (L3),2.568,0.298,5.043,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, every turn",hasted,"Ashleigh (L3, proposed)",0.076,0.341,5.013,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, every turn",hasted,"Sable (L3, proposed)",0.135,0.441,5.482,0.978,5.95,0.007
+3,U,standard,1.75,"hasted 1, every turn",hasted,Beornhard (L3),-0.121,0.329,5.191,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, first turn",protected,Browndog (L3),0.209,0.175,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, first turn",protected,"Ashleigh (L3, proposed)",1.305,0.166,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, first turn",protected,"Sable (L3, proposed)",0.117,0.099,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, first turn",protected,Beornhard (L3),0.651,0.112,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"protected 4, first turn",protected,Browndog (L3),3.918,0.212,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"protected 4, first turn",protected,"Ashleigh (L3, proposed)",4.11,0.248,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"protected 4, first turn",protected,"Sable (L3, proposed)",1.77,0.176,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"protected 4, first turn",protected,Beornhard (L3),2.009,0.165,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, every turn",protected,Browndog (L3),1.316,0.178,5.545,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, every turn",protected,"Ashleigh (L3, proposed)",2.482,0.191,5.124,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, every turn",protected,"Sable (L3, proposed)",0.708,0.138,5.591,0.978,5.95,0.007
+3,U,standard,1.75,"protected 1, every turn",protected,Beornhard (L3),1.226,0.137,5.334,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, first turn",ward_fire,Browndog (L3),0.919,0.098,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, first turn",ward_fire,"Ashleigh (L3, proposed)",0.354,0.081,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, first turn",ward_fire,Beornhard (L3),0.0,0.019,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 4, first turn",ward_fire,Browndog (L3),1.326,0.137,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 4, first turn",ward_fire,"Ashleigh (L3, proposed)",0.473,0.073,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 4, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 4, first turn",ward_fire,Beornhard (L3),0.033,0.023,0.997,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, every turn",ward_fire,Browndog (L3),1.23,0.128,5.528,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, every turn",ward_fire,"Ashleigh (L3, proposed)",0.473,0.074,5.047,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, every turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,5.551,0.978,5.95,0.007
+3,U,standard,1.75,"ward_fire 1, every turn",ward_fire,Beornhard (L3),0.031,0.023,5.295,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, every turn",goodluck,Browndog (L3),0.677,0.186,5.024,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, every turn",goodluck,"Ashleigh (L3, proposed)",0.068,0.039,1.528,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, every turn",goodluck,"Sable (L3, proposed)",0.773,0.244,5.316,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, every turn",goodluck,Beornhard (L3),0.524,0.211,4.122,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, first attack",goodluck,Browndog (L3),0.025,0.175,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, first attack",goodluck,"Ashleigh (L3, proposed)",0.082,0.037,0.464,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, first attack",goodluck,"Sable (L3, proposed)",-0.07,0.22,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"goodluck 1, first attack",goodluck,Beornhard (L3),0.399,0.201,0.994,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, first hit",badluck,Browndog (L3),0.808,0.277,1.0,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, first hit",badluck,"Ashleigh (L3, proposed)",0.172,0.167,0.322,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, first hit",badluck,"Sable (L3, proposed)",0.683,0.289,0.998,0.978,5.95,0.007
+3,U,standard,1.75,"badluck 1, first hit",badluck,Beornhard (L3),1.078,0.283,0.994,0.978,5.95,0.007
+3,U,standard,1.75,Accuracy +1,stat,Browndog (L3),0.426,0.132,,0.978,5.95,0.007
+3,U,standard,1.75,Accuracy +1,stat,"Ashleigh (L3, proposed)",0.139,0.074,,0.978,5.95,0.007
+3,U,standard,1.75,Accuracy +1,stat,"Sable (L3, proposed)",0.655,0.196,,0.978,5.95,0.007
+3,U,standard,1.75,Accuracy +1,stat,Beornhard (L3),-0.045,0.045,,0.978,5.95,0.007
+3,U,standard,1.75,Damage +1,stat,Browndog (L3),1.35,0.245,,0.978,5.95,0.007
+3,U,standard,1.75,Damage +1,stat,"Ashleigh (L3, proposed)",0.381,0.117,,0.978,5.95,0.007
+3,U,standard,1.75,Damage +1,stat,"Sable (L3, proposed)",3.92,0.345,,0.978,5.95,0.007
+3,U,standard,1.75,Damage +1,stat,Beornhard (L3),0.28,0.061,,0.978,5.95,0.007
+3,U,standard,1.75,Parry/Dodge +1,stat,Browndog (L3),2.594,0.213,,0.978,5.95,0.007
+3,U,standard,1.75,Parry/Dodge +1,stat,"Ashleigh (L3, proposed)",0.925,0.138,,0.978,5.95,0.007
+3,U,standard,1.75,Parry/Dodge +1,stat,"Sable (L3, proposed)",0.448,0.116,,0.978,5.95,0.007
+3,U,standard,1.75,Parry/Dodge +1,stat,Beornhard (L3),0.679,0.13,,0.978,5.95,0.007
+3,U,standard,1.75,Autoswing,stat,Browndog (L3),1.502,0.301,,0.978,5.95,0.007
+3,U,standard,1.75,Autoswing,stat,"Ashleigh (L3, proposed)",0.131,0.103,,0.978,5.95,0.007
+3,U,standard,1.75,Autoswing,stat,"Sable (L3, proposed)",1.506,0.276,,0.978,5.95,0.007
+3,U,standard,1.75,Autoswing,stat,Beornhard (L3),3.759,0.325,,0.978,5.95,0.007
+3,U,horde,1.5,"crippled 1, first hit",crippled,Browndog (L3),0.215,0.597,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, first hit",crippled,"Ashleigh (L3, proposed)",0.017,0.613,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, first hit",crippled,"Sable (L3, proposed)",-0.026,0.026,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, first hit",crippled,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 2, first hit",crippled,Browndog (L3),0.498,0.569,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 2, first hit",crippled,"Ashleigh (L3, proposed)",0.67,0.564,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 2, first hit",crippled,"Sable (L3, proposed)",-0.026,0.026,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 2, first hit",crippled,Beornhard (L3),0.052,0.052,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 3, first hit",crippled,Browndog (L3),0.515,0.569,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 3, first hit",crippled,"Ashleigh (L3, proposed)",0.695,0.645,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 3, first hit",crippled,"Sable (L3, proposed)",-0.026,0.026,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 3, first hit",crippled,Beornhard (L3),0.069,0.069,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4, first hit",crippled,Browndog (L3),0.515,0.569,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4, first hit",crippled,"Ashleigh (L3, proposed)",0.704,0.621,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4, first hit",crippled,"Sable (L3, proposed)",-0.026,0.026,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4, first hit",crippled,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 6, first hit",crippled,Browndog (L3),0.515,0.569,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 6, first hit",crippled,"Ashleigh (L3, proposed)",0.91,0.64,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 6, first hit",crippled,"Sable (L3, proposed)",-0.026,0.026,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 6, first hit",crippled,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, every hit",crippled,Browndog (L3),0.086,0.738,3.852,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, every hit",crippled,"Ashleigh (L3, proposed)",0.378,0.566,0.728,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, every hit",crippled,"Sable (L3, proposed)",-0.129,0.108,4.222,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1, every hit",crippled,Beornhard (L3),0.043,0.071,3.222,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1 on the boss, first turn",aim_crippled,Browndog (L3),0.163,0.528,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",0.781,0.601,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",0.283,0.512,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 1 on the boss, first turn",aim_crippled,Beornhard (L3),0.79,0.564,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4 on the boss, first turn",aim_crippled,Browndog (L3),1.167,0.638,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",1.511,0.72,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",1.554,0.668,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"crippled 4 on the boss, first turn",aim_crippled,Beornhard (L3),1.605,0.632,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, first hit",slowed,Browndog (L3),-0.172,0.482,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, first hit",slowed,"Ashleigh (L3, proposed)",-0.129,0.661,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, first hit",slowed,"Sable (L3, proposed)",-0.06,0.139,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, first hit",slowed,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 2, first hit",slowed,Browndog (L3),0.292,0.572,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 2, first hit",slowed,"Ashleigh (L3, proposed)",1.519,0.885,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 2, first hit",slowed,"Sable (L3, proposed)",0.309,0.251,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 2, first hit",slowed,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 3, first hit",slowed,Browndog (L3),0.618,0.484,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 3, first hit",slowed,"Ashleigh (L3, proposed)",2.558,0.821,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 3, first hit",slowed,"Sable (L3, proposed)",0.275,0.567,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 3, first hit",slowed,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4, first hit",slowed,Browndog (L3),0.558,0.573,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4, first hit",slowed,"Ashleigh (L3, proposed)",2.987,0.869,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4, first hit",slowed,"Sable (L3, proposed)",1.348,0.816,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4, first hit",slowed,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 6, first hit",slowed,Browndog (L3),1.305,0.569,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 6, first hit",slowed,"Ashleigh (L3, proposed)",4.438,0.896,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 6, first hit",slowed,"Sable (L3, proposed)",0.446,0.962,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 6, first hit",slowed,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, every hit",slowed,Browndog (L3),0.043,0.566,3.864,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, every hit",slowed,"Ashleigh (L3, proposed)",1.545,0.779,0.618,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, every hit",slowed,"Sable (L3, proposed)",1.888,0.708,4.168,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1, every hit",slowed,Beornhard (L3),0.06,0.046,3.22,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1 on the boss, first turn",aim_slowed,Browndog (L3),-0.137,0.498,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",0.352,0.693,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",0.927,0.597,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 1 on the boss, first turn",aim_slowed,Beornhard (L3),0.163,0.643,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4 on the boss, first turn",aim_slowed,Browndog (L3),2.936,0.933,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",3.021,1.214,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",1.82,1.456,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"slowed 4 on the boss, first turn",aim_slowed,Beornhard (L3),3.657,1.148,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, first hit",harried,Browndog (L3),0.549,0.343,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, first hit",harried,"Ashleigh (L3, proposed)",-0.077,0.218,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, first hit",harried,"Sable (L3, proposed)",0.335,0.372,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, first hit",harried,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"harried 2, first hit",harried,Browndog (L3),0.858,0.38,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"harried 2, first hit",harried,"Ashleigh (L3, proposed)",0.567,0.306,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"harried 2, first hit",harried,"Sable (L3, proposed)",0.635,0.531,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"harried 2, first hit",harried,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"harried 3, first hit",harried,Browndog (L3),1.425,0.511,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"harried 3, first hit",harried,"Ashleigh (L3, proposed)",0.67,0.333,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"harried 3, first hit",harried,"Sable (L3, proposed)",1.021,0.663,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"harried 3, first hit",harried,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4, first hit",harried,Browndog (L3),0.824,0.498,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4, first hit",harried,"Ashleigh (L3, proposed)",0.532,0.308,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4, first hit",harried,"Sable (L3, proposed)",0.755,0.713,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4, first hit",harried,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"harried 6, first hit",harried,Browndog (L3),0.738,0.515,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"harried 6, first hit",harried,"Ashleigh (L3, proposed)",0.498,0.456,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"harried 6, first hit",harried,"Sable (L3, proposed)",1.185,0.672,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"harried 6, first hit",harried,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, every hit",harried,Browndog (L3),0.369,0.394,3.818,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, every hit",harried,"Ashleigh (L3, proposed)",-0.172,0.25,0.67,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, every hit",harried,"Sable (L3, proposed)",1.073,0.589,4.24,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1, every hit",harried,Beornhard (L3),0.017,0.017,3.222,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1 on the boss, first turn",aim_harried,Browndog (L3),3.27,0.902,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",1.142,0.425,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.979,0.482,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"harried 1 on the boss, first turn",aim_harried,Beornhard (L3),0.781,0.463,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4 on the boss, first turn",aim_harried,Browndog (L3),4.215,0.969,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",1.09,0.548,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.987,0.458,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"harried 4 on the boss, first turn",aim_harried,Beornhard (L3),0.876,0.488,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, first hit",vulnerable,Browndog (L3),0.0,0.0,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, first hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 2, first hit",vulnerable,Browndog (L3),0.0,0.0,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 2, first hit",vulnerable,"Ashleigh (L3, proposed)",0.06,0.06,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 2, first hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 2, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 3, first hit",vulnerable,Browndog (L3),0.017,0.017,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 3, first hit",vulnerable,"Ashleigh (L3, proposed)",0.06,0.06,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 3, first hit",vulnerable,"Sable (L3, proposed)",-0.017,0.017,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 3, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4, first hit",vulnerable,Browndog (L3),0.0,0.024,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4, first hit",vulnerable,"Ashleigh (L3, proposed)",0.275,0.195,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4, first hit",vulnerable,"Sable (L3, proposed)",-0.197,0.191,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 6, first hit",vulnerable,Browndog (L3),-0.197,0.199,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 6, first hit",vulnerable,"Ashleigh (L3, proposed)",0.541,0.343,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 6, first hit",vulnerable,"Sable (L3, proposed)",0.498,0.37,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 6, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, every hit",vulnerable,Browndog (L3),0.0,0.0,3.844,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, every hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.666,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, every hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,4.23,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1, every hit",vulnerable,Beornhard (L3),0.0,0.0,3.222,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog (L3),0.094,0.069,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.0,0.0,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog (L3),2.687,0.84,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",1.073,0.499,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.077,0.319,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.575,0.269,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1, first hit",taunt,Browndog (L3),0.936,0.415,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1, first hit",taunt,"Ashleigh (L3, proposed)",0.361,0.724,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1, first hit",taunt,"Sable (L3, proposed)",0.464,0.859,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1, first hit",taunt,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4, first hit",taunt,Browndog (L3),0.944,0.382,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4, first hit",taunt,"Ashleigh (L3, proposed)",1.373,0.779,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4, first hit",taunt,"Sable (L3, proposed)",0.146,0.885,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4, first hit",taunt,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1 on the boss, first turn",aim_taunt,Browndog (L3),3.871,1.443,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",1.176,1.228,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-0.137,1.39,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 1 on the boss, first turn",aim_taunt,Beornhard (L3),-0.017,1.065,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4 on the boss, first turn",aim_taunt,Browndog (L3),5.159,1.453,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",1.219,1.303,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",2.069,1.442,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"taunt 4 on the boss, first turn",aim_taunt,Beornhard (L3),1.296,1.088,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1, first hit",fright,Browndog (L3),-0.987,0.751,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1, first hit",fright,"Ashleigh (L3, proposed)",0.189,0.627,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1, first hit",fright,"Sable (L3, proposed)",0.73,0.738,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1, first hit",fright,Beornhard (L3),0.026,0.026,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4, first hit",fright,Browndog (L3),-0.979,0.743,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4, first hit",fright,"Ashleigh (L3, proposed)",0.335,0.665,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4, first hit",fright,"Sable (L3, proposed)",0.798,0.737,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4, first hit",fright,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1 on the boss, first turn",aim_fright,Browndog (L3),-0.506,0.996,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",0.052,1.099,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,1.43,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"fright 1 on the boss, first turn",aim_fright,Beornhard (L3),-0.747,1.103,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4 on the boss, first turn",aim_fright,Browndog (L3),0.378,0.973,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",0.446,1.092,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.884,1.44,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"fright 4 on the boss, first turn",aim_fright,Beornhard (L3),-0.781,1.087,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, first hit",bleeding,Browndog (L3),-0.112,0.191,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, first hit",bleeding,"Ashleigh (L3, proposed)",0.876,0.46,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, first hit",bleeding,"Sable (L3, proposed)",-0.077,0.548,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, first hit",bleeding,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 4, first hit",bleeding,Browndog (L3),1.013,0.498,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 4, first hit",bleeding,"Ashleigh (L3, proposed)",1.725,0.513,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 4, first hit",bleeding,"Sable (L3, proposed)",0.189,0.63,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 4, first hit",bleeding,Beornhard (L3),0.103,0.103,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, every hit",bleeding,Browndog (L3),0.532,0.367,3.764,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, every hit",bleeding,"Ashleigh (L3, proposed)",1.468,0.505,0.664,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, every hit",bleeding,"Sable (L3, proposed)",0.901,0.803,4.142,0.932,6.53,0.068
+3,U,horde,1.5,"bleeding 1, every hit",bleeding,Beornhard (L3),0.266,0.143,3.218,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 1, first hit",necrotic,Browndog (L3),0.0,0.0,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 1, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 1, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 1, first hit",necrotic,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 4, first hit",necrotic,Browndog (L3),0.0,0.0,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 4, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 4, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"necrotic 4, first hit",necrotic,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, first hit",weak_fire,Browndog (L3),0.017,0.017,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, first hit",weak_fire,"Ashleigh (L3, proposed)",0.232,0.13,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, first hit",weak_fire,"Sable (L3, proposed)",0.841,0.568,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, first hit",weak_fire,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4, first hit",weak_fire,Browndog (L3),0.017,0.017,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4, first hit",weak_fire,"Ashleigh (L3, proposed)",0.687,0.315,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4, first hit",weak_fire,"Sable (L3, proposed)",0.996,0.657,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4, first hit",weak_fire,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, every hit",weak_fire,Browndog (L3),0.155,0.11,3.844,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, every hit",weak_fire,"Ashleigh (L3, proposed)",0.498,0.215,0.636,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, every hit",weak_fire,"Sable (L3, proposed)",0.867,0.616,4.186,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1, every hit",weak_fire,Beornhard (L3),0.0,0.0,3.222,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog (L3),4.901,0.982,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",1.219,0.441,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",0.421,0.272,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Beornhard (L3),0.712,0.429,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog (L3),5.785,1.037,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",3.219,0.788,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",4.129,0.898,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Beornhard (L3),3.828,0.808,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, every hit",badluck,Browndog (L3),0.893,0.821,3.86,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, every hit",badluck,"Ashleigh (L3, proposed)",0.498,0.636,0.704,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, every hit",badluck,"Sable (L3, proposed)",1.09,0.912,4.26,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, every hit",badluck,Beornhard (L3),0.077,0.075,3.222,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1 on the boss, first turn",aim_badluck,Browndog (L3),0.841,0.714,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1 on the boss, first turn",aim_badluck,"Ashleigh (L3, proposed)",1.313,0.798,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1 on the boss, first turn",aim_badluck,"Sable (L3, proposed)",0.798,0.741,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1 on the boss, first turn",aim_badluck,Beornhard (L3),0.953,0.699,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, first turn",hasted,Browndog (L3),0.773,1.135,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, first turn",hasted,"Ashleigh (L3, proposed)",-2.077,1.475,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, first turn",hasted,"Sable (L3, proposed)",-1.107,1.922,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, first turn",hasted,Beornhard (L3),-2.498,1.633,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 2, first turn",hasted,Browndog (L3),-3.502,1.462,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 2, first turn",hasted,"Ashleigh (L3, proposed)",-1.983,1.453,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 2, first turn",hasted,"Sable (L3, proposed)",-0.721,1.944,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 2, first turn",hasted,Beornhard (L3),-2.567,1.64,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 4, first turn",hasted,Browndog (L3),-3.391,1.56,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 4, first turn",hasted,"Ashleigh (L3, proposed)",-1.991,1.475,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 4, first turn",hasted,"Sable (L3, proposed)",-1.047,1.974,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 4, first turn",hasted,Beornhard (L3),-1.639,1.583,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 6, first turn",hasted,Browndog (L3),-4.343,1.575,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 6, first turn",hasted,"Ashleigh (L3, proposed)",-1.966,1.471,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 6, first turn",hasted,"Sable (L3, proposed)",-0.918,1.98,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 6, first turn",hasted,Beornhard (L3),-1.845,1.648,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, every turn",hasted,Browndog (L3),2.712,1.226,5.386,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, every turn",hasted,"Ashleigh (L3, proposed)",-2.009,1.495,4.51,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, every turn",hasted,"Sable (L3, proposed)",-1.021,1.986,4.378,0.932,6.53,0.068
+3,U,horde,1.5,"hasted 1, every turn",hasted,Beornhard (L3),-1.88,1.649,4.822,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, first turn",protected,Browndog (L3),-0.052,0.587,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, first turn",protected,"Ashleigh (L3, proposed)",2.506,0.931,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, first turn",protected,"Sable (L3, proposed)",0.575,0.689,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, first turn",protected,Beornhard (L3),1.631,0.639,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"protected 4, first turn",protected,Browndog (L3),2.094,0.932,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"protected 4, first turn",protected,"Ashleigh (L3, proposed)",7.425,1.177,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"protected 4, first turn",protected,"Sable (L3, proposed)",6.961,1.138,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"protected 4, first turn",protected,Beornhard (L3),6.592,1.011,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, every turn",protected,Browndog (L3),2.687,0.768,6.328,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, every turn",protected,"Ashleigh (L3, proposed)",6.266,1.07,4.708,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, every turn",protected,"Sable (L3, proposed)",3.476,0.876,4.552,0.932,6.53,0.068
+3,U,horde,1.5,"protected 1, every turn",protected,Beornhard (L3),5.236,0.701,4.752,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, first turn",ward_fire,Browndog (L3),0.0,0.0,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, first turn",ward_fire,Beornhard (L3),0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 4, first turn",ward_fire,Browndog (L3),0.0,0.0,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 4, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 4, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,0.994,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 4, first turn",ward_fire,Beornhard (L3),0.0,0.0,0.99,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, every turn",ward_fire,Browndog (L3),0.0,0.0,5.904,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, every turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,4.274,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, every turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,4.368,0.932,6.53,0.068
+3,U,horde,1.5,"ward_fire 1, every turn",ward_fire,Beornhard (L3),0.0,0.0,4.52,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, every turn",goodluck,Browndog (L3),4.386,0.987,4.818,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, every turn",goodluck,"Ashleigh (L3, proposed)",-0.112,0.365,2.344,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, every turn",goodluck,"Sable (L3, proposed)",2.867,0.93,4.018,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, every turn",goodluck,Beornhard (L3),2.009,0.745,3.442,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, first attack",goodluck,Browndog (L3),2.283,0.931,1.0,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, first attack",goodluck,"Ashleigh (L3, proposed)",0.043,0.16,0.508,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, first attack",goodluck,"Sable (L3, proposed)",1.124,0.794,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"goodluck 1, first attack",goodluck,Beornhard (L3),0.3,0.566,0.944,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, first hit",badluck,Browndog (L3),0.06,0.643,0.998,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, first hit",badluck,"Ashleigh (L3, proposed)",0.206,0.691,0.39,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, first hit",badluck,"Sable (L3, proposed)",0.189,0.754,0.978,0.932,6.53,0.068
+3,U,horde,1.5,"badluck 1, first hit",badluck,Beornhard (L3),0.0,0.0,0.944,0.932,6.53,0.068
+3,U,horde,1.5,Accuracy +1,stat,Browndog (L3),0.987,0.713,,0.932,6.53,0.068
+3,U,horde,1.5,Accuracy +1,stat,"Ashleigh (L3, proposed)",0.232,0.197,,0.932,6.53,0.068
+3,U,horde,1.5,Accuracy +1,stat,"Sable (L3, proposed)",5.639,1.24,,0.932,6.53,0.068
+3,U,horde,1.5,Accuracy +1,stat,Beornhard (L3),0.0,0.0,,0.932,6.53,0.068
+3,U,horde,1.5,Damage +1,stat,Browndog (L3),9.665,1.221,,0.932,6.53,0.068
+3,U,horde,1.5,Damage +1,stat,"Ashleigh (L3, proposed)",0.361,0.502,,0.932,6.53,0.068
+3,U,horde,1.5,Damage +1,stat,"Sable (L3, proposed)",5.622,1.653,,0.932,6.53,0.068
+3,U,horde,1.5,Damage +1,stat,Beornhard (L3),0.0,0.0,,0.932,6.53,0.068
+3,U,horde,1.5,Parry/Dodge +1,stat,Browndog (L3),2.73,0.723,,0.932,6.53,0.068
+3,U,horde,1.5,Parry/Dodge +1,stat,"Ashleigh (L3, proposed)",1.313,0.503,,0.932,6.53,0.068
+3,U,horde,1.5,Parry/Dodge +1,stat,"Sable (L3, proposed)",4.026,0.917,,0.932,6.53,0.068
+3,U,horde,1.5,Parry/Dodge +1,stat,Beornhard (L3),2.24,0.596,,0.932,6.53,0.068
+3,U,horde,1.5,Autoswing,stat,Browndog (L3),5.356,1.279,,0.932,6.53,0.068
+3,U,horde,1.5,Autoswing,stat,"Ashleigh (L3, proposed)",0.009,0.294,,0.932,6.53,0.068
+3,U,horde,1.5,Autoswing,stat,"Sable (L3, proposed)",0.755,1.093,,0.932,6.53,0.068
+3,U,horde,1.5,Autoswing,stat,Beornhard (L3),-1.7,0.731,,0.932,6.53,0.068
+3,U,elites,1.75,"crippled 1, first hit",crippled,Browndog (L3),0.566,0.761,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, first hit",crippled,"Ashleigh (L3, proposed)",0.108,0.116,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, first hit",crippled,Beornhard (L3),1.349,0.733,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 2, first hit",crippled,Browndog (L3),2.472,0.64,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 2, first hit",crippled,"Ashleigh (L3, proposed)",0.183,0.089,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 2, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 2, first hit",crippled,Beornhard (L3),2.689,0.617,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 3, first hit",crippled,Browndog (L3),3.38,0.653,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 3, first hit",crippled,"Ashleigh (L3, proposed)",0.175,0.085,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 3, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 3, first hit",crippled,Beornhard (L3),3.713,0.658,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4, first hit",crippled,Browndog (L3),3.796,0.639,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4, first hit",crippled,"Ashleigh (L3, proposed)",0.175,0.085,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4, first hit",crippled,Beornhard (L3),4.221,0.651,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 6, first hit",crippled,Browndog (L3),3.921,0.647,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 6, first hit",crippled,"Ashleigh (L3, proposed)",0.175,0.085,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 6, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 6, first hit",crippled,Beornhard (L3),4.479,0.677,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, every hit",crippled,Browndog (L3),2.764,0.839,6.45,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, every hit",crippled,"Ashleigh (L3, proposed)",0.108,0.116,0.926,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, every hit",crippled,"Sable (L3, proposed)",0.158,0.095,10.336,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1, every hit",crippled,Beornhard (L3),4.479,0.843,7.122,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog (L3),0.957,0.788,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",1.174,0.761,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",1.523,0.725,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Beornhard (L3),1.265,0.743,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog (L3),4.071,0.674,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",3.979,0.624,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",4.72,0.651,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Beornhard (L3),4.362,0.655,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, first hit",slowed,Browndog (L3),-1.049,0.508,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, first hit",slowed,"Ashleigh (L3, proposed)",0.383,0.288,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, first hit",slowed,"Sable (L3, proposed)",0.458,0.394,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, first hit",slowed,Beornhard (L3),-0.899,0.494,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 2, first hit",slowed,Browndog (L3),-0.433,0.488,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 2, first hit",slowed,"Ashleigh (L3, proposed)",1.207,0.465,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 2, first hit",slowed,"Sable (L3, proposed)",1.607,0.637,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 2, first hit",slowed,Beornhard (L3),1.157,0.676,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 3, first hit",slowed,Browndog (L3),0.108,0.597,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 3, first hit",slowed,"Ashleigh (L3, proposed)",1.407,0.536,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 3, first hit",slowed,"Sable (L3, proposed)",2.814,0.627,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 3, first hit",slowed,Beornhard (L3),2.464,0.785,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4, first hit",slowed,Browndog (L3),0.616,0.769,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4, first hit",slowed,"Ashleigh (L3, proposed)",1.407,0.598,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4, first hit",slowed,"Sable (L3, proposed)",3.754,0.704,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4, first hit",slowed,Beornhard (L3),3.663,0.976,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 6, first hit",slowed,Browndog (L3),1.557,0.925,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 6, first hit",slowed,"Ashleigh (L3, proposed)",2.106,0.558,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 6, first hit",slowed,"Sable (L3, proposed)",4.961,0.739,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 6, first hit",slowed,Beornhard (L3),8.2,0.874,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, every hit",slowed,Browndog (L3),-1.607,0.588,6.658,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, every hit",slowed,"Ashleigh (L3, proposed)",0.541,0.327,0.814,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, every hit",slowed,"Sable (L3, proposed)",1.507,0.577,8.866,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1, every hit",slowed,Beornhard (L3),0.433,0.695,7.152,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog (L3),-1.057,0.513,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",-0.125,0.55,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",-0.233,0.607,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Beornhard (L3),-0.816,0.5,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog (L3),1.165,0.878,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",3.763,0.981,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",7.451,1.029,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Beornhard (L3),3.671,0.988,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, first hit",harried,Browndog (L3),0.033,0.162,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, first hit",harried,"Ashleigh (L3, proposed)",-0.308,0.321,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, first hit",harried,"Sable (L3, proposed)",0.092,0.2,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, first hit",harried,Beornhard (L3),-0.45,0.387,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 2, first hit",harried,Browndog (L3),0.225,0.173,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 2, first hit",harried,"Ashleigh (L3, proposed)",-0.067,0.341,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"harried 2, first hit",harried,"Sable (L3, proposed)",0.125,0.239,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 2, first hit",harried,Beornhard (L3),-0.35,0.38,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 3, first hit",harried,Browndog (L3),0.216,0.19,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 3, first hit",harried,"Ashleigh (L3, proposed)",0.191,0.147,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"harried 3, first hit",harried,"Sable (L3, proposed)",0.075,0.299,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 3, first hit",harried,Beornhard (L3),0.166,0.264,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4, first hit",harried,Browndog (L3),-0.108,0.376,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4, first hit",harried,"Ashleigh (L3, proposed)",0.15,0.145,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4, first hit",harried,"Sable (L3, proposed)",0.508,0.301,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4, first hit",harried,Beornhard (L3),-0.05,0.385,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 6, first hit",harried,Browndog (L3),0.225,0.408,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 6, first hit",harried,"Ashleigh (L3, proposed)",-0.158,0.274,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"harried 6, first hit",harried,"Sable (L3, proposed)",0.225,0.294,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 6, first hit",harried,Beornhard (L3),-0.408,0.464,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, every hit",harried,Browndog (L3),0.699,0.263,6.13,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, every hit",harried,"Ashleigh (L3, proposed)",-0.166,0.31,0.928,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, every hit",harried,"Sable (L3, proposed)",0.799,0.294,10.196,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1, every hit",harried,Beornhard (L3),0.2,0.496,7.126,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog (L3),-0.45,0.448,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",-0.583,0.45,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1 on the boss, first turn",aim_harried,"Sable (L3, proposed)",-0.15,0.26,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Beornhard (L3),-0.633,0.449,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog (L3),-0.075,0.49,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",0.283,0.261,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.1,0.399,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Beornhard (L3),0.899,0.3,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, first hit",vulnerable,Browndog (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, first hit",vulnerable,"Sable (L3, proposed)",0.075,0.053,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, first hit",vulnerable,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 2, first hit",vulnerable,Browndog (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 2, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 2, first hit",vulnerable,"Sable (L3, proposed)",0.083,0.056,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 2, first hit",vulnerable,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 3, first hit",vulnerable,Browndog (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 3, first hit",vulnerable,"Ashleigh (L3, proposed)",0.025,0.045,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 3, first hit",vulnerable,"Sable (L3, proposed)",0.2,0.103,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 3, first hit",vulnerable,Beornhard (L3),0.008,0.008,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4, first hit",vulnerable,Browndog (L3),0.042,0.042,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4, first hit",vulnerable,"Ashleigh (L3, proposed)",-0.216,0.298,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4, first hit",vulnerable,"Sable (L3, proposed)",0.158,0.122,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4, first hit",vulnerable,Beornhard (L3),-0.308,0.353,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 6, first hit",vulnerable,Browndog (L3),0.075,0.126,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 6, first hit",vulnerable,"Ashleigh (L3, proposed)",-0.15,0.307,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 6, first hit",vulnerable,"Sable (L3, proposed)",0.083,0.362,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 6, first hit",vulnerable,Beornhard (L3),-0.4,0.405,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, every hit",vulnerable,Browndog (L3),0.0,0.0,6.436,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, every hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.932,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, every hit",vulnerable,"Sable (L3, proposed)",0.15,0.07,10.314,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1, every hit",vulnerable,Beornhard (L3),0.0,0.02,7.106,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog (L3),-0.499,0.41,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",-0.275,0.355,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",-0.092,0.071,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Beornhard (L3),-0.275,0.355,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1, first hit",taunt,Browndog (L3),0.416,0.295,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1, first hit",taunt,"Ashleigh (L3, proposed)",-1.823,0.596,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1, first hit",taunt,"Sable (L3, proposed)",-0.549,1.141,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1, first hit",taunt,Beornhard (L3),-3.804,1.24,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4, first hit",taunt,Browndog (L3),1.024,0.436,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4, first hit",taunt,"Ashleigh (L3, proposed)",-3.28,0.745,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4, first hit",taunt,"Sable (L3, proposed)",0.067,1.32,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4, first hit",taunt,Beornhard (L3),-13.669,1.419,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog (L3),0.358,0.554,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",-4.937,1.089,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-1.682,1.379,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Beornhard (L3),-3.413,1.183,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog (L3),1.94,0.712,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",-13.494,1.411,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-16.225,1.664,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Beornhard (L3),-13.627,1.374,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1, first hit",fright,Browndog (L3),-6.535,1.233,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1, first hit",fright,"Ashleigh (L3, proposed)",0.3,0.346,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1, first hit",fright,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1, first hit",fright,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4, first hit",fright,Browndog (L3),-6.51,1.372,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4, first hit",fright,"Ashleigh (L3, proposed)",0.524,0.404,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4, first hit",fright,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4, first hit",fright,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog (L3),-3.938,1.21,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",0.499,0.653,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog (L3),-1.573,1.247,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",0.874,0.7,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, first hit",bleeding,Browndog (L3),0.15,0.147,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, first hit",bleeding,"Ashleigh (L3, proposed)",0.05,0.067,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, first hit",bleeding,"Sable (L3, proposed)",-0.05,0.183,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, first hit",bleeding,Beornhard (L3),0.191,0.162,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 4, first hit",bleeding,Browndog (L3),0.733,0.41,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 4, first hit",bleeding,"Ashleigh (L3, proposed)",0.308,0.368,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 4, first hit",bleeding,"Sable (L3, proposed)",1.057,0.457,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 4, first hit",bleeding,Beornhard (L3),0.857,0.445,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, every hit",bleeding,Browndog (L3),0.774,0.233,5.996,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, every hit",bleeding,"Ashleigh (L3, proposed)",0.166,0.108,0.898,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, every hit",bleeding,"Sable (L3, proposed)",1.831,0.522,9.078,0.961,8.98,0.01
+3,U,elites,1.75,"bleeding 1, every hit",bleeding,Beornhard (L3),0.916,0.454,7.012,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 1, first hit",necrotic,Browndog (L3),0.191,0.093,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 1, first hit",necrotic,"Ashleigh (L3, proposed)",0.008,0.057,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 1, first hit",necrotic,"Sable (L3, proposed)",-0.058,0.13,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 1, first hit",necrotic,Beornhard (L3),0.225,0.091,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 4, first hit",necrotic,Browndog (L3),0.616,0.16,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 4, first hit",necrotic,"Ashleigh (L3, proposed)",0.15,0.082,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 4, first hit",necrotic,"Sable (L3, proposed)",0.4,0.192,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"necrotic 4, first hit",necrotic,Beornhard (L3),0.591,0.163,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, first hit",weak_fire,Browndog (L3),0.45,0.182,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, first hit",weak_fire,"Ashleigh (L3, proposed)",-0.133,0.338,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, first hit",weak_fire,"Sable (L3, proposed)",0.133,0.192,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, first hit",weak_fire,Beornhard (L3),-0.075,0.336,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4, first hit",weak_fire,Browndog (L3),2.572,0.7,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4, first hit",weak_fire,"Ashleigh (L3, proposed)",1.207,0.399,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4, first hit",weak_fire,"Sable (L3, proposed)",2.572,0.556,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4, first hit",weak_fire,Beornhard (L3),2.989,0.537,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, every hit",weak_fire,Browndog (L3),1.765,0.319,5.806,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, every hit",weak_fire,"Ashleigh (L3, proposed)",-0.058,0.341,0.898,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, every hit",weak_fire,"Sable (L3, proposed)",2.581,0.517,9.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1, every hit",weak_fire,Beornhard (L3),2.323,0.571,6.89,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog (L3),0.541,0.247,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",0.333,0.373,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",0.241,0.223,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Beornhard (L3),0.774,0.435,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog (L3),2.489,0.62,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",2.639,0.553,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",3.047,0.574,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Beornhard (L3),3.197,0.582,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, every hit",badluck,Browndog (L3),5.136,0.888,6.446,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, every hit",badluck,"Ashleigh (L3, proposed)",0.433,0.46,0.968,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, every hit",badluck,"Sable (L3, proposed)",4.787,1.024,10.304,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, every hit",badluck,Beornhard (L3),7.767,0.89,7.112,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog (L3),2.081,0.978,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Ashleigh (L3, proposed)",2.156,0.949,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Sable (L3, proposed)",1.282,1.029,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Beornhard (L3),2.472,0.974,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, first turn",hasted,Browndog (L3),0.832,0.823,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, first turn",hasted,"Ashleigh (L3, proposed)",-0.241,0.8,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, first turn",hasted,"Sable (L3, proposed)",0.042,0.749,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, first turn",hasted,Beornhard (L3),-0.416,0.754,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 2, first turn",hasted,Browndog (L3),1.448,0.817,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 2, first turn",hasted,"Ashleigh (L3, proposed)",0.425,0.749,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 2, first turn",hasted,"Sable (L3, proposed)",-0.108,0.821,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 2, first turn",hasted,Beornhard (L3),-0.849,0.742,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 4, first turn",hasted,Browndog (L3),1.124,0.829,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 4, first turn",hasted,"Ashleigh (L3, proposed)",0.591,0.7,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 4, first turn",hasted,"Sable (L3, proposed)",-0.416,0.734,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 4, first turn",hasted,Beornhard (L3),-0.283,0.718,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 6, first turn",hasted,Browndog (L3),0.916,0.875,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 6, first turn",hasted,"Ashleigh (L3, proposed)",0.125,0.772,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 6, first turn",hasted,"Sable (L3, proposed)",-0.824,0.758,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 6, first turn",hasted,Beornhard (L3),-0.633,0.788,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, every turn",hasted,Browndog (L3),1.157,0.837,6.73,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, every turn",hasted,"Ashleigh (L3, proposed)",0.25,0.745,8.016,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, every turn",hasted,"Sable (L3, proposed)",-0.758,0.794,9.04,0.961,8.98,0.01
+3,U,elites,1.75,"hasted 1, every turn",hasted,Beornhard (L3),-0.483,0.766,8.678,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, first turn",protected,Browndog (L3),-1.299,0.655,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, first turn",protected,"Ashleigh (L3, proposed)",0.766,0.348,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, first turn",protected,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, first turn",protected,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 4, first turn",protected,Browndog (L3),5.344,0.674,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 4, first turn",protected,"Ashleigh (L3, proposed)",3.18,0.528,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"protected 4, first turn",protected,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 4, first turn",protected,Beornhard (L3),0.042,0.028,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, every turn",protected,Browndog (L3),2.514,0.647,8.248,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, every turn",protected,"Ashleigh (L3, proposed)",1.049,0.377,8.04,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, every turn",protected,"Sable (L3, proposed)",0.025,0.025,8.946,0.961,8.98,0.01
+3,U,elites,1.75,"protected 1, every turn",protected,Beornhard (L3),0.0,0.017,8.492,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, first turn",ward_fire,Browndog (L3),0.433,0.116,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, first turn",ward_fire,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 4, first turn",ward_fire,Browndog (L3),3.222,0.455,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 4, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.998,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 4, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 4, first turn",ward_fire,Beornhard (L3),0.0,0.0,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, every turn",ward_fire,Browndog (L3),4.062,0.53,8.342,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, every turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,8.0,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, every turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,8.918,0.961,8.98,0.01
+3,U,elites,1.75,"ward_fire 1, every turn",ward_fire,Beornhard (L3),0.0,0.0,8.448,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, every turn",goodluck,Browndog (L3),1.265,0.537,6.654,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, every turn",goodluck,"Ashleigh (L3, proposed)",0.092,0.051,4.352,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, every turn",goodluck,"Sable (L3, proposed)",1.224,0.412,8.336,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, every turn",goodluck,Beornhard (L3),0.408,0.388,5.254,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, first attack",goodluck,Browndog (L3),-0.341,0.417,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, first attack",goodluck,"Ashleigh (L3, proposed)",0.075,0.048,0.604,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, first attack",goodluck,"Sable (L3, proposed)",0.033,0.257,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"goodluck 1, first attack",goodluck,Beornhard (L3),-1.024,0.563,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, first hit",badluck,Browndog (L3),1.856,0.937,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, first hit",badluck,"Ashleigh (L3, proposed)",0.3,0.469,0.536,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, first hit",badluck,"Sable (L3, proposed)",0.799,0.97,1.0,0.961,8.98,0.01
+3,U,elites,1.75,"badluck 1, first hit",badluck,Beornhard (L3),2.531,0.973,1.0,0.961,8.98,0.01
+3,U,elites,1.75,Accuracy +1,stat,Browndog (L3),0.741,0.265,,0.961,8.98,0.01
+3,U,elites,1.75,Accuracy +1,stat,"Ashleigh (L3, proposed)",0.092,0.061,,0.961,8.98,0.01
+3,U,elites,1.75,Accuracy +1,stat,"Sable (L3, proposed)",0.749,0.355,,0.961,8.98,0.01
+3,U,elites,1.75,Accuracy +1,stat,Beornhard (L3),0.0,0.0,,0.961,8.98,0.01
+3,U,elites,1.75,Damage +1,stat,Browndog (L3),1.249,0.279,,0.961,8.98,0.01
+3,U,elites,1.75,Damage +1,stat,"Ashleigh (L3, proposed)",0.05,0.083,,0.961,8.98,0.01
+3,U,elites,1.75,Damage +1,stat,"Sable (L3, proposed)",1.623,0.458,,0.961,8.98,0.01
+3,U,elites,1.75,Damage +1,stat,Beornhard (L3),0.0,0.0,,0.961,8.98,0.01
+3,U,elites,1.75,Parry/Dodge +1,stat,Browndog (L3),5.145,0.889,,0.961,8.98,0.01
+3,U,elites,1.75,Parry/Dodge +1,stat,"Ashleigh (L3, proposed)",1.174,0.332,,0.961,8.98,0.01
+3,U,elites,1.75,Parry/Dodge +1,stat,"Sable (L3, proposed)",-0.15,0.074,,0.961,8.98,0.01
+3,U,elites,1.75,Parry/Dodge +1,stat,Beornhard (L3),-0.117,0.081,,0.961,8.98,0.01
+3,U,elites,1.75,Autoswing,stat,Browndog (L3),0.008,0.484,,0.961,8.98,0.01
+3,U,elites,1.75,Autoswing,stat,"Ashleigh (L3, proposed)",-0.375,0.338,,0.961,8.98,0.01
+3,U,elites,1.75,Autoswing,stat,"Sable (L3, proposed)",0.35,0.307,,0.961,8.98,0.01
+3,U,elites,1.75,Autoswing,stat,Beornhard (L3),1.815,0.626,,0.961,8.98,0.01
+3,U,boss,1.75,"crippled 1, first hit",crippled,Browndog (L3),-0.024,0.518,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, first hit",crippled,"Ashleigh (L3, proposed)",0.232,0.201,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, first hit",crippled,"Sable (L3, proposed)",0.088,0.245,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, first hit",crippled,Beornhard (L3),0.0,0.259,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 2, first hit",crippled,Browndog (L3),0.608,0.443,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 2, first hit",crippled,"Ashleigh (L3, proposed)",-0.072,0.219,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 2, first hit",crippled,"Sable (L3, proposed)",0.24,0.163,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 2, first hit",crippled,Beornhard (L3),0.2,0.174,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 3, first hit",crippled,Browndog (L3),0.905,0.587,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 3, first hit",crippled,"Ashleigh (L3, proposed)",0.272,0.208,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 3, first hit",crippled,"Sable (L3, proposed)",0.384,0.208,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 3, first hit",crippled,Beornhard (L3),0.088,0.346,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4, first hit",crippled,Browndog (L3),1.089,0.487,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4, first hit",crippled,"Ashleigh (L3, proposed)",0.136,0.157,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4, first hit",crippled,"Sable (L3, proposed)",0.248,0.158,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4, first hit",crippled,Beornhard (L3),0.264,0.166,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 6, first hit",crippled,Browndog (L3),1.265,0.512,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 6, first hit",crippled,"Ashleigh (L3, proposed)",0.272,0.208,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 6, first hit",crippled,"Sable (L3, proposed)",0.384,0.208,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 6, first hit",crippled,Beornhard (L3),0.376,0.212,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, every hit",crippled,Browndog (L3),1.289,0.56,5.528,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, every hit",crippled,"Ashleigh (L3, proposed)",-0.104,0.345,0.87,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, every hit",crippled,"Sable (L3, proposed)",0.432,0.207,7.04,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1, every hit",crippled,Beornhard (L3),0.825,0.347,5.586,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog (L3),0.793,0.943,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",1.121,0.847,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",2.418,1.017,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 1 on the boss, first turn",aim_crippled,Beornhard (L3),1.137,0.972,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog (L3),3.13,0.88,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",3.451,0.778,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",4.964,1.066,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"crippled 4 on the boss, first turn",aim_crippled,Beornhard (L3),3.17,0.918,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, first hit",slowed,Browndog (L3),-0.368,0.348,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, first hit",slowed,"Ashleigh (L3, proposed)",0.488,0.362,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, first hit",slowed,"Sable (L3, proposed)",2.258,0.632,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, first hit",slowed,Beornhard (L3),0.713,0.431,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 2, first hit",slowed,Browndog (L3),3.242,0.682,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 2, first hit",slowed,"Ashleigh (L3, proposed)",2.186,0.646,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 2, first hit",slowed,"Sable (L3, proposed)",6.397,1.033,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 2, first hit",slowed,Beornhard (L3),4.051,0.592,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 3, first hit",slowed,Browndog (L3),2.81,0.717,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 3, first hit",slowed,"Ashleigh (L3, proposed)",3.05,0.686,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 3, first hit",slowed,"Sable (L3, proposed)",7.99,0.998,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 3, first hit",slowed,Beornhard (L3),3.651,0.602,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4, first hit",slowed,Browndog (L3),1.425,0.673,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4, first hit",slowed,"Ashleigh (L3, proposed)",2.874,0.666,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4, first hit",slowed,"Sable (L3, proposed)",9.127,1.005,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4, first hit",slowed,Beornhard (L3),3.17,0.562,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 6, first hit",slowed,Browndog (L3),0.448,0.736,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 6, first hit",slowed,"Ashleigh (L3, proposed)",4.363,0.809,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 6, first hit",slowed,"Sable (L3, proposed)",11.713,1.226,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 6, first hit",slowed,Beornhard (L3),2.522,0.604,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, every hit",slowed,Browndog (L3),2.242,0.878,5.724,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, every hit",slowed,"Ashleigh (L3, proposed)",0.673,0.526,0.77,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, every hit",slowed,"Sable (L3, proposed)",4.996,1.023,5.9,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1, every hit",slowed,Beornhard (L3),3.17,0.644,5.608,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog (L3),-0.216,0.505,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",0.713,0.404,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",1.401,0.416,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 1 on the boss, first turn",aim_slowed,Beornhard (L3),0.905,0.569,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog (L3),4.756,1.064,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",7.462,1.16,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",13.466,1.409,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"slowed 4 on the boss, first turn",aim_slowed,Beornhard (L3),5.996,1.095,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, first hit",harried,Browndog (L3),0.176,0.3,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, first hit",harried,"Ashleigh (L3, proposed)",0.56,0.404,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, first hit",harried,"Sable (L3, proposed)",1.785,0.652,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, first hit",harried,Beornhard (L3),0.192,0.361,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"harried 2, first hit",harried,Browndog (L3),0.536,0.293,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"harried 2, first hit",harried,"Ashleigh (L3, proposed)",0.248,0.448,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"harried 2, first hit",harried,"Sable (L3, proposed)",1.937,0.697,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 2, first hit",harried,Beornhard (L3),0.344,0.278,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"harried 3, first hit",harried,Browndog (L3),0.777,0.386,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"harried 3, first hit",harried,"Ashleigh (L3, proposed)",0.424,0.453,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"harried 3, first hit",harried,"Sable (L3, proposed)",2.178,0.827,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 3, first hit",harried,Beornhard (L3),0.664,0.288,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4, first hit",harried,Browndog (L3),0.608,0.242,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4, first hit",harried,"Ashleigh (L3, proposed)",0.705,0.421,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4, first hit",harried,"Sable (L3, proposed)",2.242,0.738,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4, first hit",harried,Beornhard (L3),0.825,0.317,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"harried 6, first hit",harried,Browndog (L3),0.112,0.325,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"harried 6, first hit",harried,"Ashleigh (L3, proposed)",0.905,0.428,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"harried 6, first hit",harried,"Sable (L3, proposed)",2.114,0.64,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 6, first hit",harried,Beornhard (L3),0.705,0.332,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, every hit",harried,Browndog (L3),0.769,0.669,5.416,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, every hit",harried,"Ashleigh (L3, proposed)",0.512,0.409,0.87,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, every hit",harried,"Sable (L3, proposed)",2.706,0.798,6.876,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1, every hit",harried,Beornhard (L3),1.129,0.502,5.482,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog (L3),0.64,0.452,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",0.496,0.327,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.056,0.34,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 1 on the boss, first turn",aim_harried,Beornhard (L3),0.48,0.305,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog (L3),0.897,0.545,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",0.56,0.43,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4 on the boss, first turn",aim_harried,"Sable (L3, proposed)",0.624,0.367,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"harried 4 on the boss, first turn",aim_harried,Beornhard (L3),0.64,0.429,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, first hit",vulnerable,Browndog (L3),0.0,0.0,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, first hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 2, first hit",vulnerable,Browndog (L3),0.0,0.0,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 2, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 2, first hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 2, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 3, first hit",vulnerable,Browndog (L3),0.024,0.024,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 3, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 3, first hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 3, first hit",vulnerable,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4, first hit",vulnerable,Browndog (L3),0.072,0.057,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4, first hit",vulnerable,"Ashleigh (L3, proposed)",0.16,0.118,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4, first hit",vulnerable,"Sable (L3, proposed)",0.008,0.021,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4, first hit",vulnerable,Beornhard (L3),0.288,0.13,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 6, first hit",vulnerable,Browndog (L3),0.208,0.087,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 6, first hit",vulnerable,"Ashleigh (L3, proposed)",0.36,0.329,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 6, first hit",vulnerable,"Sable (L3, proposed)",0.937,0.496,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 6, first hit",vulnerable,Beornhard (L3),0.352,0.143,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, every hit",vulnerable,Browndog (L3),0.0,0.0,5.532,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, every hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.86,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, every hit",vulnerable,"Sable (L3, proposed)",0.0,0.0,7.036,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1, every hit",vulnerable,Beornhard (L3),0.08,0.08,5.606,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog (L3),0.24,0.211,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.0,0.0,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog (L3),2.074,0.601,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.721,0.367,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.464,0.319,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.785,0.363,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1, first hit",taunt,Browndog (L3),0.36,0.446,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1, first hit",taunt,"Ashleigh (L3, proposed)",-1.601,0.517,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1, first hit",taunt,"Sable (L3, proposed)",1.537,1.05,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1, first hit",taunt,Beornhard (L3),-2.17,0.731,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4, first hit",taunt,Browndog (L3),1.153,0.436,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4, first hit",taunt,"Ashleigh (L3, proposed)",-3.539,0.734,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4, first hit",taunt,"Sable (L3, proposed)",-2.666,1.203,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4, first hit",taunt,Beornhard (L3),-8.807,0.903,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog (L3),2.778,0.919,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",-4.868,1.045,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-2.33,1.524,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 1 on the boss, first turn",aim_taunt,Beornhard (L3),-2.762,1.249,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog (L3),4.243,0.919,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",-12.201,1.278,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",-12.249,1.615,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"taunt 4 on the boss, first turn",aim_taunt,Beornhard (L3),-14.131,1.422,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1, first hit",fright,Browndog (L3),-6.469,1.003,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1, first hit",fright,"Ashleigh (L3, proposed)",0.825,0.362,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1, first hit",fright,"Sable (L3, proposed)",-0.392,0.666,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1, first hit",fright,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4, first hit",fright,Browndog (L3),-8.454,1.018,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4, first hit",fright,"Ashleigh (L3, proposed)",0.961,0.38,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4, first hit",fright,"Sable (L3, proposed)",-0.112,0.701,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4, first hit",fright,Beornhard (L3),0.024,0.024,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog (L3),-4.187,1.046,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",1.905,0.747,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 1 on the boss, first turn",aim_fright,Beornhard (L3),0.648,0.34,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog (L3),-4.563,1.149,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",2.346,0.775,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4 on the boss, first turn",aim_fright,"Sable (L3, proposed)",-0.16,0.16,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"fright 4 on the boss, first turn",aim_fright,Beornhard (L3),0.656,0.441,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, first hit",bleeding,Browndog (L3),0.128,0.196,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, first hit",bleeding,"Ashleigh (L3, proposed)",0.024,0.098,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, first hit",bleeding,"Sable (L3, proposed)",0.889,0.468,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, first hit",bleeding,Beornhard (L3),0.184,0.099,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 4, first hit",bleeding,Browndog (L3),0.544,0.286,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 4, first hit",bleeding,"Ashleigh (L3, proposed)",0.6,0.338,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 4, first hit",bleeding,"Sable (L3, proposed)",1.921,0.621,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 4, first hit",bleeding,Beornhard (L3),0.737,0.218,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, every hit",bleeding,Browndog (L3),1.289,0.479,5.114,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, every hit",bleeding,"Ashleigh (L3, proposed)",0.48,0.336,0.828,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, every hit",bleeding,"Sable (L3, proposed)",3.202,0.841,6.194,0.999,8.53,0.042
+3,U,boss,1.75,"bleeding 1, every hit",bleeding,Beornhard (L3),1.033,0.36,5.392,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 1, first hit",necrotic,Browndog (L3),0.0,0.0,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 1, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 1, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 1, first hit",necrotic,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 4, first hit",necrotic,Browndog (L3),0.0,0.0,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 4, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 4, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"necrotic 4, first hit",necrotic,Beornhard (L3),0.0,0.0,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, first hit",weak_fire,Browndog (L3),0.024,0.018,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, first hit",weak_fire,"Ashleigh (L3, proposed)",0.464,0.333,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, first hit",weak_fire,"Sable (L3, proposed)",0.072,0.067,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, first hit",weak_fire,Beornhard (L3),0.304,0.126,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4, first hit",weak_fire,Browndog (L3),0.777,0.453,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4, first hit",weak_fire,"Ashleigh (L3, proposed)",0.929,0.381,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4, first hit",weak_fire,"Sable (L3, proposed)",1.265,0.349,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4, first hit",weak_fire,Beornhard (L3),1.505,0.338,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, every hit",weak_fire,Browndog (L3),1.193,0.411,5.106,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, every hit",weak_fire,"Ashleigh (L3, proposed)",0.48,0.333,0.864,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, every hit",weak_fire,"Sable (L3, proposed)",0.4,0.305,6.546,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1, every hit",weak_fire,Beornhard (L3),1.161,0.305,5.226,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog (L3),0.48,0.15,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",0.232,0.109,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",0.08,0.065,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Beornhard (L3),0.584,0.211,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog (L3),1.417,0.588,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",1.433,0.62,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",1.297,0.548,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Beornhard (L3),1.305,0.607,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, every hit",badluck,Browndog (L3),3.314,0.809,5.452,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, every hit",badluck,"Ashleigh (L3, proposed)",1.017,0.656,0.888,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, every hit",badluck,"Sable (L3, proposed)",3.547,1.078,7.138,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, every hit",badluck,Beornhard (L3),2.626,0.578,5.576,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog (L3),2.05,1.084,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Ashleigh (L3, proposed)",2.818,0.966,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Sable (L3, proposed)",3.907,1.085,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1 on the boss, first turn",aim_badluck,Beornhard (L3),2.01,1.072,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, first turn",hasted,Browndog (L3),1.977,0.77,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, first turn",hasted,"Ashleigh (L3, proposed)",-0.4,0.904,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, first turn",hasted,"Sable (L3, proposed)",1.289,1.294,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, first turn",hasted,Beornhard (L3),0.448,1.177,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 2, first turn",hasted,Browndog (L3),2.09,0.85,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 2, first turn",hasted,"Ashleigh (L3, proposed)",0.056,0.95,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 2, first turn",hasted,"Sable (L3, proposed)",1.561,1.195,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 2, first turn",hasted,Beornhard (L3),-0.184,1.111,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 4, first turn",hasted,Browndog (L3),2.466,0.872,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 4, first turn",hasted,"Ashleigh (L3, proposed)",-0.817,0.969,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 4, first turn",hasted,"Sable (L3, proposed)",2.242,1.218,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 4, first turn",hasted,Beornhard (L3),0.216,1.133,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 6, first turn",hasted,Browndog (L3),2.426,0.836,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 6, first turn",hasted,"Ashleigh (L3, proposed)",0.176,0.906,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 6, first turn",hasted,"Sable (L3, proposed)",2.018,1.282,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 6, first turn",hasted,Beornhard (L3),0.312,1.176,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, every turn",hasted,Browndog (L3),3.355,0.94,6.114,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, every turn",hasted,"Ashleigh (L3, proposed)",-0.16,0.882,6.496,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, every turn",hasted,"Sable (L3, proposed)",1.945,1.289,7.98,0.999,8.53,0.042
+3,U,boss,1.75,"hasted 1, every turn",hasted,Beornhard (L3),0.681,1.14,7.562,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, first turn",protected,Browndog (L3),-0.216,0.605,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, first turn",protected,"Ashleigh (L3, proposed)",2.93,0.853,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, first turn",protected,"Sable (L3, proposed)",0.865,0.315,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, first turn",protected,Beornhard (L3),0.472,0.234,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"protected 4, first turn",protected,Browndog (L3),3.443,0.716,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"protected 4, first turn",protected,"Ashleigh (L3, proposed)",7.406,1.06,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"protected 4, first turn",protected,"Sable (L3, proposed)",2.386,0.589,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"protected 4, first turn",protected,Beornhard (L3),1.289,0.221,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, every turn",protected,Browndog (L3),2.89,0.634,7.91,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, every turn",protected,"Ashleigh (L3, proposed)",5.044,0.982,6.654,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, every turn",protected,"Sable (L3, proposed)",1.273,0.392,8.222,0.999,8.53,0.042
+3,U,boss,1.75,"protected 1, every turn",protected,Beornhard (L3),1.313,0.25,7.716,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, first turn",ward_fire,Browndog (L3),0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, first turn",ward_fire,Beornhard (L3),0.0,0.0,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 4, first turn",ward_fire,Browndog (L3),0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 4, first turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,0.996,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 4, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 4, first turn",ward_fire,Beornhard (L3),0.0,0.0,0.988,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, every turn",ward_fire,Browndog (L3),0.0,0.0,7.846,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, every turn",ward_fire,"Ashleigh (L3, proposed)",0.0,0.0,6.692,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, every turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,8.186,0.999,8.53,0.042
+3,U,boss,1.75,"ward_fire 1, every turn",ward_fire,Beornhard (L3),0.0,0.0,7.604,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, every turn",goodluck,Browndog (L3),2.082,0.71,6.286,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, every turn",goodluck,"Ashleigh (L3, proposed)",0.24,0.276,3.45,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, every turn",goodluck,"Sable (L3, proposed)",3.074,0.903,7.466,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, every turn",goodluck,Beornhard (L3),2.25,0.759,4.598,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, first attack",goodluck,Browndog (L3),0.737,0.516,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, first attack",goodluck,"Ashleigh (L3, proposed)",0.016,0.03,0.584,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, first attack",goodluck,"Sable (L3, proposed)",2.442,0.739,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"goodluck 1, first attack",goodluck,Beornhard (L3),1.321,0.675,0.986,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, first hit",badluck,Browndog (L3),1.249,0.713,0.998,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, first hit",badluck,"Ashleigh (L3, proposed)",1.193,0.459,0.484,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, first hit",badluck,"Sable (L3, proposed)",2.954,0.947,1.0,0.999,8.53,0.042
+3,U,boss,1.75,"badluck 1, first hit",badluck,Beornhard (L3),0.873,0.524,0.986,0.999,8.53,0.042
+3,U,boss,1.75,Accuracy +1,stat,Browndog (L3),0.536,0.282,,0.999,8.53,0.042
+3,U,boss,1.75,Accuracy +1,stat,"Ashleigh (L3, proposed)",-0.048,0.036,,0.999,8.53,0.042
+3,U,boss,1.75,Accuracy +1,stat,"Sable (L3, proposed)",3.699,1.101,,0.999,8.53,0.042
+3,U,boss,1.75,Accuracy +1,stat,Beornhard (L3),0.0,0.0,,0.999,8.53,0.042
+3,U,boss,1.75,Damage +1,stat,Browndog (L3),2.89,0.686,,0.999,8.53,0.042
+3,U,boss,1.75,Damage +1,stat,"Ashleigh (L3, proposed)",0.488,0.377,,0.999,8.53,0.042
+3,U,boss,1.75,Damage +1,stat,"Sable (L3, proposed)",6.037,1.124,,0.999,8.53,0.042
+3,U,boss,1.75,Damage +1,stat,Beornhard (L3),0.0,0.0,,0.999,8.53,0.042
+3,U,boss,1.75,Parry/Dodge +1,stat,Browndog (L3),3.683,0.844,,0.999,8.53,0.042
+3,U,boss,1.75,Parry/Dodge +1,stat,"Ashleigh (L3, proposed)",1.953,0.463,,0.999,8.53,0.042
+3,U,boss,1.75,Parry/Dodge +1,stat,"Sable (L3, proposed)",0.865,0.311,,0.999,8.53,0.042
+3,U,boss,1.75,Parry/Dodge +1,stat,Beornhard (L3),0.224,0.498,,0.999,8.53,0.042
+3,U,boss,1.75,Autoswing,stat,Browndog (L3),2.114,0.728,,0.999,8.53,0.042
+3,U,boss,1.75,Autoswing,stat,"Ashleigh (L3, proposed)",0.761,0.42,,0.999,8.53,0.042
+3,U,boss,1.75,Autoswing,stat,"Sable (L3, proposed)",2.778,1.019,,0.999,8.53,0.042
+3,U,boss,1.75,Autoswing,stat,Beornhard (L3),1.921,0.754,,0.999,8.53,0.042
+3,U,fire,1.75,"crippled 1, first hit",crippled,Browndog (L3),0.526,0.521,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, first hit",crippled,"Ashleigh (L3, proposed)",0.104,0.099,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, first hit",crippled,Beornhard (L3),0.75,0.469,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 2, first hit",crippled,Browndog (L3),0.925,0.54,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 2, first hit",crippled,"Ashleigh (L3, proposed)",-0.16,0.245,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 2, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 2, first hit",crippled,Beornhard (L3),2.536,0.669,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 3, first hit",crippled,Browndog (L3),0.933,0.56,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 3, first hit",crippled,"Ashleigh (L3, proposed)",-0.167,0.241,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 3, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 3, first hit",crippled,Beornhard (L3),2.552,0.689,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4, first hit",crippled,Browndog (L3),1.141,0.571,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4, first hit",crippled,"Ashleigh (L3, proposed)",-0.144,0.239,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4, first hit",crippled,Beornhard (L3),2.975,0.695,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 6, first hit",crippled,Browndog (L3),1.165,0.566,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 6, first hit",crippled,"Ashleigh (L3, proposed)",-0.144,0.239,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 6, first hit",crippled,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 6, first hit",crippled,Beornhard (L3),3.071,0.699,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, every hit",crippled,Browndog (L3),1.188,0.566,2.996,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, every hit",crippled,"Ashleigh (L3, proposed)",0.104,0.099,0.264,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, every hit",crippled,"Sable (L3, proposed)",0.072,0.041,6.986,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1, every hit",crippled,Beornhard (L3),2.616,0.555,5.622,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog (L3),0.064,0.118,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",-0.048,0.121,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",-0.08,0.092,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Beornhard (L3),0.064,0.116,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog (L3),0.152,0.132,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Ashleigh (L3, proposed)",0.271,0.164,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,"Sable (L3, proposed)",-0.072,0.097,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Beornhard (L3),0.327,0.165,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, first hit",slowed,Browndog (L3),0.359,0.238,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, first hit",slowed,"Ashleigh (L3, proposed)",0.112,0.129,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, first hit",slowed,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, first hit",slowed,Beornhard (L3),0.223,0.191,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 2, first hit",slowed,Browndog (L3),0.55,0.485,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 2, first hit",slowed,"Ashleigh (L3, proposed)",-0.144,0.255,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 2, first hit",slowed,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 2, first hit",slowed,Beornhard (L3),1.468,0.579,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 3, first hit",slowed,Browndog (L3),0.598,0.436,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 3, first hit",slowed,"Ashleigh (L3, proposed)",-0.367,0.249,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 3, first hit",slowed,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 3, first hit",slowed,Beornhard (L3),2.297,0.621,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4, first hit",slowed,Browndog (L3),-0.239,0.517,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4, first hit",slowed,"Ashleigh (L3, proposed)",-0.327,0.241,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4, first hit",slowed,"Sable (L3, proposed)",0.199,0.132,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4, first hit",slowed,Beornhard (L3),3.573,0.846,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 6, first hit",slowed,Browndog (L3),-0.335,0.527,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 6, first hit",slowed,"Ashleigh (L3, proposed)",0.455,0.194,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 6, first hit",slowed,"Sable (L3, proposed)",2.52,0.529,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 6, first hit",slowed,Beornhard (L3),3.972,0.806,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, every hit",slowed,Browndog (L3),0.359,0.244,2.98,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, every hit",slowed,"Ashleigh (L3, proposed)",-0.008,0.018,0.274,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, every hit",slowed,"Sable (L3, proposed)",0.008,0.057,6.962,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1, every hit",slowed,Beornhard (L3),0.463,0.413,5.624,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",0.0,0.0,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Beornhard (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog (L3),0.479,0.157,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Ashleigh (L3, proposed)",0.59,0.189,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,"Sable (L3, proposed)",0.247,0.122,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Beornhard (L3),0.853,0.209,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, first hit",harried,Browndog (L3),0.574,0.28,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, first hit",harried,"Ashleigh (L3, proposed)",0.104,0.088,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, first hit",harried,"Sable (L3, proposed)",1.3,0.404,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, first hit",harried,Beornhard (L3),0.359,0.357,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 2, first hit",harried,Browndog (L3),0.574,0.3,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 2, first hit",harried,"Ashleigh (L3, proposed)",0.255,0.15,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"harried 2, first hit",harried,"Sable (L3, proposed)",1.699,0.509,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 2, first hit",harried,Beornhard (L3),1.133,0.466,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 3, first hit",harried,Browndog (L3),0.989,0.276,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 3, first hit",harried,"Ashleigh (L3, proposed)",0.12,0.212,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"harried 3, first hit",harried,"Sable (L3, proposed)",2.672,0.51,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 3, first hit",harried,Beornhard (L3),1.372,0.447,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4, first hit",harried,Browndog (L3),0.941,0.288,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4, first hit",harried,"Ashleigh (L3, proposed)",0.343,0.209,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4, first hit",harried,"Sable (L3, proposed)",3.486,0.604,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4, first hit",harried,Beornhard (L3),1.157,0.498,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 6, first hit",harried,Browndog (L3),1.013,0.355,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 6, first hit",harried,"Ashleigh (L3, proposed)",0.351,0.176,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"harried 6, first hit",harried,"Sable (L3, proposed)",5.551,0.619,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 6, first hit",harried,Beornhard (L3),1.834,0.542,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, every hit",harried,Browndog (L3),0.798,0.283,2.958,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, every hit",harried,"Ashleigh (L3, proposed)",0.104,0.088,0.262,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, every hit",harried,"Sable (L3, proposed)",2.114,0.467,6.854,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1, every hit",harried,Beornhard (L3),1.715,0.5,5.56,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog (L3),1.444,0.395,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",1.571,0.37,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1 on the boss, first turn",aim_harried,"Sable (L3, proposed)",2.201,0.564,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Beornhard (L3),1.348,0.409,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog (L3),3.765,0.634,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4 on the boss, first turn",aim_harried,"Ashleigh (L3, proposed)",3.725,0.563,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4 on the boss, first turn",aim_harried,"Sable (L3, proposed)",8.271,0.843,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Beornhard (L3),3.749,0.585,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, first hit",vulnerable,Browndog (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, first hit",vulnerable,"Sable (L3, proposed)",-0.008,0.008,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, first hit",vulnerable,Beornhard (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 2, first hit",vulnerable,Browndog (L3),0.032,0.032,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 2, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 2, first hit",vulnerable,"Sable (L3, proposed)",0.048,0.067,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 2, first hit",vulnerable,Beornhard (L3),-0.016,0.016,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 3, first hit",vulnerable,Browndog (L3),0.032,0.032,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 3, first hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 3, first hit",vulnerable,"Sable (L3, proposed)",0.239,0.203,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 3, first hit",vulnerable,Beornhard (L3),0.04,0.066,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4, first hit",vulnerable,Browndog (L3),0.048,0.036,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4, first hit",vulnerable,"Ashleigh (L3, proposed)",-0.048,0.118,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4, first hit",vulnerable,"Sable (L3, proposed)",0.247,0.203,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4, first hit",vulnerable,Beornhard (L3),0.383,0.326,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 6, first hit",vulnerable,Browndog (L3),0.008,0.049,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 6, first hit",vulnerable,"Ashleigh (L3, proposed)",-0.16,0.168,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 6, first hit",vulnerable,"Sable (L3, proposed)",0.279,0.203,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 6, first hit",vulnerable,Beornhard (L3),0.479,0.367,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, every hit",vulnerable,Browndog (L3),0.0,0.0,2.98,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, every hit",vulnerable,"Ashleigh (L3, proposed)",0.0,0.0,0.264,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, every hit",vulnerable,"Sable (L3, proposed)",0.255,0.202,6.972,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1, every hit",vulnerable,Beornhard (L3),-0.016,0.016,5.604,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog (L3),0.072,0.071,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.008,0.008,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",-0.008,0.008,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog (L3),0.335,0.207,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Ashleigh (L3, proposed)",0.319,0.205,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Sable (L3, proposed)",0.279,0.205,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Beornhard (L3),0.263,0.208,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1, first hit",taunt,Browndog (L3),-0.016,0.011,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1, first hit",taunt,"Ashleigh (L3, proposed)",0.822,0.27,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1, first hit",taunt,"Sable (L3, proposed)",2.967,0.955,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1, first hit",taunt,Beornhard (L3),-1.5,0.659,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4, first hit",taunt,Browndog (L3),-0.016,0.058,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4, first hit",taunt,"Ashleigh (L3, proposed)",0.845,0.286,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4, first hit",taunt,"Sable (L3, proposed)",4.499,1.05,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4, first hit",taunt,Beornhard (L3),-2.68,0.832,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog (L3),-0.295,0.314,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",2.568,0.688,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",2.744,0.962,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Beornhard (L3),3.47,0.824,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog (L3),-0.215,0.448,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Ashleigh (L3, proposed)",3.167,0.768,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,"Sable (L3, proposed)",4.267,1.081,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Beornhard (L3),4.339,0.84,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1, first hit",fright,Browndog (L3),2.241,0.713,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1, first hit",fright,"Ashleigh (L3, proposed)",0.056,0.238,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1, first hit",fright,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1, first hit",fright,Beornhard (L3),0.024,0.024,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4, first hit",fright,Browndog (L3),1.619,0.846,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4, first hit",fright,"Ashleigh (L3, proposed)",-0.056,0.251,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4, first hit",fright,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4, first hit",fright,Beornhard (L3),0.295,0.231,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog (L3),3.94,0.762,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",0.072,0.558,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Beornhard (L3),0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog (L3),4.355,0.691,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4 on the boss, first turn",aim_fright,"Ashleigh (L3, proposed)",-0.016,0.623,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4 on the boss, first turn",aim_fright,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Beornhard (L3),-0.167,0.202,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, first hit",bleeding,Browndog (L3),0.447,0.157,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, first hit",bleeding,"Ashleigh (L3, proposed)",0.263,0.124,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, first hit",bleeding,"Sable (L3, proposed)",2.122,0.527,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, first hit",bleeding,Beornhard (L3),0.335,0.164,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 4, first hit",bleeding,Browndog (L3),1.587,0.386,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 4, first hit",bleeding,"Ashleigh (L3, proposed)",0.67,0.222,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 4, first hit",bleeding,"Sable (L3, proposed)",3.805,0.603,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 4, first hit",bleeding,Beornhard (L3),1.428,0.507,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, every hit",bleeding,Browndog (L3),0.83,0.257,2.922,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, every hit",bleeding,"Ashleigh (L3, proposed)",0.383,0.167,0.258,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, every hit",bleeding,"Sable (L3, proposed)",3.39,0.557,6.514,1.003,5.58,0.02
+3,U,fire,1.75,"bleeding 1, every hit",bleeding,Beornhard (L3),1.021,0.305,5.53,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 1, first hit",necrotic,Browndog (L3),0.183,0.151,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 1, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 1, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 1, first hit",necrotic,Beornhard (L3),0.463,0.194,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 4, first hit",necrotic,Browndog (L3),0.239,0.161,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 4, first hit",necrotic,"Ashleigh (L3, proposed)",0.0,0.0,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 4, first hit",necrotic,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"necrotic 4, first hit",necrotic,Beornhard (L3),0.63,0.211,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, first hit",weak_fire,Browndog (L3),0.231,0.181,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, first hit",weak_fire,"Ashleigh (L3, proposed)",0.495,0.249,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, first hit",weak_fire,"Sable (L3, proposed)",3.015,0.568,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, first hit",weak_fire,Beornhard (L3),1.97,0.508,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4, first hit",weak_fire,Browndog (L3),1.157,0.409,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4, first hit",weak_fire,"Ashleigh (L3, proposed)",0.694,0.299,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4, first hit",weak_fire,"Sable (L3, proposed)",4.865,0.823,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4, first hit",weak_fire,Beornhard (L3),3.071,0.671,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, every hit",weak_fire,Browndog (L3),0.71,0.215,2.926,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, every hit",weak_fire,"Ashleigh (L3, proposed)",0.495,0.249,0.264,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, every hit",weak_fire,"Sable (L3, proposed)",4.969,0.714,6.504,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1, every hit",weak_fire,Beornhard (L3),3.661,0.619,5.418,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog (L3),3.414,0.662,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",2.082,0.417,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",3.031,0.568,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Beornhard (L3),3.015,0.568,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog (L3),4.036,0.78,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Ashleigh (L3, proposed)",3.733,0.683,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Sable (L3, proposed)",4.961,0.823,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Beornhard (L3),4.658,0.721,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, every hit",badluck,Browndog (L3),2.544,0.681,3.082,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, every hit",badluck,"Ashleigh (L3, proposed)",-0.064,0.344,0.26,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, every hit",badluck,"Sable (L3, proposed)",5.519,0.767,6.924,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, every hit",badluck,Beornhard (L3),5.543,0.752,5.632,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog (L3),1.85,0.605,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Ashleigh (L3, proposed)",2.106,0.61,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,"Sable (L3, proposed)",2.289,0.789,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Beornhard (L3),1.675,0.688,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, first turn",hasted,Browndog (L3),4.77,0.734,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, first turn",hasted,"Ashleigh (L3, proposed)",-0.471,0.883,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, first turn",hasted,"Sable (L3, proposed)",0.215,1.067,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, first turn",hasted,Beornhard (L3),1.316,0.847,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 2, first turn",hasted,Browndog (L3),4.889,0.74,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 2, first turn",hasted,"Ashleigh (L3, proposed)",-0.16,0.893,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 2, first turn",hasted,"Sable (L3, proposed)",0.104,1.106,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 2, first turn",hasted,Beornhard (L3),1.244,0.873,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 4, first turn",hasted,Browndog (L3),4.81,0.746,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 4, first turn",hasted,"Ashleigh (L3, proposed)",-0.167,0.897,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 4, first turn",hasted,"Sable (L3, proposed)",0.128,1.098,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 4, first turn",hasted,Beornhard (L3),1.037,0.873,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 6, first turn",hasted,Browndog (L3),4.794,0.746,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 6, first turn",hasted,"Ashleigh (L3, proposed)",-0.16,0.898,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 6, first turn",hasted,"Sable (L3, proposed)",0.128,1.088,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 6, first turn",hasted,Beornhard (L3),1.037,0.877,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, every turn",hasted,Browndog (L3),4.794,0.746,3.972,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, every turn",hasted,"Ashleigh (L3, proposed)",-0.144,0.898,4.536,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, every turn",hasted,"Sable (L3, proposed)",0.088,1.088,5.646,1.003,5.58,0.02
+3,U,fire,1.75,"hasted 1, every turn",hasted,Beornhard (L3),1.045,0.874,4.85,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, first turn",protected,Browndog (L3),-0.845,0.58,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, first turn",protected,"Ashleigh (L3, proposed)",2.672,0.328,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, first turn",protected,"Sable (L3, proposed)",0.152,0.152,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, first turn",protected,Beornhard (L3),0.407,0.059,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 4, first turn",protected,Browndog (L3),8.638,0.612,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 4, first turn",protected,"Ashleigh (L3, proposed)",6.126,0.52,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"protected 4, first turn",protected,"Sable (L3, proposed)",0.798,0.21,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 4, first turn",protected,Beornhard (L3),1.396,0.33,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, every turn",protected,Browndog (L3),0.128,0.623,4.124,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, every turn",protected,"Ashleigh (L3, proposed)",4.259,0.469,4.642,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, every turn",protected,"Sable (L3, proposed)",0.431,0.163,5.56,1.003,5.58,0.02
+3,U,fire,1.75,"protected 1, every turn",protected,Beornhard (L3),1.22,0.271,4.98,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, first turn",ward_fire,Browndog (L3),8.008,0.651,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, first turn",ward_fire,"Ashleigh (L3, proposed)",4.937,0.485,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, first turn",ward_fire,Beornhard (L3),0.064,0.034,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 4, first turn",ward_fire,Browndog (L3),19.286,0.789,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 4, first turn",ward_fire,"Ashleigh (L3, proposed)",7.314,0.641,0.998,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 4, first turn",ward_fire,"Sable (L3, proposed)",0.0,0.0,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 4, first turn",ward_fire,Beornhard (L3),1.212,0.325,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, every turn",ward_fire,Browndog (L3),19.254,0.869,4.452,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, every turn",ward_fire,"Ashleigh (L3, proposed)",7.426,0.656,4.73,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, every turn",ward_fire,"Sable (L3, proposed)",0.12,0.086,5.602,1.003,5.58,0.02
+3,U,fire,1.75,"ward_fire 1, every turn",ward_fire,Beornhard (L3),1.906,0.395,5.112,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, every turn",goodluck,Browndog (L3),1.842,0.393,3.76,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, every turn",goodluck,"Ashleigh (L3, proposed)",0.558,0.171,1.056,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, every turn",goodluck,"Sable (L3, proposed)",2.879,0.534,5.198,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, every turn",goodluck,Beornhard (L3),0.893,0.441,4.128,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, first attack",goodluck,Browndog (L3),1.34,0.364,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, first attack",goodluck,"Ashleigh (L3, proposed)",0.502,0.167,0.396,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, first attack",goodluck,"Sable (L3, proposed)",0.861,0.503,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"goodluck 1, first attack",goodluck,Beornhard (L3),0.175,0.324,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, first hit",badluck,Browndog (L3),1.141,0.652,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, first hit",badluck,"Ashleigh (L3, proposed)",-0.12,0.335,0.23,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, first hit",badluck,"Sable (L3, proposed)",2.409,0.785,1.0,1.003,5.58,0.02
+3,U,fire,1.75,"badluck 1, first hit",badluck,Beornhard (L3),2.425,0.715,1.0,1.003,5.58,0.02
+3,U,fire,1.75,Accuracy +1,stat,Browndog (L3),2.584,0.485,,1.003,5.58,0.02
+3,U,fire,1.75,Accuracy +1,stat,"Ashleigh (L3, proposed)",0.175,0.113,,1.003,5.58,0.02
+3,U,fire,1.75,Accuracy +1,stat,"Sable (L3, proposed)",2.026,0.409,,1.003,5.58,0.02
+3,U,fire,1.75,Accuracy +1,stat,Beornhard (L3),0.0,0.0,,1.003,5.58,0.02
+3,U,fire,1.75,Damage +1,stat,Browndog (L3),3.095,0.494,,1.003,5.58,0.02
+3,U,fire,1.75,Damage +1,stat,"Ashleigh (L3, proposed)",0.742,0.279,,1.003,5.58,0.02
+3,U,fire,1.75,Damage +1,stat,"Sable (L3, proposed)",9.643,0.77,,1.003,5.58,0.02
+3,U,fire,1.75,Damage +1,stat,Beornhard (L3),-0.479,0.406,,1.003,5.58,0.02
+3,U,fire,1.75,Parry/Dodge +1,stat,Browndog (L3),1.507,0.416,,1.003,5.58,0.02
+3,U,fire,1.75,Parry/Dodge +1,stat,"Ashleigh (L3, proposed)",1.268,0.454,,1.003,5.58,0.02
+3,U,fire,1.75,Parry/Dodge +1,stat,"Sable (L3, proposed)",0.016,0.156,,1.003,5.58,0.02
+3,U,fire,1.75,Parry/Dodge +1,stat,Beornhard (L3),0.144,0.2,,1.003,5.58,0.02
+3,U,fire,1.75,Autoswing,stat,Browndog (L3),0.439,0.561,,1.003,5.58,0.02
+3,U,fire,1.75,Autoswing,stat,"Ashleigh (L3, proposed)",0.319,0.273,,1.003,5.58,0.02
+3,U,fire,1.75,Autoswing,stat,"Sable (L3, proposed)",7.258,0.777,,1.003,5.58,0.02
+3,U,fire,1.75,Autoswing,stat,Beornhard (L3),6.253,0.823,,1.003,5.58,0.02

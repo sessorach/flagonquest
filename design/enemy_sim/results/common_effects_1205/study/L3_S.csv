@@ -1,0 +1,1401 @@
+level,party,set,mult,test,effect,carrier,value,se,applied,per_pc,base_rounds,base_losses
+3,S,standard,1.0,"crippled 1, first hit",crippled,"Enith (L3, proposed)",0.479,0.275,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, first hit",crippled,"Felix (L3, proposed)",0.172,0.317,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, first hit",crippled,Jackal (L3),-0.314,0.359,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, first hit",crippled,Hanforth (L3),-0.011,0.245,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 2, first hit",crippled,"Enith (L3, proposed)",0.666,0.306,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 2, first hit",crippled,"Felix (L3, proposed)",0.458,0.367,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 2, first hit",crippled,Jackal (L3),0.384,0.359,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 2, first hit",crippled,Hanforth (L3),0.231,0.264,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 3, first hit",crippled,"Enith (L3, proposed)",0.609,0.286,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 3, first hit",crippled,"Felix (L3, proposed)",0.539,0.348,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 3, first hit",crippled,Jackal (L3),0.327,0.376,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 3, first hit",crippled,Hanforth (L3),0.539,0.281,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4, first hit",crippled,"Enith (L3, proposed)",0.638,0.271,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4, first hit",crippled,"Felix (L3, proposed)",0.445,0.371,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4, first hit",crippled,Jackal (L3),0.316,0.376,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4, first hit",crippled,Hanforth (L3),0.77,0.292,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 6, first hit",crippled,"Enith (L3, proposed)",0.729,0.293,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 6, first hit",crippled,"Felix (L3, proposed)",0.606,0.372,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 6, first hit",crippled,Jackal (L3),0.534,0.379,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 6, first hit",crippled,Hanforth (L3),0.884,0.287,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, every hit",crippled,"Enith (L3, proposed)",1.236,0.381,2.502,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, every hit",crippled,"Felix (L3, proposed)",2.021,0.422,5.178,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, every hit",crippled,Jackal (L3),2.163,0.42,6.115,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1, every hit",crippled,Hanforth (L3),0.623,0.278,1.414,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",0.869,0.267,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",0.683,0.302,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal (L3),0.562,0.33,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth (L3),2.29,0.472,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",1.495,0.301,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",1.747,0.328,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal (L3),1.548,0.364,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth (L3),3.183,0.459,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, first hit",slowed,"Enith (L3, proposed)",-0.346,0.261,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, first hit",slowed,"Felix (L3, proposed)",0.284,0.354,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, first hit",slowed,Jackal (L3),0.375,0.334,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, first hit",slowed,Hanforth (L3),0.28,0.282,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 2, first hit",slowed,"Enith (L3, proposed)",-0.165,0.317,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 2, first hit",slowed,"Felix (L3, proposed)",0.668,0.377,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 2, first hit",slowed,Jackal (L3),-0.142,0.43,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 2, first hit",slowed,Hanforth (L3),0.609,0.322,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 3, first hit",slowed,"Enith (L3, proposed)",-0.051,0.32,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 3, first hit",slowed,"Felix (L3, proposed)",1.211,0.432,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 3, first hit",slowed,Jackal (L3),-0.023,0.46,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 3, first hit",slowed,Hanforth (L3),1.06,0.344,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4, first hit",slowed,"Enith (L3, proposed)",-0.129,0.325,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4, first hit",slowed,"Felix (L3, proposed)",0.407,0.488,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4, first hit",slowed,Jackal (L3),-0.197,0.496,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4, first hit",slowed,Hanforth (L3),1.425,0.372,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 6, first hit",slowed,"Enith (L3, proposed)",0.248,0.318,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 6, first hit",slowed,"Felix (L3, proposed)",0.649,0.485,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 6, first hit",slowed,Jackal (L3),-0.269,0.499,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 6, first hit",slowed,Hanforth (L3),1.785,0.36,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, every hit",slowed,"Enith (L3, proposed)",0.28,0.359,2.514,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, every hit",slowed,"Felix (L3, proposed)",1.989,0.469,5.184,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, every hit",slowed,Jackal (L3),1.321,0.432,6.071,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1, every hit",slowed,Hanforth (L3),0.343,0.327,1.395,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",-0.314,0.301,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",-0.17,0.361,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal (L3),0.454,0.382,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth (L3),-0.216,0.366,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",2.364,0.467,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",2.116,0.486,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal (L3),2.178,0.524,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth (L3),2.682,0.521,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, first hit",harried,"Enith (L3, proposed)",0.405,0.219,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, first hit",harried,"Felix (L3, proposed)",0.541,0.282,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, first hit",harried,Jackal (L3),0.015,0.326,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, first hit",harried,Hanforth (L3),0.473,0.18,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"harried 2, first hit",harried,"Enith (L3, proposed)",0.397,0.282,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"harried 2, first hit",harried,"Felix (L3, proposed)",0.785,0.279,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"harried 2, first hit",harried,Jackal (L3),0.625,0.372,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 2, first hit",harried,Hanforth (L3),0.645,0.233,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"harried 3, first hit",harried,"Enith (L3, proposed)",0.354,0.28,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"harried 3, first hit",harried,"Felix (L3, proposed)",0.846,0.286,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"harried 3, first hit",harried,Jackal (L3),0.857,0.422,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 3, first hit",harried,Hanforth (L3),0.708,0.213,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4, first hit",harried,"Enith (L3, proposed)",0.727,0.265,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4, first hit",harried,"Felix (L3, proposed)",1.126,0.294,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4, first hit",harried,Jackal (L3),1.561,0.384,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4, first hit",harried,Hanforth (L3),0.693,0.234,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"harried 6, first hit",harried,"Enith (L3, proposed)",0.797,0.277,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"harried 6, first hit",harried,"Felix (L3, proposed)",1.387,0.342,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"harried 6, first hit",harried,Jackal (L3),1.927,0.456,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 6, first hit",harried,Hanforth (L3),0.833,0.281,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, every hit",harried,"Enith (L3, proposed)",0.668,0.29,2.47,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, every hit",harried,"Felix (L3, proposed)",2.466,0.412,4.868,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, every hit",harried,Jackal (L3),1.234,0.442,6.08,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1, every hit",harried,Hanforth (L3),0.49,0.217,1.398,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,"Enith (L3, proposed)",0.333,0.399,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,"Felix (L3, proposed)",0.683,0.351,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal (L3),0.604,0.342,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth (L3),0.339,0.339,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,"Enith (L3, proposed)",1.183,0.429,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,"Felix (L3, proposed)",1.751,0.415,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal (L3),1.503,0.422,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth (L3),1.554,0.388,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, first hit",vulnerable,"Enith (L3, proposed)",0.178,0.11,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, first hit",vulnerable,"Felix (L3, proposed)",0.782,0.326,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Jackal (L3),0.394,0.227,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Hanforth (L3),0.259,0.153,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 2, first hit",vulnerable,"Enith (L3, proposed)",0.089,0.182,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 2, first hit",vulnerable,"Felix (L3, proposed)",0.791,0.346,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Jackal (L3),0.356,0.282,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Hanforth (L3),0.269,0.197,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 3, first hit",vulnerable,"Enith (L3, proposed)",0.32,0.203,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 3, first hit",vulnerable,"Felix (L3, proposed)",1.179,0.362,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Jackal (L3),0.305,0.306,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Hanforth (L3),0.276,0.188,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4, first hit",vulnerable,"Enith (L3, proposed)",0.271,0.211,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4, first hit",vulnerable,"Felix (L3, proposed)",1.081,0.355,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Jackal (L3),0.21,0.311,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Hanforth (L3),0.274,0.204,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 6, first hit",vulnerable,"Enith (L3, proposed)",0.343,0.204,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 6, first hit",vulnerable,"Felix (L3, proposed)",1.075,0.364,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Jackal (L3),0.148,0.32,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Hanforth (L3),0.356,0.217,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, every hit",vulnerable,"Enith (L3, proposed)",0.505,0.176,2.468,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, every hit",vulnerable,"Felix (L3, proposed)",1.183,0.367,5.211,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Jackal (L3),1.221,0.318,6.061,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Hanforth (L3),0.424,0.132,1.413,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",0.479,0.27,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.53,0.311,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal (L3),0.227,0.263,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.657,0.324,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",1.16,0.383,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.78,0.391,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal (L3),0.717,0.372,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth (L3),1.206,0.42,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1, first hit",taunt,"Enith (L3, proposed)",0.076,0.157,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1, first hit",taunt,"Felix (L3, proposed)",0.507,0.187,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1, first hit",taunt,Jackal (L3),-1.156,0.546,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1, first hit",taunt,Hanforth (L3),-0.085,0.194,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4, first hit",taunt,"Enith (L3, proposed)",0.112,0.246,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4, first hit",taunt,"Felix (L3, proposed)",1.009,0.308,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4, first hit",taunt,Jackal (L3),-1.319,0.553,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4, first hit",taunt,Hanforth (L3),-0.187,0.267,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",1.028,0.468,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",1.84,0.382,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal (L3),-1.505,0.572,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth (L3),-0.935,0.424,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",1.001,0.494,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",2.595,0.458,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal (L3),-1.921,0.587,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth (L3),-0.625,0.477,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1, first hit",fright,"Enith (L3, proposed)",0.299,0.327,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1, first hit",fright,"Felix (L3, proposed)",-0.244,0.383,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1, first hit",fright,Jackal (L3),0.231,0.159,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1, first hit",fright,Hanforth (L3),0.0,0.085,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4, first hit",fright,"Enith (L3, proposed)",0.216,0.329,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4, first hit",fright,"Felix (L3, proposed)",-0.615,0.407,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4, first hit",fright,Jackal (L3),0.248,0.16,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4, first hit",fright,Hanforth (L3),0.095,0.149,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,"Enith (L3, proposed)",0.019,0.307,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-1.421,0.383,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal (L3),0.375,0.206,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth (L3),0.346,0.427,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,"Enith (L3, proposed)",0.184,0.37,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-1.679,0.429,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal (L3),0.458,0.267,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth (L3),0.437,0.445,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, first hit",bleeding,"Enith (L3, proposed)",0.729,0.262,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, first hit",bleeding,"Felix (L3, proposed)",1.48,0.4,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, first hit",bleeding,Jackal (L3),1.243,0.342,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, first hit",bleeding,Hanforth (L3),0.674,0.233,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 4, first hit",bleeding,"Enith (L3, proposed)",1.785,0.33,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 4, first hit",bleeding,"Felix (L3, proposed)",2.693,0.455,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 4, first hit",bleeding,Jackal (L3),2.402,0.418,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 4, first hit",bleeding,Hanforth (L3),1.86,0.319,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, every hit",bleeding,"Enith (L3, proposed)",2.723,0.381,2.384,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, every hit",bleeding,"Felix (L3, proposed)",6.06,0.554,4.394,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, every hit",bleeding,Jackal (L3),5.002,0.488,5.729,0.943,7.49,0.046
+3,S,standard,1.0,"bleeding 1, every hit",bleeding,Hanforth (L3),1.756,0.283,1.282,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 1, first hit",necrotic,"Enith (L3, proposed)",0.125,0.058,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 1, first hit",necrotic,"Felix (L3, proposed)",0.214,0.123,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 1, first hit",necrotic,Jackal (L3),0.178,0.114,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 1, first hit",necrotic,Hanforth (L3),0.028,0.032,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 4, first hit",necrotic,"Enith (L3, proposed)",0.456,0.126,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 4, first hit",necrotic,"Felix (L3, proposed)",0.405,0.154,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 4, first hit",necrotic,Jackal (L3),0.522,0.147,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"necrotic 4, first hit",necrotic,Hanforth (L3),0.053,0.045,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, first hit",weak_fire,"Enith (L3, proposed)",0.416,0.147,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, first hit",weak_fire,"Felix (L3, proposed)",0.267,0.122,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Jackal (L3),0.021,0.084,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Hanforth (L3),0.131,0.154,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4, first hit",weak_fire,"Enith (L3, proposed)",0.778,0.199,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4, first hit",weak_fire,"Felix (L3, proposed)",1.493,0.326,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Jackal (L3),1.092,0.322,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Hanforth (L3),0.333,0.202,0.64,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, every hit",weak_fire,"Enith (L3, proposed)",0.526,0.162,2.478,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, every hit",weak_fire,"Felix (L3, proposed)",1.321,0.293,4.968,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Jackal (L3),1.194,0.298,6.082,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Hanforth (L3),0.155,0.154,1.414,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",0.36,0.152,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",0.1,0.123,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal (L3),-0.008,0.057,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth (L3),0.174,0.098,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",1.501,0.331,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",1.194,0.295,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal (L3),1.098,0.3,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth (L3),1.143,0.295,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, every hit",badluck,"Enith (L3, proposed)",1.783,0.393,2.499,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, every hit",badluck,"Felix (L3, proposed)",3.231,0.438,5.128,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, every hit",badluck,Jackal (L3),2.538,0.43,6.123,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, every hit",badluck,Hanforth (L3),0.81,0.302,1.415,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Enith (L3, proposed)",0.509,0.422,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Felix (L3, proposed)",0.534,0.405,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal (L3),0.668,0.445,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth (L3),0.435,0.464,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, first turn",hasted,"Enith (L3, proposed)",0.401,0.524,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, first turn",hasted,"Felix (L3, proposed)",-0.35,0.549,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, first turn",hasted,Jackal (L3),0.059,0.553,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, first turn",hasted,Hanforth (L3),0.471,0.419,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 2, first turn",hasted,"Enith (L3, proposed)",0.32,0.534,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 2, first turn",hasted,"Felix (L3, proposed)",-0.933,0.574,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 2, first turn",hasted,Jackal (L3),-0.882,0.572,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 2, first turn",hasted,Hanforth (L3),0.53,0.45,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 4, first turn",hasted,"Enith (L3, proposed)",0.776,0.594,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 4, first turn",hasted,"Felix (L3, proposed)",-0.184,0.57,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 4, first turn",hasted,Jackal (L3),-0.564,0.553,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 4, first turn",hasted,Hanforth (L3),0.592,0.46,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 6, first turn",hasted,"Enith (L3, proposed)",1.056,0.594,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 6, first turn",hasted,"Felix (L3, proposed)",0.466,0.554,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 6, first turn",hasted,Jackal (L3),-0.424,0.546,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 6, first turn",hasted,Hanforth (L3),0.772,0.453,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, every turn",hasted,"Enith (L3, proposed)",2.805,0.55,6.155,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, every turn",hasted,"Felix (L3, proposed)",1.253,0.542,6.649,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, every turn",hasted,Jackal (L3),-1.688,0.589,7.105,0.943,7.49,0.046
+3,S,standard,1.0,"hasted 1, every turn",hasted,Hanforth (L3),1.098,0.47,6.363,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, first turn",protected,"Enith (L3, proposed)",0.827,0.147,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, first turn",protected,"Felix (L3, proposed)",0.216,0.162,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, first turn",protected,Jackal (L3),0.299,0.164,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, first turn",protected,Hanforth (L3),0.85,0.255,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"protected 4, first turn",protected,"Enith (L3, proposed)",3.848,0.333,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 4, first turn",protected,"Felix (L3, proposed)",1.726,0.25,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 4, first turn",protected,Jackal (L3),1.817,0.273,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"protected 4, first turn",protected,Hanforth (L3),4.336,0.395,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, every turn",protected,"Enith (L3, proposed)",4.154,0.398,6.848,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, every turn",protected,"Felix (L3, proposed)",1.768,0.27,6.941,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, every turn",protected,Jackal (L3),0.861,0.244,6.85,0.943,7.49,0.046
+3,S,standard,1.0,"protected 1, every turn",protected,Hanforth (L3),1.582,0.311,6.794,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, first turn",ward_fire,"Enith (L3, proposed)",0.666,0.073,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, first turn",ward_fire,"Felix (L3, proposed)",0.193,0.059,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Jackal (L3),0.061,0.028,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Hanforth (L3),0.568,0.092,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 4, first turn",ward_fire,"Enith (L3, proposed)",0.895,0.1,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 4, first turn",ward_fire,"Felix (L3, proposed)",0.284,0.064,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Jackal (L3),0.083,0.028,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Hanforth (L3),0.937,0.098,0.994,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, every turn",ward_fire,"Enith (L3, proposed)",0.905,0.081,6.806,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, every turn",ward_fire,"Felix (L3, proposed)",0.29,0.065,6.877,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Jackal (L3),0.061,0.028,6.763,0.943,7.49,0.046
+3,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Hanforth (L3),0.74,0.092,6.755,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, every turn",goodluck,"Enith (L3, proposed)",3.781,0.49,9.271,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, every turn",goodluck,"Felix (L3, proposed)",4.249,0.498,9.441,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, every turn",goodluck,Jackal (L3),4.849,0.521,8.905,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, every turn",goodluck,Hanforth (L3),3.246,0.38,7.936,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, first attack",goodluck,"Enith (L3, proposed)",0.939,0.452,4.67,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, first attack",goodluck,"Felix (L3, proposed)",0.725,0.468,4.702,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, first attack",goodluck,Jackal (L3),0.46,0.509,4.69,0.943,7.49,0.046
+3,S,standard,1.0,"goodluck 1, first attack",goodluck,Hanforth (L3),0.579,0.264,4.467,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, first hit",badluck,"Enith (L3, proposed)",0.547,0.306,0.983,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, first hit",badluck,"Felix (L3, proposed)",0.095,0.367,0.99,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, first hit",badluck,Jackal (L3),-0.214,0.385,1.0,0.943,7.49,0.046
+3,S,standard,1.0,"badluck 1, first hit",badluck,Hanforth (L3),-0.015,0.284,0.64,0.943,7.49,0.046
+3,S,standard,1.0,Accuracy +1,stat,"Enith (L3, proposed)",1.715,0.334,,0.943,7.49,0.046
+3,S,standard,1.0,Accuracy +1,stat,"Felix (L3, proposed)",2.218,0.495,,0.943,7.49,0.046
+3,S,standard,1.0,Accuracy +1,stat,Jackal (L3),2.924,0.439,,0.943,7.49,0.046
+3,S,standard,1.0,Accuracy +1,stat,Hanforth (L3),1.306,0.308,,0.943,7.49,0.046
+3,S,standard,1.0,Damage +1,stat,"Enith (L3, proposed)",4.387,0.464,,0.943,7.49,0.046
+3,S,standard,1.0,Damage +1,stat,"Felix (L3, proposed)",5.036,0.508,,0.943,7.49,0.046
+3,S,standard,1.0,Damage +1,stat,Jackal (L3),7.196,0.605,,0.943,7.49,0.046
+3,S,standard,1.0,Damage +1,stat,Hanforth (L3),2.833,0.385,,0.943,7.49,0.046
+3,S,standard,1.0,Parry/Dodge +1,stat,"Enith (L3, proposed)",2.491,0.319,,0.943,7.49,0.046
+3,S,standard,1.0,Parry/Dodge +1,stat,"Felix (L3, proposed)",1.043,0.225,,0.943,7.49,0.046
+3,S,standard,1.0,Parry/Dodge +1,stat,Jackal (L3),0.982,0.204,,0.943,7.49,0.046
+3,S,standard,1.0,Parry/Dodge +1,stat,Hanforth (L3),1.215,0.218,,0.943,7.49,0.046
+3,S,standard,1.0,Autoswing,stat,"Enith (L3, proposed)",3.21,0.53,,0.943,7.49,0.046
+3,S,standard,1.0,Autoswing,stat,"Felix (L3, proposed)",-0.799,0.537,,0.943,7.49,0.046
+3,S,standard,1.0,Autoswing,stat,Jackal (L3),-0.884,0.61,,0.943,7.49,0.046
+3,S,standard,1.0,Autoswing,stat,Hanforth (L3),0.744,0.326,,0.943,7.49,0.046
+3,S,horde,1.0,"crippled 1, first hit",crippled,"Enith (L3, proposed)",0.092,0.087,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, first hit",crippled,"Felix (L3, proposed)",0.092,0.586,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, first hit",crippled,Jackal (L3),0.018,0.117,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, first hit",crippled,Hanforth (L3),0.295,0.348,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 2, first hit",crippled,"Enith (L3, proposed)",0.175,0.158,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 2, first hit",crippled,"Felix (L3, proposed)",0.074,0.588,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 2, first hit",crippled,Jackal (L3),-0.129,0.189,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 2, first hit",crippled,Hanforth (L3),0.304,0.408,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 3, first hit",crippled,"Enith (L3, proposed)",0.175,0.158,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 3, first hit",crippled,"Felix (L3, proposed)",0.562,0.53,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 3, first hit",crippled,Jackal (L3),-0.129,0.189,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 3, first hit",crippled,Hanforth (L3),0.489,0.448,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4, first hit",crippled,"Enith (L3, proposed)",0.175,0.158,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4, first hit",crippled,"Felix (L3, proposed)",0.424,0.549,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4, first hit",crippled,Jackal (L3),-0.129,0.189,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4, first hit",crippled,Hanforth (L3),0.636,0.463,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 6, first hit",crippled,"Enith (L3, proposed)",0.175,0.158,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 6, first hit",crippled,"Felix (L3, proposed)",0.479,0.553,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 6, first hit",crippled,Jackal (L3),-0.129,0.189,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 6, first hit",crippled,Hanforth (L3),0.655,0.472,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, every hit",crippled,"Enith (L3, proposed)",0.562,0.2,1.656,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, every hit",crippled,"Felix (L3, proposed)",1.881,0.786,3.556,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, every hit",crippled,Jackal (L3),1.088,0.451,5.116,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1, every hit",crippled,Hanforth (L3),0.323,0.391,0.68,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",0.267,0.344,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",-0.461,0.617,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal (L3),0.774,0.604,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth (L3),1.558,0.857,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",1.199,0.6,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",0.839,0.732,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal (L3),1.835,0.836,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth (L3),2.591,0.894,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, first hit",slowed,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, first hit",slowed,"Felix (L3, proposed)",-0.332,0.28,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, first hit",slowed,Jackal (L3),-0.148,0.148,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, first hit",slowed,Hanforth (L3),0.323,0.257,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 2, first hit",slowed,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 2, first hit",slowed,"Felix (L3, proposed)",-0.608,0.464,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 2, first hit",slowed,Jackal (L3),-0.148,0.148,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 2, first hit",slowed,Hanforth (L3),-0.157,0.389,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 3, first hit",slowed,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 3, first hit",slowed,"Felix (L3, proposed)",-0.221,0.457,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 3, first hit",slowed,Jackal (L3),-0.046,0.165,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 3, first hit",slowed,Hanforth (L3),-0.018,0.177,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4, first hit",slowed,"Enith (L3, proposed)",-0.009,0.009,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4, first hit",slowed,"Felix (L3, proposed)",-1.014,0.555,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4, first hit",slowed,Jackal (L3),-0.083,0.155,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4, first hit",slowed,Hanforth (L3),0.203,0.333,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 6, first hit",slowed,"Enith (L3, proposed)",-0.009,0.009,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 6, first hit",slowed,"Felix (L3, proposed)",-0.258,0.701,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 6, first hit",slowed,Jackal (L3),-0.055,0.162,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 6, first hit",slowed,Hanforth (L3),0.618,0.395,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, every hit",slowed,"Enith (L3, proposed)",0.313,0.237,1.646,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, every hit",slowed,"Felix (L3, proposed)",0.719,0.676,3.542,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, every hit",slowed,Jackal (L3),0.267,0.432,5.074,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1, every hit",slowed,Hanforth (L3),0.138,0.292,0.66,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",1.217,0.541,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",0.396,0.543,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal (L3),1.106,0.742,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth (L3),1.835,0.849,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",3.642,1.21,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",4.259,1.178,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal (L3),4.001,1.317,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth (L3),4.573,1.524,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, first hit",harried,"Enith (L3, proposed)",-0.018,0.018,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, first hit",harried,"Felix (L3, proposed)",0.369,0.405,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, first hit",harried,Jackal (L3),-0.046,0.082,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, first hit",harried,Hanforth (L3),0.35,0.215,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"harried 2, first hit",harried,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"harried 2, first hit",harried,"Felix (L3, proposed)",1.088,0.491,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"harried 2, first hit",harried,Jackal (L3),0.0,0.083,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"harried 2, first hit",harried,Hanforth (L3),0.323,0.198,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"harried 3, first hit",harried,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"harried 3, first hit",harried,"Felix (L3, proposed)",1.65,0.665,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"harried 3, first hit",harried,Jackal (L3),-0.092,0.128,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"harried 3, first hit",harried,Hanforth (L3),0.36,0.203,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4, first hit",harried,"Enith (L3, proposed)",0.101,0.141,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4, first hit",harried,"Felix (L3, proposed)",1.623,0.619,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4, first hit",harried,Jackal (L3),-0.249,0.238,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4, first hit",harried,Hanforth (L3),0.433,0.266,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"harried 6, first hit",harried,"Enith (L3, proposed)",0.138,0.141,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"harried 6, first hit",harried,"Felix (L3, proposed)",0.691,0.506,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"harried 6, first hit",harried,Jackal (L3),-0.148,0.145,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"harried 6, first hit",harried,Hanforth (L3),0.525,0.261,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, every hit",harried,"Enith (L3, proposed)",0.406,0.328,1.66,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, every hit",harried,"Felix (L3, proposed)",0.037,0.543,3.556,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, every hit",harried,Jackal (L3),-0.018,0.306,5.114,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1, every hit",harried,Hanforth (L3),0.387,0.213,0.64,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,"Enith (L3, proposed)",1.678,0.985,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,"Felix (L3, proposed)",-0.166,0.765,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal (L3),1.014,0.819,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth (L3),0.876,0.667,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,"Enith (L3, proposed)",1.245,0.953,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,"Felix (L3, proposed)",1.632,0.694,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal (L3),1.881,0.806,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth (L3),1.576,0.669,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, first hit",vulnerable,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, first hit",vulnerable,"Felix (L3, proposed)",0.793,0.675,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Jackal (L3),-0.009,0.067,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Hanforth (L3),0.267,0.184,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 2, first hit",vulnerable,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 2, first hit",vulnerable,"Felix (L3, proposed)",0.793,0.675,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Jackal (L3),-0.009,0.067,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Hanforth (L3),0.24,0.19,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 3, first hit",vulnerable,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 3, first hit",vulnerable,"Felix (L3, proposed)",0.821,0.674,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Jackal (L3),-0.009,0.067,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Hanforth (L3),0.194,0.196,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4, first hit",vulnerable,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4, first hit",vulnerable,"Felix (L3, proposed)",0.784,0.675,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Jackal (L3),-0.009,0.067,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Hanforth (L3),0.479,0.318,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 6, first hit",vulnerable,"Enith (L3, proposed)",0.138,0.138,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 6, first hit",vulnerable,"Felix (L3, proposed)",0.784,0.675,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Jackal (L3),-0.009,0.067,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Hanforth (L3),0.479,0.318,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, every hit",vulnerable,"Enith (L3, proposed)",0.101,0.171,1.644,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, every hit",vulnerable,"Felix (L3, proposed)",0.479,0.829,3.556,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Jackal (L3),-0.138,0.199,5.098,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Hanforth (L3),0.267,0.184,0.668,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",-0.295,0.449,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.701,0.557,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal (L3),0.055,0.324,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.157,0.581,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",0.277,0.563,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",1.208,0.623,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal (L3),-0.055,0.544,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.313,0.658,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1, first hit",taunt,"Enith (L3, proposed)",0.092,0.163,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1, first hit",taunt,"Felix (L3, proposed)",1.494,0.816,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1, first hit",taunt,Jackal (L3),-0.387,0.285,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1, first hit",taunt,Hanforth (L3),-0.212,0.399,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4, first hit",taunt,"Enith (L3, proposed)",0.148,0.217,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4, first hit",taunt,"Felix (L3, proposed)",2.581,0.836,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4, first hit",taunt,Jackal (L3),-0.461,0.275,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4, first hit",taunt,Hanforth (L3),-0.138,0.378,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",0.369,1.575,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",0.461,1.563,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal (L3),-1.281,1.623,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth (L3),-4.785,2.016,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",0.968,1.62,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",0.968,1.598,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal (L3),-0.839,1.628,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth (L3),-3.171,1.948,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1, first hit",fright,"Enith (L3, proposed)",0.184,0.195,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1, first hit",fright,"Felix (L3, proposed)",-0.738,0.623,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1, first hit",fright,Jackal (L3),-0.028,0.233,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1, first hit",fright,Hanforth (L3),-0.037,0.281,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4, first hit",fright,"Enith (L3, proposed)",-0.028,0.028,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4, first hit",fright,"Felix (L3, proposed)",-0.525,0.654,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4, first hit",fright,Jackal (L3),-0.065,0.109,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4, first hit",fright,Hanforth (L3),0.129,0.31,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,"Enith (L3, proposed)",-1.899,1.775,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-1.411,1.592,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal (L3),0.387,1.635,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth (L3),0.544,1.819,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,"Enith (L3, proposed)",-0.664,1.775,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-3.088,1.602,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal (L3),1.678,1.549,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth (L3),0.507,1.78,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, first hit",bleeding,"Enith (L3, proposed)",-0.12,0.087,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, first hit",bleeding,"Felix (L3, proposed)",0.931,0.586,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, first hit",bleeding,Jackal (L3),0.0,0.0,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, first hit",bleeding,Hanforth (L3),0.009,0.388,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 4, first hit",bleeding,"Enith (L3, proposed)",0.129,0.273,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 4, first hit",bleeding,"Felix (L3, proposed)",1.669,0.646,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 4, first hit",bleeding,Jackal (L3),-0.092,0.066,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 4, first hit",bleeding,Hanforth (L3),1.005,0.462,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, every hit",bleeding,"Enith (L3, proposed)",0.516,0.357,1.64,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, every hit",bleeding,"Felix (L3, proposed)",2.296,0.685,3.434,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, every hit",bleeding,Jackal (L3),0.544,0.263,5.012,0.868,6.05,0.18
+3,S,horde,1.0,"bleeding 1, every hit",bleeding,Hanforth (L3),0.267,0.443,0.656,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 1, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 1, first hit",necrotic,"Felix (L3, proposed)",0.0,0.0,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 1, first hit",necrotic,Jackal (L3),0.0,0.0,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 1, first hit",necrotic,Hanforth (L3),0.0,0.0,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 4, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 4, first hit",necrotic,"Felix (L3, proposed)",0.0,0.0,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 4, first hit",necrotic,Jackal (L3),0.0,0.0,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"necrotic 4, first hit",necrotic,Hanforth (L3),0.0,0.0,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, first hit",weak_fire,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, first hit",weak_fire,"Felix (L3, proposed)",0.037,0.037,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Jackal (L3),0.0,0.0,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Hanforth (L3),0.0,0.0,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4, first hit",weak_fire,"Enith (L3, proposed)",0.0,0.0,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4, first hit",weak_fire,"Felix (L3, proposed)",0.018,0.041,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Jackal (L3),0.0,0.0,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Hanforth (L3),0.0,0.0,0.438,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, every hit",weak_fire,"Enith (L3, proposed)",0.0,0.0,1.646,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, every hit",weak_fire,"Felix (L3, proposed)",0.046,0.038,3.528,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Jackal (L3),0.0,0.0,5.102,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Hanforth (L3),0.0,0.0,0.668,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",0.0,0.0,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",0.203,0.192,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal (L3),0.148,0.122,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth (L3),0.055,0.041,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",0.535,0.31,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",0.636,0.354,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal (L3),0.793,0.391,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth (L3),0.968,0.432,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, every hit",badluck,"Enith (L3, proposed)",0.35,0.402,1.652,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, every hit",badluck,"Felix (L3, proposed)",1.807,0.871,3.558,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, every hit",badluck,Jackal (L3),1.079,0.476,5.116,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, every hit",badluck,Hanforth (L3),0.304,0.406,0.68,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Enith (L3, proposed)",0.913,0.599,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Felix (L3, proposed)",0.507,0.685,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal (L3),1.189,0.784,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth (L3),0.94,0.712,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, first turn",hasted,"Enith (L3, proposed)",0.599,1.655,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, first turn",hasted,"Felix (L3, proposed)",0.507,1.843,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, first turn",hasted,Jackal (L3),-0.562,2.122,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, first turn",hasted,Hanforth (L3),0.424,1.537,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 2, first turn",hasted,"Enith (L3, proposed)",1.346,1.687,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 2, first turn",hasted,"Felix (L3, proposed)",-0.996,1.879,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 2, first turn",hasted,Jackal (L3),-0.23,2.156,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 2, first turn",hasted,Hanforth (L3),1.678,1.574,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 4, first turn",hasted,"Enith (L3, proposed)",1.272,1.687,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 4, first turn",hasted,"Felix (L3, proposed)",-0.249,1.828,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 4, first turn",hasted,Jackal (L3),-0.065,2.167,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 4, first turn",hasted,Hanforth (L3),1.512,1.567,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 6, first turn",hasted,"Enith (L3, proposed)",1.447,1.721,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 6, first turn",hasted,"Felix (L3, proposed)",-0.655,1.85,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 6, first turn",hasted,Jackal (L3),-0.092,2.146,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 6, first turn",hasted,Hanforth (L3),1.65,1.56,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, every turn",hasted,"Enith (L3, proposed)",1.945,1.715,4.528,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, every turn",hasted,"Felix (L3, proposed)",-0.24,1.823,5.5,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, every turn",hasted,Jackal (L3),-0.378,2.155,4.566,0.868,6.05,0.18
+3,S,horde,1.0,"hasted 1, every turn",hasted,Hanforth (L3),1.945,1.59,4.068,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, first turn",protected,"Enith (L3, proposed)",1.908,0.816,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, first turn",protected,"Felix (L3, proposed)",1.199,0.614,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, first turn",protected,Jackal (L3),1.3,0.747,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, first turn",protected,Hanforth (L3),0.194,1.207,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"protected 4, first turn",protected,"Enith (L3, proposed)",7.661,1.389,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"protected 4, first turn",protected,"Felix (L3, proposed)",3.282,0.863,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"protected 4, first turn",protected,Jackal (L3),7.357,1.398,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"protected 4, first turn",protected,Hanforth (L3),6.407,1.484,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, every turn",protected,"Enith (L3, proposed)",6.048,1.02,4.902,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, every turn",protected,"Felix (L3, proposed)",4.72,0.809,5.642,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, every turn",protected,Jackal (L3),3.098,0.891,4.534,0.868,6.05,0.18
+3,S,horde,1.0,"protected 1, every turn",protected,Hanforth (L3),2.729,1.173,4.294,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, first turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Jackal (L3),0.0,0.0,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Hanforth (L3),0.0,0.0,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 4, first turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,0.99,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 4, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Jackal (L3),0.0,0.0,0.976,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Hanforth (L3),0.0,0.0,0.96,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, every turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,4.706,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, every turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,5.172,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Jackal (L3),0.0,0.0,4.476,0.868,6.05,0.18
+3,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Hanforth (L3),0.0,0.0,4.174,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, every turn",goodluck,"Enith (L3, proposed)",3.439,0.83,5.482,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, every turn",goodluck,"Felix (L3, proposed)",5.615,1.158,6.258,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, every turn",goodluck,Jackal (L3),2.812,1.061,5.83,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, every turn",goodluck,Hanforth (L3),1.235,0.604,3.838,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, first attack",goodluck,"Enith (L3, proposed)",0.922,0.707,2.662,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, first attack",goodluck,"Felix (L3, proposed)",1.724,1.13,2.782,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, first attack",goodluck,Jackal (L3),0.424,0.825,2.782,0.868,6.05,0.18
+3,S,horde,1.0,"goodluck 1, first attack",goodluck,Hanforth (L3),0.369,0.44,2.278,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, first hit",badluck,"Enith (L3, proposed)",0.092,0.087,0.87,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, first hit",badluck,"Felix (L3, proposed)",0.599,0.535,0.98,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, first hit",badluck,Jackal (L3),-0.101,0.184,0.958,0.868,6.05,0.18
+3,S,horde,1.0,"badluck 1, first hit",badluck,Hanforth (L3),0.221,0.352,0.438,0.868,6.05,0.18
+3,S,horde,1.0,Accuracy +1,stat,"Enith (L3, proposed)",1.328,0.545,,0.868,6.05,0.18
+3,S,horde,1.0,Accuracy +1,stat,"Felix (L3, proposed)",2.425,1.104,,0.868,6.05,0.18
+3,S,horde,1.0,Accuracy +1,stat,Jackal (L3),5.107,1.479,,0.868,6.05,0.18
+3,S,horde,1.0,Accuracy +1,stat,Hanforth (L3),0.083,0.631,,0.868,6.05,0.18
+3,S,horde,1.0,Damage +1,stat,"Enith (L3, proposed)",0.277,1.073,,0.868,6.05,0.18
+3,S,horde,1.0,Damage +1,stat,"Felix (L3, proposed)",5.79,1.261,,0.868,6.05,0.18
+3,S,horde,1.0,Damage +1,stat,Jackal (L3),7.136,2.087,,0.868,6.05,0.18
+3,S,horde,1.0,Damage +1,stat,Hanforth (L3),1.134,0.602,,0.868,6.05,0.18
+3,S,horde,1.0,Parry/Dodge +1,stat,"Enith (L3, proposed)",2.793,0.894,,0.868,6.05,0.18
+3,S,horde,1.0,Parry/Dodge +1,stat,"Felix (L3, proposed)",1.549,0.811,,0.868,6.05,0.18
+3,S,horde,1.0,Parry/Dodge +1,stat,Jackal (L3),2.203,0.794,,0.868,6.05,0.18
+3,S,horde,1.0,Parry/Dodge +1,stat,Hanforth (L3),3.061,0.812,,0.868,6.05,0.18
+3,S,horde,1.0,Autoswing,stat,"Enith (L3, proposed)",-0.821,1.074,,0.868,6.05,0.18
+3,S,horde,1.0,Autoswing,stat,"Felix (L3, proposed)",1.733,1.234,,0.868,6.05,0.18
+3,S,horde,1.0,Autoswing,stat,Jackal (L3),-0.811,1.216,,0.868,6.05,0.18
+3,S,horde,1.0,Autoswing,stat,Hanforth (L3),1.494,0.518,,0.868,6.05,0.18
+3,S,elites,1.0,"crippled 1, first hit",crippled,"Enith (L3, proposed)",-0.812,0.976,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, first hit",crippled,"Felix (L3, proposed)",2.194,0.85,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, first hit",crippled,Jackal (L3),2.344,1.039,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, first hit",crippled,Hanforth (L3),1.195,0.566,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 2, first hit",crippled,"Enith (L3, proposed)",0.532,0.959,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 2, first hit",crippled,"Felix (L3, proposed)",2.045,0.998,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 2, first hit",crippled,Jackal (L3),1.727,1.145,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 2, first hit",crippled,Hanforth (L3),1.008,0.666,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 3, first hit",crippled,"Enith (L3, proposed)",0.663,0.996,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 3, first hit",crippled,"Felix (L3, proposed)",2.904,1.019,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 3, first hit",crippled,Jackal (L3),2.017,1.256,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 3, first hit",crippled,Hanforth (L3),2.316,0.641,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4, first hit",crippled,"Enith (L3, proposed)",1.606,0.974,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4, first hit",crippled,"Felix (L3, proposed)",3.856,0.953,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4, first hit",crippled,Jackal (L3),3.455,1.152,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4, first hit",crippled,Hanforth (L3),2.568,0.652,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 6, first hit",crippled,"Enith (L3, proposed)",1.335,0.998,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 6, first hit",crippled,"Felix (L3, proposed)",4.025,0.987,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 6, first hit",crippled,Jackal (L3),4.034,1.238,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 6, first hit",crippled,Hanforth (L3),2.867,0.776,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, every hit",crippled,"Enith (L3, proposed)",2.474,1.17,4.29,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, every hit",crippled,"Felix (L3, proposed)",5.92,0.95,5.512,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, every hit",crippled,Jackal (L3),10.327,1.327,10.03,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1, every hit",crippled,Hanforth (L3),3.109,0.765,2.896,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",1.522,0.767,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",1.046,1.201,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal (L3),1.008,0.992,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth (L3),1.018,1.43,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",3.735,1.002,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",4.968,1.175,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal (L3),3.856,1.041,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth (L3),4.174,1.295,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, first hit",slowed,"Enith (L3, proposed)",0.374,0.571,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, first hit",slowed,"Felix (L3, proposed)",0.224,0.797,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, first hit",slowed,Jackal (L3),0.019,0.83,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, first hit",slowed,Hanforth (L3),0.7,0.547,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 2, first hit",slowed,"Enith (L3, proposed)",0.84,0.786,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 2, first hit",slowed,"Felix (L3, proposed)",0.962,0.857,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 2, first hit",slowed,Jackal (L3),0.551,0.898,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 2, first hit",slowed,Hanforth (L3),2.82,0.664,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 3, first hit",slowed,"Enith (L3, proposed)",1.634,0.915,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 3, first hit",slowed,"Felix (L3, proposed)",2.839,0.963,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 3, first hit",slowed,Jackal (L3),2.381,1.007,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 3, first hit",slowed,Hanforth (L3),3.492,0.684,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4, first hit",slowed,"Enith (L3, proposed)",2.885,0.898,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4, first hit",slowed,"Felix (L3, proposed)",3.137,0.925,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4, first hit",slowed,Jackal (L3),2.512,1.074,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4, first hit",slowed,Hanforth (L3),3.81,0.709,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 6, first hit",slowed,"Enith (L3, proposed)",2.25,1.006,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 6, first hit",slowed,"Felix (L3, proposed)",3.968,0.944,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 6, first hit",slowed,Jackal (L3),4.277,1.168,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 6, first hit",slowed,Hanforth (L3),5.238,0.77,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, every hit",slowed,"Enith (L3, proposed)",3.221,0.89,4.232,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, every hit",slowed,"Felix (L3, proposed)",4.025,0.863,5.246,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, every hit",slowed,Jackal (L3),5.322,1.133,9.294,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1, every hit",slowed,Hanforth (L3),3.464,0.671,3.19,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",0.691,0.738,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",-0.271,0.635,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal (L3),-0.233,0.701,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth (L3),0.131,0.698,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",4.715,1.087,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",3.763,1.294,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal (L3),3.604,1.26,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth (L3),4.202,1.142,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, first hit",harried,"Enith (L3, proposed)",0.691,0.65,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, first hit",harried,"Felix (L3, proposed)",0.14,0.61,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, first hit",harried,Jackal (L3),1.494,0.935,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, first hit",harried,Hanforth (L3),0.514,0.419,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"harried 2, first hit",harried,"Enith (L3, proposed)",1.335,0.787,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 2, first hit",harried,"Felix (L3, proposed)",1.615,0.705,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 2, first hit",harried,Jackal (L3),1.952,0.903,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 2, first hit",harried,Hanforth (L3),1.102,0.524,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"harried 3, first hit",harried,"Enith (L3, proposed)",2.12,0.804,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 3, first hit",harried,"Felix (L3, proposed)",1.559,0.78,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 3, first hit",harried,Jackal (L3),3.707,1.062,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 3, first hit",harried,Hanforth (L3),0.626,0.482,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4, first hit",harried,"Enith (L3, proposed)",2.036,0.801,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4, first hit",harried,"Felix (L3, proposed)",1.457,0.763,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4, first hit",harried,Jackal (L3),5.313,1.015,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4, first hit",harried,Hanforth (L3),1.569,0.615,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"harried 6, first hit",harried,"Enith (L3, proposed)",3.67,0.85,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 6, first hit",harried,"Felix (L3, proposed)",2.26,0.844,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 6, first hit",harried,Jackal (L3),5.696,1.085,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 6, first hit",harried,Hanforth (L3),1.541,0.674,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, every hit",harried,"Enith (L3, proposed)",1.924,0.68,4.084,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, every hit",harried,"Felix (L3, proposed)",2.671,0.829,5.27,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, every hit",harried,Jackal (L3),6.564,1.143,9.308,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1, every hit",harried,Hanforth (L3),1.401,0.476,2.878,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,"Enith (L3, proposed)",-0.42,1.087,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,"Felix (L3, proposed)",-0.159,0.69,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal (L3),1.475,0.905,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth (L3),0.691,0.836,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,"Enith (L3, proposed)",3.688,1.184,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,"Felix (L3, proposed)",3.334,0.961,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal (L3),4.547,1.058,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth (L3),2.381,0.987,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, first hit",vulnerable,"Enith (L3, proposed)",0.009,0.383,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, first hit",vulnerable,"Felix (L3, proposed)",0.654,0.474,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Jackal (L3),0.896,0.628,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Hanforth (L3),0.261,0.221,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 2, first hit",vulnerable,"Enith (L3, proposed)",-0.075,0.705,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 2, first hit",vulnerable,"Felix (L3, proposed)",0.766,0.755,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Jackal (L3),0.57,1.026,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Hanforth (L3),0.626,0.325,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 3, first hit",vulnerable,"Enith (L3, proposed)",-0.075,0.865,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 3, first hit",vulnerable,"Felix (L3, proposed)",1.326,0.779,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Jackal (L3),1.345,1.1,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Hanforth (L3),0.672,0.536,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4, first hit",vulnerable,"Enith (L3, proposed)",0.112,0.821,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4, first hit",vulnerable,"Felix (L3, proposed)",0.766,0.861,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Jackal (L3),1.606,1.049,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Hanforth (L3),0.635,0.539,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 6, first hit",vulnerable,"Enith (L3, proposed)",0.168,0.823,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 6, first hit",vulnerable,"Felix (L3, proposed)",0.775,0.826,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Jackal (L3),1.886,1.028,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Hanforth (L3),0.878,0.494,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, every hit",vulnerable,"Enith (L3, proposed)",0.504,0.446,4.106,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, every hit",vulnerable,"Felix (L3, proposed)",1.587,0.722,5.576,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Jackal (L3),2.895,1.025,9.786,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Hanforth (L3),0.233,0.306,2.944,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",-0.205,0.635,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.317,0.686,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal (L3),0.047,0.575,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth (L3),1.018,0.812,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",1.391,1.017,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.794,0.979,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal (L3),0.467,1.051,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.85,1.212,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1, first hit",taunt,"Enith (L3, proposed)",0.411,0.455,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1, first hit",taunt,"Felix (L3, proposed)",0.803,0.588,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1, first hit",taunt,Jackal (L3),1.251,1.193,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1, first hit",taunt,Hanforth (L3),-0.205,0.813,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4, first hit",taunt,"Enith (L3, proposed)",1.289,0.807,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4, first hit",taunt,"Felix (L3, proposed)",2.587,0.903,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4, first hit",taunt,Jackal (L3),1.868,1.402,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4, first hit",taunt,Hanforth (L3),-1.569,0.933,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",0.728,1.165,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",1.027,0.814,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal (L3),-0.514,1.358,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth (L3),-0.551,1.241,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",1.802,1.231,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",4.015,1.181,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal (L3),-0.57,1.535,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth (L3),0.084,1.343,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1, first hit",fright,"Enith (L3, proposed)",-1.317,1.116,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1, first hit",fright,"Felix (L3, proposed)",-0.794,0.824,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1, first hit",fright,Jackal (L3),0.803,0.473,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1, first hit",fright,Hanforth (L3),0.205,0.19,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4, first hit",fright,"Enith (L3, proposed)",-0.663,1.16,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4, first hit",fright,"Felix (L3, proposed)",-0.672,0.827,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4, first hit",fright,Jackal (L3),1.139,0.555,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4, first hit",fright,Hanforth (L3),0.233,0.193,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,"Enith (L3, proposed)",-1.223,0.675,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-0.924,1.069,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal (L3),0.439,0.367,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth (L3),0.887,0.558,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,"Enith (L3, proposed)",-0.019,1.115,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-1.046,1.115,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal (L3),0.654,0.39,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth (L3),0.999,0.589,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, first hit",bleeding,"Enith (L3, proposed)",1.429,0.738,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, first hit",bleeding,"Felix (L3, proposed)",1.223,0.797,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, first hit",bleeding,Jackal (L3),1.905,0.877,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, first hit",bleeding,Hanforth (L3),1.699,0.656,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 4, first hit",bleeding,"Enith (L3, proposed)",3.996,0.992,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 4, first hit",bleeding,"Felix (L3, proposed)",3.688,0.942,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 4, first hit",bleeding,Jackal (L3),4.613,1.13,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 4, first hit",bleeding,Hanforth (L3),3.763,0.884,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, every hit",bleeding,"Enith (L3, proposed)",4.482,0.874,3.884,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, every hit",bleeding,"Felix (L3, proposed)",6.2,0.992,5.05,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, every hit",bleeding,Jackal (L3),9.823,1.094,8.724,0.857,9.75,0.026
+3,S,elites,1.0,"bleeding 1, every hit",bleeding,Hanforth (L3),3.315,0.714,2.774,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 1, first hit",necrotic,"Enith (L3, proposed)",0.233,0.155,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 1, first hit",necrotic,"Felix (L3, proposed)",0.121,0.177,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 1, first hit",necrotic,Jackal (L3),0.112,0.176,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 1, first hit",necrotic,Hanforth (L3),0.009,0.071,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 4, first hit",necrotic,"Enith (L3, proposed)",0.607,0.269,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 4, first hit",necrotic,"Felix (L3, proposed)",0.682,0.258,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 4, first hit",necrotic,Jackal (L3),1.242,0.315,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"necrotic 4, first hit",necrotic,Hanforth (L3),0.299,0.133,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, first hit",weak_fire,"Enith (L3, proposed)",1.933,0.508,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, first hit",weak_fire,"Felix (L3, proposed)",1.578,0.435,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Jackal (L3),-0.009,0.341,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Hanforth (L3),1.093,0.441,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4, first hit",weak_fire,"Enith (L3, proposed)",4.94,0.859,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4, first hit",weak_fire,"Felix (L3, proposed)",3.931,0.743,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Jackal (L3),7.041,1.08,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Hanforth (L3),2.474,0.717,0.94,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, every hit",weak_fire,"Enith (L3, proposed)",2.241,0.522,4.124,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, every hit",weak_fire,"Felix (L3, proposed)",3.52,0.796,5.246,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Jackal (L3),8.992,1.086,9.086,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Hanforth (L3),1.335,0.454,2.904,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",1.13,0.53,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",0.859,0.384,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal (L3),0.187,0.465,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth (L3),0.663,0.348,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",6.144,1.059,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",4.566,0.917,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal (L3),5.995,1.088,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth (L3),6.396,0.977,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, every hit",badluck,"Enith (L3, proposed)",2.456,1.518,4.284,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, every hit",badluck,"Felix (L3, proposed)",6.368,1.22,5.58,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, every hit",badluck,Jackal (L3),11.439,1.39,10.06,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, every hit",badluck,Hanforth (L3),2.848,1.178,2.91,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Enith (L3, proposed)",1.158,1.535,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,"Felix (L3, proposed)",1.466,1.48,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal (L3),2.717,1.378,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth (L3),1.345,1.51,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, first turn",hasted,"Enith (L3, proposed)",2.306,1.171,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, first turn",hasted,"Felix (L3, proposed)",-1.289,1.026,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, first turn",hasted,Jackal (L3),-1.97,1.141,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, first turn",hasted,Hanforth (L3),0.0,1.116,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 2, first turn",hasted,"Enith (L3, proposed)",2.727,1.24,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 2, first turn",hasted,"Felix (L3, proposed)",-0.019,1.117,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 2, first turn",hasted,Jackal (L3),-2.026,1.203,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 2, first turn",hasted,Hanforth (L3),0.766,1.288,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 4, first turn",hasted,"Enith (L3, proposed)",3.315,1.258,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 4, first turn",hasted,"Felix (L3, proposed)",1.905,1.097,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 4, first turn",hasted,Jackal (L3),-1.793,1.201,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 4, first turn",hasted,Hanforth (L3),3.035,1.251,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 6, first turn",hasted,"Enith (L3, proposed)",3.931,1.276,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 6, first turn",hasted,"Felix (L3, proposed)",2.512,1.093,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 6, first turn",hasted,Jackal (L3),-2.54,1.13,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 6, first turn",hasted,Hanforth (L3),3.679,1.284,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, every turn",hasted,"Enith (L3, proposed)",4.379,1.252,8.096,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, every turn",hasted,"Felix (L3, proposed)",1.634,1.126,8.852,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, every turn",hasted,Jackal (L3),-4.034,1.192,9.594,0.857,9.75,0.026
+3,S,elites,1.0,"hasted 1, every turn",hasted,Hanforth (L3),5.061,1.252,7.768,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, first turn",protected,"Enith (L3, proposed)",0.542,0.351,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, first turn",protected,"Felix (L3, proposed)",0.738,0.717,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, first turn",protected,Jackal (L3),-0.056,0.04,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, first turn",protected,Hanforth (L3),0.168,0.133,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 4, first turn",protected,"Enith (L3, proposed)",3.614,0.979,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 4, first turn",protected,"Felix (L3, proposed)",2.54,0.95,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 4, first turn",protected,Jackal (L3),0.28,0.164,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 4, first turn",protected,Hanforth (L3),0.766,0.682,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, every turn",protected,"Enith (L3, proposed)",4.379,1.055,8.504,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, every turn",protected,"Felix (L3, proposed)",2.699,0.911,9.188,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, every turn",protected,Jackal (L3),-0.047,0.154,9.222,0.857,9.75,0.026
+3,S,elites,1.0,"protected 1, every turn",protected,Hanforth (L3),0.822,0.356,9.272,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, first turn",ward_fire,"Enith (L3, proposed)",0.0,0.013,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Jackal (L3),0.0,0.0,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Hanforth (L3),0.047,0.034,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 4, first turn",ward_fire,"Enith (L3, proposed)",0.103,0.047,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 4, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Jackal (L3),0.0,0.0,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Hanforth (L3),0.065,0.038,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, every turn",ward_fire,"Enith (L3, proposed)",0.103,0.047,9.02,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, every turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,9.102,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Jackal (L3),0.0,0.0,9.188,0.857,9.75,0.026
+3,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Hanforth (L3),0.065,0.038,9.268,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, every turn",goodluck,"Enith (L3, proposed)",4.491,0.949,13.102,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, every turn",goodluck,"Felix (L3, proposed)",4.379,0.993,13.972,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, every turn",goodluck,Jackal (L3),6.518,0.988,13.058,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, every turn",goodluck,Hanforth (L3),3.679,0.758,12.7,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, first attack",goodluck,"Enith (L3, proposed)",0.056,0.939,7.036,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, first attack",goodluck,"Felix (L3, proposed)",0.523,0.79,7.124,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, first attack",goodluck,Jackal (L3),1.727,0.966,7.052,0.857,9.75,0.026
+3,S,elites,1.0,"goodluck 1, first attack",goodluck,Hanforth (L3),0.85,0.61,7.01,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, first hit",badluck,"Enith (L3, proposed)",0.616,1.306,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, first hit",badluck,"Felix (L3, proposed)",1.102,1.188,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, first hit",badluck,Jackal (L3),2.008,1.256,1.0,0.857,9.75,0.026
+3,S,elites,1.0,"badluck 1, first hit",badluck,Hanforth (L3),1.307,1.1,0.94,0.857,9.75,0.026
+3,S,elites,1.0,Accuracy +1,stat,"Enith (L3, proposed)",1.933,0.659,,0.857,9.75,0.026
+3,S,elites,1.0,Accuracy +1,stat,"Felix (L3, proposed)",4.977,0.96,,0.857,9.75,0.026
+3,S,elites,1.0,Accuracy +1,stat,Jackal (L3),4.081,0.772,,0.857,9.75,0.026
+3,S,elites,1.0,Accuracy +1,stat,Hanforth (L3),1.718,0.661,,0.857,9.75,0.026
+3,S,elites,1.0,Damage +1,stat,"Enith (L3, proposed)",5.388,0.92,,0.857,9.75,0.026
+3,S,elites,1.0,Damage +1,stat,"Felix (L3, proposed)",7.293,1.082,,0.857,9.75,0.026
+3,S,elites,1.0,Damage +1,stat,Jackal (L3),9.02,1.185,,0.857,9.75,0.026
+3,S,elites,1.0,Damage +1,stat,Hanforth (L3),3.847,0.984,,0.857,9.75,0.026
+3,S,elites,1.0,Parry/Dodge +1,stat,"Enith (L3, proposed)",3.567,0.927,,0.857,9.75,0.026
+3,S,elites,1.0,Parry/Dodge +1,stat,"Felix (L3, proposed)",1.307,0.527,,0.857,9.75,0.026
+3,S,elites,1.0,Parry/Dodge +1,stat,Jackal (L3),1.008,0.5,,0.857,9.75,0.026
+3,S,elites,1.0,Parry/Dodge +1,stat,Hanforth (L3),0.728,0.275,,0.857,9.75,0.026
+3,S,elites,1.0,Autoswing,stat,"Enith (L3, proposed)",7.265,1.125,,0.857,9.75,0.026
+3,S,elites,1.0,Autoswing,stat,"Felix (L3, proposed)",0.299,1.095,,0.857,9.75,0.026
+3,S,elites,1.0,Autoswing,stat,Jackal (L3),1.802,1.174,,0.857,9.75,0.026
+3,S,elites,1.0,Autoswing,stat,Hanforth (L3),2.036,0.779,,0.857,9.75,0.026
+3,S,boss,0.8,"crippled 1, first hit",crippled,"Enith (L3, proposed)",2.165,1.097,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, first hit",crippled,"Felix (L3, proposed)",1.571,1.16,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, first hit",crippled,Jackal (L3),0.133,1.234,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, first hit",crippled,Hanforth (L3),0.55,0.327,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 2, first hit",crippled,"Enith (L3, proposed)",4.348,1.12,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 2, first hit",crippled,"Felix (L3, proposed)",3.931,1.133,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 2, first hit",crippled,Jackal (L3),3.026,1.061,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 2, first hit",crippled,Hanforth (L3),1.943,0.614,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 3, first hit",crippled,"Enith (L3, proposed)",4.819,1.12,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 3, first hit",crippled,"Felix (L3, proposed)",4.544,1.136,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 3, first hit",crippled,Jackal (L3),2.857,1.119,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 3, first hit",crippled,Hanforth (L3),2.121,0.669,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4, first hit",crippled,"Enith (L3, proposed)",6.008,1.116,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4, first hit",crippled,"Felix (L3, proposed)",5.742,1.168,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4, first hit",crippled,Jackal (L3),5.502,1.099,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4, first hit",crippled,Hanforth (L3),2.476,0.582,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 6, first hit",crippled,"Enith (L3, proposed)",8.013,1.152,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 6, first hit",crippled,"Felix (L3, proposed)",7.33,1.223,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 6, first hit",crippled,Jackal (L3),6.23,1.096,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 6, first hit",crippled,Hanforth (L3),2.866,0.654,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, every hit",crippled,"Enith (L3, proposed)",4.916,1.085,2.418,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, every hit",crippled,"Felix (L3, proposed)",5.502,1.251,3.268,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, every hit",crippled,Jackal (L3),7.232,1.243,5.884,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1, every hit",crippled,Hanforth (L3),1.163,0.429,0.862,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",2.423,1.131,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",1.571,1.267,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Jackal (L3),0.772,1.344,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Hanforth (L3),-1.864,1.604,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",7.729,1.194,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",6.966,1.26,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Jackal (L3),8.12,1.212,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Hanforth (L3),6.318,1.203,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, first hit",slowed,"Enith (L3, proposed)",1.109,0.859,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, first hit",slowed,"Felix (L3, proposed)",0.737,0.798,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, first hit",slowed,Jackal (L3),-0.044,0.912,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, first hit",slowed,Hanforth (L3),0.488,0.281,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 2, first hit",slowed,"Enith (L3, proposed)",1.446,1.171,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 2, first hit",slowed,"Felix (L3, proposed)",1.819,1.095,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 2, first hit",slowed,Jackal (L3),1.624,1.263,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 2, first hit",slowed,Hanforth (L3),0.408,0.494,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 3, first hit",slowed,"Enith (L3, proposed)",-1.225,1.364,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 3, first hit",slowed,"Felix (L3, proposed)",1.722,1.348,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 3, first hit",slowed,Jackal (L3),1.402,1.433,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 3, first hit",slowed,Hanforth (L3),1.322,0.704,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4, first hit",slowed,"Enith (L3, proposed)",1.81,1.272,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4, first hit",slowed,"Felix (L3, proposed)",2.174,1.381,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4, first hit",slowed,Jackal (L3),1.517,1.482,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4, first hit",slowed,Hanforth (L3),0.923,0.722,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 6, first hit",slowed,"Enith (L3, proposed)",1.615,1.318,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 6, first hit",slowed,"Felix (L3, proposed)",4.455,1.386,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 6, first hit",slowed,Jackal (L3),4.996,1.494,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 6, first hit",slowed,Hanforth (L3),1.5,0.699,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, every hit",slowed,"Enith (L3, proposed)",2.804,1.105,2.35,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, every hit",slowed,"Felix (L3, proposed)",0.408,1.103,3.154,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, every hit",slowed,Jackal (L3),3.106,1.168,5.724,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1, every hit",slowed,Hanforth (L3),0.728,0.425,0.936,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",0.923,0.954,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",0.941,0.91,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Jackal (L3),0.346,1.1,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Hanforth (L3),1.544,0.999,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",4.162,1.551,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",3.097,1.686,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Jackal (L3),3.576,1.599,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Hanforth (L3),4.082,1.648,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, first hit",harried,"Enith (L3, proposed)",2.121,0.662,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, first hit",harried,"Felix (L3, proposed)",1.367,0.697,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, first hit",harried,Jackal (L3),1.455,0.852,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, first hit",harried,Hanforth (L3),0.497,0.38,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"harried 2, first hit",harried,"Enith (L3, proposed)",1.819,0.74,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 2, first hit",harried,"Felix (L3, proposed)",1.278,0.838,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 2, first hit",harried,Jackal (L3),1.855,0.792,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 2, first hit",harried,Hanforth (L3),0.95,0.416,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"harried 3, first hit",harried,"Enith (L3, proposed)",3.079,0.802,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 3, first hit",harried,"Felix (L3, proposed)",2.511,0.665,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 3, first hit",harried,Jackal (L3),1.952,0.991,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 3, first hit",harried,Hanforth (L3),0.754,0.473,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4, first hit",harried,"Enith (L3, proposed)",3.062,0.837,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4, first hit",harried,"Felix (L3, proposed)",3.328,0.848,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4, first hit",harried,Jackal (L3),3.159,1.069,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4, first hit",harried,Hanforth (L3),1.411,0.513,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"harried 6, first hit",harried,"Enith (L3, proposed)",3.913,0.9,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 6, first hit",harried,"Felix (L3, proposed)",4.047,0.849,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"harried 6, first hit",harried,Jackal (L3),4.774,1.15,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 6, first hit",harried,Hanforth (L3),1.535,0.458,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, every hit",harried,"Enith (L3, proposed)",2.68,0.752,2.378,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, every hit",harried,"Felix (L3, proposed)",2.423,0.793,3.134,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, every hit",harried,Jackal (L3),6.026,1.176,5.722,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1, every hit",harried,Hanforth (L3),0.355,0.342,0.846,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,"Enith (L3, proposed)",2.937,0.999,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,"Felix (L3, proposed)",1.81,1.105,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Jackal (L3),3.763,1.13,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Hanforth (L3),2.165,0.873,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,"Enith (L3, proposed)",6.416,1.36,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,"Felix (L3, proposed)",6.256,1.264,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Jackal (L3),9.478,1.576,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Hanforth (L3),5.387,1.141,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, first hit",vulnerable,"Enith (L3, proposed)",0.692,0.509,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, first hit",vulnerable,"Felix (L3, proposed)",0.772,0.439,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Jackal (L3),0.461,0.429,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Hanforth (L3),0.009,0.009,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 2, first hit",vulnerable,"Enith (L3, proposed)",0.115,0.769,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 2, first hit",vulnerable,"Felix (L3, proposed)",0.799,0.439,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Jackal (L3),-0.204,0.789,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Hanforth (L3),0.186,0.107,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 3, first hit",vulnerable,"Enith (L3, proposed)",0.337,0.862,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 3, first hit",vulnerable,"Felix (L3, proposed)",1.784,0.924,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Jackal (L3),0.151,0.93,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Hanforth (L3),0.71,0.402,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4, first hit",vulnerable,"Enith (L3, proposed)",0.861,1.047,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4, first hit",vulnerable,"Felix (L3, proposed)",1.704,0.908,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Jackal (L3),0.355,0.951,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Hanforth (L3),0.879,0.451,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 6, first hit",vulnerable,"Enith (L3, proposed)",0.541,0.983,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 6, first hit",vulnerable,"Felix (L3, proposed)",2.041,0.998,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Jackal (L3),0.692,1.036,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Hanforth (L3),0.816,0.424,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, every hit",vulnerable,"Enith (L3, proposed)",0.923,0.608,2.372,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, every hit",vulnerable,"Felix (L3, proposed)",1.766,0.558,3.336,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Jackal (L3),0.577,0.702,5.834,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Hanforth (L3),0.08,0.054,0.848,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",0.772,0.518,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.923,0.725,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal (L3),0.852,0.486,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.834,0.762,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",1.588,1.045,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",1.81,1.02,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal (L3),0.408,0.958,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.532,0.969,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1, first hit",taunt,"Enith (L3, proposed)",2.192,1.012,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1, first hit",taunt,"Felix (L3, proposed)",1.757,0.96,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1, first hit",taunt,Jackal (L3),0.772,1.451,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1, first hit",taunt,Hanforth (L3),0.044,0.551,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4, first hit",taunt,"Enith (L3, proposed)",1.819,1.293,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4, first hit",taunt,"Felix (L3, proposed)",4.899,1.411,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4, first hit",taunt,Jackal (L3),-0.098,1.552,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4, first hit",taunt,Hanforth (L3),0.266,0.648,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",1.588,1.053,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",0.852,0.863,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Jackal (L3),-0.719,1.729,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Hanforth (L3),-1.695,1.28,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",3.221,1.365,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",6.957,1.433,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Jackal (L3),-2.369,1.898,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Hanforth (L3),-0.213,1.666,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1, first hit",fright,"Enith (L3, proposed)",3.035,1.373,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1, first hit",fright,"Felix (L3, proposed)",0.497,1.199,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1, first hit",fright,Jackal (L3),0.257,0.329,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1, first hit",fright,Hanforth (L3),0.479,0.272,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4, first hit",fright,"Enith (L3, proposed)",5.537,1.314,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4, first hit",fright,"Felix (L3, proposed)",3.443,1.322,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4, first hit",fright,Jackal (L3),-0.027,0.383,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4, first hit",fright,Hanforth (L3),0.781,0.366,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,"Enith (L3, proposed)",1.278,1.298,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-0.87,1.486,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Jackal (L3),0.0,0.0,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Hanforth (L3),1.713,0.955,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,"Enith (L3, proposed)",5.617,1.406,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,"Felix (L3, proposed)",2.183,1.532,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Jackal (L3),-0.062,0.194,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Hanforth (L3),3.159,1.074,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, first hit",bleeding,"Enith (L3, proposed)",3.7,0.721,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, first hit",bleeding,"Felix (L3, proposed)",3.328,0.706,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, first hit",bleeding,Jackal (L3),3.869,0.736,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, first hit",bleeding,Hanforth (L3),1.251,0.403,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 4, first hit",bleeding,"Enith (L3, proposed)",10.17,1.337,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 4, first hit",bleeding,"Felix (L3, proposed)",10.09,1.334,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 4, first hit",bleeding,Jackal (L3),10.64,1.405,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 4, first hit",bleeding,Hanforth (L3),3.319,0.78,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, every hit",bleeding,"Enith (L3, proposed)",6.496,0.998,2.258,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, every hit",bleeding,"Felix (L3, proposed)",7.845,1.086,3.038,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, every hit",bleeding,Jackal (L3),11.891,1.38,5.288,0.901,6.27,0.07
+3,S,boss,0.8,"bleeding 1, every hit",bleeding,Hanforth (L3),1.828,0.535,0.816,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 1, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 1, first hit",necrotic,"Felix (L3, proposed)",0.0,0.0,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 1, first hit",necrotic,Jackal (L3),0.0,0.0,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 1, first hit",necrotic,Hanforth (L3),0.0,0.0,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 4, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 4, first hit",necrotic,"Felix (L3, proposed)",0.0,0.0,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 4, first hit",necrotic,Jackal (L3),0.0,0.0,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"necrotic 4, first hit",necrotic,Hanforth (L3),0.0,0.0,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, first hit",weak_fire,"Enith (L3, proposed)",1.251,0.458,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, first hit",weak_fire,"Felix (L3, proposed)",1.216,0.441,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Jackal (L3),0.967,0.334,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Hanforth (L3),0.231,0.127,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4, first hit",weak_fire,"Enith (L3, proposed)",6.664,1.094,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4, first hit",weak_fire,"Felix (L3, proposed)",7.295,1.11,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Jackal (L3),6.558,1.092,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Hanforth (L3),2.307,0.691,0.524,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, every hit",weak_fire,"Enith (L3, proposed)",1.73,0.488,2.342,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, every hit",weak_fire,"Felix (L3, proposed)",3.825,0.849,3.132,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Jackal (L3),6.256,1.011,5.634,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Hanforth (L3),0.532,0.357,0.832,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",3.86,0.834,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",1.473,0.484,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal (L3),1.136,0.357,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth (L3),1.446,0.542,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",9.646,1.237,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",8.075,1.098,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal (L3),7.348,1.048,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth (L3),7.268,1.047,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, every hit",badluck,"Enith (L3, proposed)",4.357,1.396,2.45,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, every hit",badluck,"Felix (L3, proposed)",5.626,1.157,3.278,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, every hit",badluck,Jackal (L3),7.738,1.258,5.874,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, every hit",badluck,Hanforth (L3),1.198,0.66,0.874,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,"Enith (L3, proposed)",5.644,1.407,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,"Felix (L3, proposed)",3.665,1.422,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Jackal (L3),3.283,1.38,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Hanforth (L3),4.002,1.345,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, first turn",hasted,"Enith (L3, proposed)",8.324,1.532,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, first turn",hasted,"Felix (L3, proposed)",1.943,1.217,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, first turn",hasted,Jackal (L3),1.216,1.435,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, first turn",hasted,Hanforth (L3),3.381,0.982,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 2, first turn",hasted,"Enith (L3, proposed)",9.096,1.534,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 2, first turn",hasted,"Felix (L3, proposed)",2.201,1.246,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 2, first turn",hasted,Jackal (L3),0.985,1.391,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 2, first turn",hasted,Hanforth (L3),4.872,1.154,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 4, first turn",hasted,"Enith (L3, proposed)",9.22,1.513,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 4, first turn",hasted,"Felix (L3, proposed)",2.653,1.306,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 4, first turn",hasted,Jackal (L3),0.16,1.49,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 4, first turn",hasted,Hanforth (L3),5.582,1.253,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 6, first turn",hasted,"Enith (L3, proposed)",9.114,1.526,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 6, first turn",hasted,"Felix (L3, proposed)",2.849,1.284,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 6, first turn",hasted,Jackal (L3),-0.222,1.437,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 6, first turn",hasted,Hanforth (L3),5.848,1.21,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, every turn",hasted,"Enith (L3, proposed)",9.273,1.502,4.694,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, every turn",hasted,"Felix (L3, proposed)",2.92,1.317,5.208,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, every turn",hasted,Jackal (L3),-1.517,1.531,6.096,0.901,6.27,0.07
+3,S,boss,0.8,"hasted 1, every turn",hasted,Hanforth (L3),5.99,1.248,4.782,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, first turn",protected,"Enith (L3, proposed)",0.009,0.404,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, first turn",protected,"Felix (L3, proposed)",1.793,0.514,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, first turn",protected,Jackal (L3),0.728,0.4,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, first turn",protected,Hanforth (L3),0.346,0.284,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"protected 4, first turn",protected,"Enith (L3, proposed)",2.884,1.009,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"protected 4, first turn",protected,"Felix (L3, proposed)",3.993,0.794,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"protected 4, first turn",protected,Jackal (L3),1.97,0.61,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"protected 4, first turn",protected,Hanforth (L3),2.715,0.502,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, every turn",protected,"Enith (L3, proposed)",2.849,0.925,5.24,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, every turn",protected,"Felix (L3, proposed)",4.215,0.828,5.498,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, every turn",protected,Jackal (L3),0.932,0.374,5.76,0.901,6.27,0.07
+3,S,boss,0.8,"protected 1, every turn",protected,Hanforth (L3),0.887,0.431,5.55,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, first turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Jackal (L3),0.0,0.0,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Hanforth (L3),0.0,0.0,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 4, first turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 4, first turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,1.0,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Jackal (L3),0.0,0.0,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Hanforth (L3),0.0,0.0,0.996,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, every turn",ward_fire,"Enith (L3, proposed)",0.0,0.0,5.454,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, every turn",ward_fire,"Felix (L3, proposed)",0.0,0.0,5.522,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Jackal (L3),0.0,0.0,5.762,0.901,6.27,0.07
+3,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Hanforth (L3),0.0,0.0,5.576,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, every turn",goodluck,"Enith (L3, proposed)",6.585,1.15,7.488,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, every turn",goodluck,"Felix (L3, proposed)",3.78,0.994,8.138,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, every turn",goodluck,Jackal (L3),9.087,1.352,7.476,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, every turn",goodluck,Hanforth (L3),4.268,0.836,6.342,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, first attack",goodluck,"Enith (L3, proposed)",1.784,0.72,4.202,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, first attack",goodluck,"Felix (L3, proposed)",1.367,0.943,4.184,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, first attack",goodluck,Jackal (L3),2.476,1.159,4.29,0.901,6.27,0.07
+3,S,boss,0.8,"goodluck 1, first attack",goodluck,Hanforth (L3),1.207,0.448,3.986,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, first hit",badluck,"Enith (L3, proposed)",3.638,1.313,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, first hit",badluck,"Felix (L3, proposed)",3.283,1.261,0.99,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, first hit",badluck,Jackal (L3),2.822,1.236,0.998,0.901,6.27,0.07
+3,S,boss,0.8,"badluck 1, first hit",badluck,Hanforth (L3),1.056,0.664,0.524,0.901,6.27,0.07
+3,S,boss,0.8,Accuracy +1,stat,"Enith (L3, proposed)",4.517,0.902,,0.901,6.27,0.07
+3,S,boss,0.8,Accuracy +1,stat,"Felix (L3, proposed)",3.887,1.127,,0.901,6.27,0.07
+3,S,boss,0.8,Accuracy +1,stat,Jackal (L3),9.664,1.208,,0.901,6.27,0.07
+3,S,boss,0.8,Accuracy +1,stat,Hanforth (L3),2.298,0.577,,0.901,6.27,0.07
+3,S,boss,0.8,Damage +1,stat,"Enith (L3, proposed)",4.064,0.742,,0.901,6.27,0.07
+3,S,boss,0.8,Damage +1,stat,"Felix (L3, proposed)",5.972,1.115,,0.901,6.27,0.07
+3,S,boss,0.8,Damage +1,stat,Jackal (L3),12.663,1.377,,0.901,6.27,0.07
+3,S,boss,0.8,Damage +1,stat,Hanforth (L3),4.774,0.898,,0.901,6.27,0.07
+3,S,boss,0.8,Parry/Dodge +1,stat,"Enith (L3, proposed)",5.901,0.878,,0.901,6.27,0.07
+3,S,boss,0.8,Parry/Dodge +1,stat,"Felix (L3, proposed)",3.07,0.642,,0.901,6.27,0.07
+3,S,boss,0.8,Parry/Dodge +1,stat,Jackal (L3),0.719,0.241,,0.901,6.27,0.07
+3,S,boss,0.8,Parry/Dodge +1,stat,Hanforth (L3),1.145,0.456,,0.901,6.27,0.07
+3,S,boss,0.8,Autoswing,stat,"Enith (L3, proposed)",11.048,1.509,,0.901,6.27,0.07
+3,S,boss,0.8,Autoswing,stat,"Felix (L3, proposed)",-0.044,1.411,,0.901,6.27,0.07
+3,S,boss,0.8,Autoswing,stat,Jackal (L3),1.775,1.448,,0.901,6.27,0.07
+3,S,boss,0.8,Autoswing,stat,Hanforth (L3),1.784,0.675,,0.901,6.27,0.07
+3,S,fire,1.25,"crippled 1, first hit",crippled,"Enith (L3, proposed)",0.618,0.426,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, first hit",crippled,"Felix (L3, proposed)",0.318,0.445,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, first hit",crippled,Jackal (L3),1.631,0.576,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, first hit",crippled,Hanforth (L3),0.266,0.168,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 2, first hit",crippled,"Enith (L3, proposed)",0.652,0.386,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 2, first hit",crippled,"Felix (L3, proposed)",1.064,0.545,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 2, first hit",crippled,Jackal (L3),2.249,0.616,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 2, first hit",crippled,Hanforth (L3),0.661,0.214,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 3, first hit",crippled,"Enith (L3, proposed)",0.661,0.386,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 3, first hit",crippled,"Felix (L3, proposed)",1.27,0.572,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 3, first hit",crippled,Jackal (L3),2.386,0.617,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 3, first hit",crippled,Hanforth (L3),0.773,0.224,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4, first hit",crippled,"Enith (L3, proposed)",0.644,0.386,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4, first hit",crippled,"Felix (L3, proposed)",1.373,0.576,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4, first hit",crippled,Jackal (L3),2.506,0.63,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4, first hit",crippled,Hanforth (L3),0.961,0.231,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 6, first hit",crippled,"Enith (L3, proposed)",0.661,0.386,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 6, first hit",crippled,"Felix (L3, proposed)",1.614,0.571,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 6, first hit",crippled,Jackal (L3),2.472,0.626,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 6, first hit",crippled,Hanforth (L3),1.322,0.328,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, every hit",crippled,"Enith (L3, proposed)",1.502,0.509,3.594,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, every hit",crippled,"Felix (L3, proposed)",1.957,0.56,5.02,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, every hit",crippled,Jackal (L3),4.455,0.723,7.486,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1, every hit",crippled,Hanforth (L3),0.421,0.224,1.222,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",0.644,0.587,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",0.91,0.529,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Jackal (L3),1.691,0.549,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Hanforth (L3),2.24,0.852,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,"Enith (L3, proposed)",1.047,0.55,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,"Felix (L3, proposed)",1.33,0.516,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Jackal (L3),2.112,0.524,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Hanforth (L3),2.24,0.837,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, first hit",slowed,"Enith (L3, proposed)",-0.017,0.027,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, first hit",slowed,"Felix (L3, proposed)",0.283,0.32,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, first hit",slowed,Jackal (L3),0.009,0.205,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, first hit",slowed,Hanforth (L3),0.206,0.256,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 2, first hit",slowed,"Enith (L3, proposed)",-0.009,0.031,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 2, first hit",slowed,"Felix (L3, proposed)",0.704,0.409,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 2, first hit",slowed,Jackal (L3),0.558,0.345,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 2, first hit",slowed,Hanforth (L3),0.403,0.261,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 3, first hit",slowed,"Enith (L3, proposed)",-0.009,0.031,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 3, first hit",slowed,"Felix (L3, proposed)",0.73,0.338,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 3, first hit",slowed,Jackal (L3),0.627,0.414,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 3, first hit",slowed,Hanforth (L3),-0.18,0.274,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4, first hit",slowed,"Enith (L3, proposed)",-0.017,0.05,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4, first hit",slowed,"Felix (L3, proposed)",0.481,0.467,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4, first hit",slowed,Jackal (L3),0.532,0.371,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4, first hit",slowed,Hanforth (L3),0.06,0.324,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 6, first hit",slowed,"Enith (L3, proposed)",0.0,0.057,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 6, first hit",slowed,"Felix (L3, proposed)",0.652,0.352,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 6, first hit",slowed,Jackal (L3),0.773,0.366,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 6, first hit",slowed,Hanforth (L3),0.549,0.333,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, every hit",slowed,"Enith (L3, proposed)",-0.232,0.217,3.602,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, every hit",slowed,"Felix (L3, proposed)",0.343,0.315,5.292,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, every hit",slowed,Jackal (L3),0.712,0.469,7.466,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1, every hit",slowed,Hanforth (L3),0.309,0.274,1.222,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Jackal (L3),0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Hanforth (L3),0.0,0.0,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,"Enith (L3, proposed)",0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,"Felix (L3, proposed)",0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Jackal (L3),0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Hanforth (L3),0.0,0.0,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, first hit",harried,"Enith (L3, proposed)",-0.532,0.5,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, first hit",harried,"Felix (L3, proposed)",0.318,0.458,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, first hit",harried,Jackal (L3),0.455,0.762,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, first hit",harried,Hanforth (L3),0.335,0.176,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"harried 2, first hit",harried,"Enith (L3, proposed)",0.24,0.538,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"harried 2, first hit",harried,"Felix (L3, proposed)",0.884,0.46,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 2, first hit",harried,Jackal (L3),1.794,0.697,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 2, first hit",harried,Hanforth (L3),0.292,0.178,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"harried 3, first hit",harried,"Enith (L3, proposed)",1.253,0.523,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"harried 3, first hit",harried,"Felix (L3, proposed)",1.167,0.56,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 3, first hit",harried,Jackal (L3),2.815,0.646,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 3, first hit",harried,Hanforth (L3),0.163,0.179,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4, first hit",harried,"Enith (L3, proposed)",0.721,0.518,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4, first hit",harried,"Felix (L3, proposed)",1.082,0.54,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4, first hit",harried,Jackal (L3),1.897,0.749,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4, first hit",harried,Hanforth (L3),0.206,0.177,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"harried 6, first hit",harried,"Enith (L3, proposed)",1.691,0.583,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"harried 6, first hit",harried,"Felix (L3, proposed)",1.099,0.557,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 6, first hit",harried,Jackal (L3),3.691,0.722,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 6, first hit",harried,Hanforth (L3),0.335,0.221,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, every hit",harried,"Enith (L3, proposed)",0.215,0.495,3.548,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, every hit",harried,"Felix (L3, proposed)",0.687,0.53,4.898,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, every hit",harried,Jackal (L3),2.206,0.768,7.39,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1, every hit",harried,Hanforth (L3),0.326,0.193,1.2,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,"Enith (L3, proposed)",1.245,0.542,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,"Felix (L3, proposed)",0.215,0.527,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Jackal (L3),1.365,0.71,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Hanforth (L3),1.21,0.562,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,"Enith (L3, proposed)",2.644,0.572,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,"Felix (L3, proposed)",1.502,0.579,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Jackal (L3),3.33,0.836,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Hanforth (L3),1.21,0.63,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, first hit",vulnerable,"Enith (L3, proposed)",-0.086,0.111,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, first hit",vulnerable,"Felix (L3, proposed)",0.155,0.185,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Jackal (L3),0.069,0.284,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Hanforth (L3),0.077,0.209,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 2, first hit",vulnerable,"Enith (L3, proposed)",-0.077,0.145,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 2, first hit",vulnerable,"Felix (L3, proposed)",0.352,0.286,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Jackal (L3),-0.06,0.465,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Hanforth (L3),0.077,0.246,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 3, first hit",vulnerable,"Enith (L3, proposed)",-0.069,0.143,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 3, first hit",vulnerable,"Felix (L3, proposed)",0.464,0.304,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Jackal (L3),-0.017,0.466,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Hanforth (L3),0.026,0.262,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4, first hit",vulnerable,"Enith (L3, proposed)",-0.069,0.143,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4, first hit",vulnerable,"Felix (L3, proposed)",0.575,0.313,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Jackal (L3),0.06,0.472,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Hanforth (L3),0.043,0.263,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 6, first hit",vulnerable,"Enith (L3, proposed)",-0.069,0.143,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 6, first hit",vulnerable,"Felix (L3, proposed)",0.558,0.314,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Jackal (L3),0.043,0.472,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Hanforth (L3),0.077,0.266,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, every hit",vulnerable,"Enith (L3, proposed)",0.146,0.178,3.548,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, every hit",vulnerable,"Felix (L3, proposed)",0.412,0.367,5.064,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Jackal (L3),0.721,0.425,7.574,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Hanforth (L3),0.155,0.234,1.208,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",-0.043,0.231,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",-0.034,0.447,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal (L3),0.0,0.261,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.695,0.413,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Enith (L3, proposed)",0.12,0.419,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,"Felix (L3, proposed)",0.232,0.496,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal (L3),-0.103,0.459,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth (L3),0.635,0.471,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1, first hit",taunt,"Enith (L3, proposed)",-0.017,0.027,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1, first hit",taunt,"Felix (L3, proposed)",0.567,0.258,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1, first hit",taunt,Jackal (L3),0.627,0.592,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1, first hit",taunt,Hanforth (L3),-0.309,0.147,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4, first hit",taunt,"Enith (L3, proposed)",-0.017,0.027,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4, first hit",taunt,"Felix (L3, proposed)",0.592,0.371,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4, first hit",taunt,Jackal (L3),0.661,0.733,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4, first hit",taunt,Hanforth (L3),-0.85,0.34,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",-0.764,0.654,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",0.378,0.604,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Jackal (L3),-0.918,0.817,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Hanforth (L3),-1.511,0.589,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,"Enith (L3, proposed)",-0.541,0.64,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,"Felix (L3, proposed)",0.961,0.604,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Jackal (L3),-1.597,0.903,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Hanforth (L3),-2.386,0.689,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1, first hit",fright,"Enith (L3, proposed)",0.97,0.596,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1, first hit",fright,"Felix (L3, proposed)",-0.652,0.62,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1, first hit",fright,Jackal (L3),0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1, first hit",fright,Hanforth (L3),-0.009,0.031,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4, first hit",fright,"Enith (L3, proposed)",1.03,0.602,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4, first hit",fright,"Felix (L3, proposed)",-0.558,0.628,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4, first hit",fright,Jackal (L3),-0.009,0.073,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4, first hit",fright,Hanforth (L3),0.017,0.05,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,"Enith (L3, proposed)",0.172,0.507,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-0.584,0.486,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Jackal (L3),0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Hanforth (L3),0.652,0.476,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,"Enith (L3, proposed)",0.326,0.541,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,"Felix (L3, proposed)",-0.961,0.536,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Jackal (L3),0.0,0.0,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Hanforth (L3),0.369,0.569,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, first hit",bleeding,"Enith (L3, proposed)",0.137,0.201,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, first hit",bleeding,"Felix (L3, proposed)",0.652,0.379,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, first hit",bleeding,Jackal (L3),0.773,0.498,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, first hit",bleeding,Hanforth (L3),0.635,0.263,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 4, first hit",bleeding,"Enith (L3, proposed)",-0.163,0.184,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 4, first hit",bleeding,"Felix (L3, proposed)",1.373,0.587,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 4, first hit",bleeding,Jackal (L3),1.391,0.558,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 4, first hit",bleeding,Hanforth (L3),1.253,0.331,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, every hit",bleeding,"Enith (L3, proposed)",1.966,0.422,3.36,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, every hit",bleeding,"Felix (L3, proposed)",3.082,0.517,4.636,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, every hit",bleeding,Jackal (L3),3.554,0.621,7.02,0.932,9.53,0.008
+3,S,fire,1.25,"bleeding 1, every hit",bleeding,Hanforth (L3),0.85,0.278,1.182,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 1, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 1, first hit",necrotic,"Felix (L3, proposed)",0.086,0.066,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 1, first hit",necrotic,Jackal (L3),0.06,0.112,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 1, first hit",necrotic,Hanforth (L3),0.017,0.145,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 4, first hit",necrotic,"Enith (L3, proposed)",0.0,0.0,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 4, first hit",necrotic,"Felix (L3, proposed)",0.318,0.241,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 4, first hit",necrotic,Jackal (L3),0.283,0.257,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"necrotic 4, first hit",necrotic,Hanforth (L3),0.069,0.111,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, first hit",weak_fire,"Enith (L3, proposed)",0.567,0.253,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, first hit",weak_fire,"Felix (L3, proposed)",0.077,0.364,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Jackal (L3),-0.112,0.333,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Hanforth (L3),0.026,0.132,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4, first hit",weak_fire,"Enith (L3, proposed)",0.687,0.353,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4, first hit",weak_fire,"Felix (L3, proposed)",0.369,0.449,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Jackal (L3),-0.103,0.506,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Hanforth (L3),0.3,0.161,0.68,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, every hit",weak_fire,"Enith (L3, proposed)",0.764,0.287,3.544,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, every hit",weak_fire,"Felix (L3, proposed)",0.3,0.501,4.902,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Jackal (L3),0.017,0.726,7.602,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Hanforth (L3),0.026,0.135,1.22,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",-1.176,0.57,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",-0.12,0.365,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal (L3),-0.077,0.448,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth (L3),-0.438,0.394,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Enith (L3, proposed)",-0.815,0.65,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,"Felix (L3, proposed)",0.034,0.523,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal (L3),-0.378,0.59,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth (L3),-0.361,0.578,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, every hit",badluck,"Enith (L3, proposed)",3.262,0.611,3.63,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, every hit",badluck,"Felix (L3, proposed)",2.781,0.629,5.048,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, every hit",badluck,Jackal (L3),5.124,0.741,7.46,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, every hit",badluck,Hanforth (L3),0.755,0.283,1.23,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,"Enith (L3, proposed)",1.88,0.765,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,"Felix (L3, proposed)",1.897,0.711,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Jackal (L3),2.524,0.726,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Hanforth (L3),1.871,0.701,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, first turn",hasted,"Enith (L3, proposed)",1.313,0.694,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, first turn",hasted,"Felix (L3, proposed)",-0.094,0.738,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, first turn",hasted,Jackal (L3),0.249,0.701,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, first turn",hasted,Hanforth (L3),-0.567,0.651,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 2, first turn",hasted,"Enith (L3, proposed)",2.369,0.811,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 2, first turn",hasted,"Felix (L3, proposed)",0.541,0.813,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 2, first turn",hasted,Jackal (L3),0.644,0.757,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 2, first turn",hasted,Hanforth (L3),0.618,0.688,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 4, first turn",hasted,"Enith (L3, proposed)",2.884,0.819,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 4, first turn",hasted,"Felix (L3, proposed)",1.408,0.796,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 4, first turn",hasted,Jackal (L3),0.017,0.687,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 4, first turn",hasted,Hanforth (L3),0.918,0.712,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 6, first turn",hasted,"Enith (L3, proposed)",2.807,0.803,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 6, first turn",hasted,"Felix (L3, proposed)",1.348,0.792,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 6, first turn",hasted,Jackal (L3),-0.112,0.751,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 6, first turn",hasted,Hanforth (L3),0.97,0.714,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, every turn",hasted,"Enith (L3, proposed)",3.021,0.8,7.878,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, every turn",hasted,"Felix (L3, proposed)",1.631,0.825,8.464,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, every turn",hasted,Jackal (L3),-2.575,0.96,10.152,0.932,9.53,0.008
+3,S,fire,1.25,"hasted 1, every turn",hasted,Hanforth (L3),1.631,0.705,8.282,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, first turn",protected,"Enith (L3, proposed)",1.665,0.412,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, first turn",protected,"Felix (L3, proposed)",1.047,0.43,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, first turn",protected,Jackal (L3),0.017,0.034,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, first turn",protected,Hanforth (L3),1.142,0.383,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"protected 4, first turn",protected,"Enith (L3, proposed)",6.764,0.638,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 4, first turn",protected,"Felix (L3, proposed)",3.7,0.575,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 4, first turn",protected,Jackal (L3),0.747,0.266,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"protected 4, first turn",protected,Hanforth (L3),5.408,0.663,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, every turn",protected,"Enith (L3, proposed)",8.67,0.636,8.528,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, every turn",protected,"Felix (L3, proposed)",3.511,0.535,8.908,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, every turn",protected,Jackal (L3),0.258,0.132,9.32,0.932,9.53,0.008
+3,S,fire,1.25,"protected 1, every turn",protected,Hanforth (L3),3.219,0.487,8.906,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, first turn",ward_fire,"Enith (L3, proposed)",3.468,0.533,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, first turn",ward_fire,"Felix (L3, proposed)",2.764,0.53,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Jackal (L3),0.12,0.054,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Hanforth (L3),3.193,0.533,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 4, first turn",ward_fire,"Enith (L3, proposed)",9.502,0.696,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 4, first turn",ward_fire,"Felix (L3, proposed)",4.429,0.601,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Jackal (L3),0.189,0.072,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Hanforth (L3),8.678,0.604,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, every turn",ward_fire,"Enith (L3, proposed)",9.185,0.701,8.716,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, every turn",ward_fire,"Felix (L3, proposed)",4.275,0.577,8.762,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Jackal (L3),0.172,0.065,9.326,0.932,9.53,0.008
+3,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Hanforth (L3),7.288,0.595,8.78,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, every turn",goodluck,"Enith (L3, proposed)",3.442,0.7,11.922,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, every turn",goodluck,"Felix (L3, proposed)",5.193,0.731,12.474,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, every turn",goodluck,Jackal (L3),4.429,0.782,11.894,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, every turn",goodluck,Hanforth (L3),2.034,0.483,10.682,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, first attack",goodluck,"Enith (L3, proposed)",0.721,0.725,7.014,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, first attack",goodluck,"Felix (L3, proposed)",1.339,0.686,6.972,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, first attack",goodluck,Jackal (L3),-0.446,0.805,7.176,0.932,9.53,0.008
+3,S,fire,1.25,"goodluck 1, first attack",goodluck,Hanforth (L3),0.172,0.215,6.928,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, first hit",badluck,"Enith (L3, proposed)",1.322,0.518,0.996,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, first hit",badluck,"Felix (L3, proposed)",0.378,0.522,0.998,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, first hit",badluck,Jackal (L3),1.931,0.634,1.0,0.932,9.53,0.008
+3,S,fire,1.25,"badluck 1, first hit",badluck,Hanforth (L3),0.335,0.223,0.68,0.932,9.53,0.008
+3,S,fire,1.25,Accuracy +1,stat,"Enith (L3, proposed)",1.674,0.605,,0.932,9.53,0.008
+3,S,fire,1.25,Accuracy +1,stat,"Felix (L3, proposed)",0.979,0.543,,0.932,9.53,0.008
+3,S,fire,1.25,Accuracy +1,stat,Jackal (L3),2.575,0.737,,0.932,9.53,0.008
+3,S,fire,1.25,Accuracy +1,stat,Hanforth (L3),1.107,0.345,,0.932,9.53,0.008
+3,S,fire,1.25,Damage +1,stat,"Enith (L3, proposed)",4.815,0.729,,0.932,9.53,0.008
+3,S,fire,1.25,Damage +1,stat,"Felix (L3, proposed)",4.858,0.784,,0.932,9.53,0.008
+3,S,fire,1.25,Damage +1,stat,Jackal (L3),5.047,0.915,,0.932,9.53,0.008
+3,S,fire,1.25,Damage +1,stat,Hanforth (L3),1.948,0.423,,0.932,9.53,0.008
+3,S,fire,1.25,Parry/Dodge +1,stat,"Enith (L3, proposed)",2.034,0.485,,0.932,9.53,0.008
+3,S,fire,1.25,Parry/Dodge +1,stat,"Felix (L3, proposed)",1.133,0.469,,0.932,9.53,0.008
+3,S,fire,1.25,Parry/Dodge +1,stat,Jackal (L3),0.455,0.401,,0.932,9.53,0.008
+3,S,fire,1.25,Parry/Dodge +1,stat,Hanforth (L3),1.159,0.338,,0.932,9.53,0.008
+3,S,fire,1.25,Autoswing,stat,"Enith (L3, proposed)",2.12,0.747,,0.932,9.53,0.008
+3,S,fire,1.25,Autoswing,stat,"Felix (L3, proposed)",0.326,0.659,,0.932,9.53,0.008
+3,S,fire,1.25,Autoswing,stat,Jackal (L3),3.004,0.936,,0.932,9.53,0.008
+3,S,fire,1.25,Autoswing,stat,Hanforth (L3),-0.06,0.408,,0.932,9.53,0.008

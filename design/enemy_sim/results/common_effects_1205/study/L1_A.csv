@@ -1,0 +1,1401 @@
+level,party,set,mult,test,effect,carrier,value,se,applied,per_pc,base_rounds,base_losses
+1,A,standard,1.75,"crippled 1, first hit",crippled,Hilde,0.408,0.311,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, first hit",crippled,Browndog,0.17,0.336,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, first hit",crippled,Carrick,0.397,0.331,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, first hit",crippled,Sable,0.565,0.418,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 2, first hit",crippled,Hilde,0.728,0.38,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 2, first hit",crippled,Browndog,0.569,0.396,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 2, first hit",crippled,Carrick,1.125,0.414,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 2, first hit",crippled,Sable,1.61,0.474,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 3, first hit",crippled,Hilde,0.94,0.378,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 3, first hit",crippled,Browndog,1.108,0.407,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 3, first hit",crippled,Carrick,1.405,0.411,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 3, first hit",crippled,Sable,1.839,0.479,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4, first hit",crippled,Hilde,1.741,0.397,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4, first hit",crippled,Browndog,1.475,0.4,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4, first hit",crippled,Carrick,2.172,0.41,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4, first hit",crippled,Sable,1.99,0.492,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 6, first hit",crippled,Hilde,1.958,0.411,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 6, first hit",crippled,Browndog,2.088,0.396,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 6, first hit",crippled,Carrick,2.294,0.426,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 6, first hit",crippled,Sable,2.091,0.493,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, every hit",crippled,Hilde,2.249,0.437,4.593,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, every hit",crippled,Browndog,2.837,0.416,4.58,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, every hit",crippled,Carrick,2.809,0.418,4.233,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1, every hit",crippled,Sable,4.508,0.495,7.413,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Hilde,1.346,0.473,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog,1.09,0.46,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Carrick,0.875,0.479,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 1 on the boss, first turn",aim_crippled,Sable,1.643,0.538,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Hilde,4.554,0.558,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog,4.216,0.552,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Carrick,4.729,0.574,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"crippled 4 on the boss, first turn",aim_crippled,Sable,5.24,0.637,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, first hit",slowed,Hilde,-0.273,0.161,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, first hit",slowed,Browndog,0.156,0.171,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, first hit",slowed,Carrick,0.303,0.2,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, first hit",slowed,Sable,0.49,0.249,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 2, first hit",slowed,Hilde,-0.324,0.302,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 2, first hit",slowed,Browndog,0.537,0.336,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 2, first hit",slowed,Carrick,0.632,0.308,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 2, first hit",slowed,Sable,2.513,0.448,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 3, first hit",slowed,Hilde,-0.861,0.407,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 3, first hit",slowed,Browndog,0.04,0.419,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 3, first hit",slowed,Carrick,0.905,0.445,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 3, first hit",slowed,Sable,4.188,0.569,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4, first hit",slowed,Hilde,0.539,0.425,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4, first hit",slowed,Browndog,1.386,0.446,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4, first hit",slowed,Carrick,2.753,0.472,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4, first hit",slowed,Sable,5.854,0.604,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 6, first hit",slowed,Hilde,1.246,0.422,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 6, first hit",slowed,Browndog,2.032,0.441,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 6, first hit",slowed,Carrick,3.532,0.526,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 6, first hit",slowed,Sable,6.892,0.635,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, every hit",slowed,Hilde,0.418,0.321,4.655,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, every hit",slowed,Browndog,1.528,0.29,4.388,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, every hit",slowed,Carrick,1.629,0.336,4.28,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1, every hit",slowed,Sable,3.08,0.397,7.036,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Hilde,0.436,0.26,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog,0.653,0.287,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Carrick,0.513,0.273,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 1 on the boss, first turn",aim_slowed,Sable,0.77,0.318,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Hilde,6.724,0.675,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog,6.909,0.667,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Carrick,8.19,0.697,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"slowed 4 on the boss, first turn",aim_slowed,Sable,11.349,0.773,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, first hit",harried,Hilde,0.924,0.323,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, first hit",harried,Browndog,0.786,0.313,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, first hit",harried,Carrick,0.642,0.307,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, first hit",harried,Sable,0.527,0.307,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"harried 2, first hit",harried,Hilde,1.766,0.374,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"harried 2, first hit",harried,Browndog,1.132,0.34,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"harried 2, first hit",harried,Carrick,1.045,0.343,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"harried 2, first hit",harried,Sable,1.092,0.35,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"harried 3, first hit",harried,Hilde,2.312,0.376,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"harried 3, first hit",harried,Browndog,1.661,0.335,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"harried 3, first hit",harried,Carrick,1.37,0.367,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"harried 3, first hit",harried,Sable,1.405,0.369,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4, first hit",harried,Hilde,3.073,0.379,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4, first hit",harried,Browndog,2.021,0.358,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4, first hit",harried,Carrick,1.636,0.371,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4, first hit",harried,Sable,1.514,0.399,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"harried 6, first hit",harried,Hilde,3.903,0.413,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"harried 6, first hit",harried,Browndog,2.821,0.388,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"harried 6, first hit",harried,Carrick,2.261,0.377,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"harried 6, first hit",harried,Sable,2.56,0.416,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, every hit",harried,Hilde,1.785,0.381,4.564,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, every hit",harried,Browndog,1.799,0.36,4.442,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, every hit",harried,Carrick,1.584,0.348,4.248,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1, every hit",harried,Sable,2.422,0.377,7.212,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Hilde,1.106,0.353,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog,1.342,0.329,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Carrick,1.241,0.323,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"harried 1 on the boss, first turn",aim_harried,Sable,2.289,0.505,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Hilde,3.222,0.396,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog,2.35,0.386,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Carrick,2.375,0.398,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"harried 4 on the boss, first turn",aim_harried,Sable,3.941,0.513,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, first hit",vulnerable,Hilde,0.075,0.048,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, first hit",vulnerable,Browndog,0.0,0.0,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, first hit",vulnerable,Carrick,0.047,0.024,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, first hit",vulnerable,Sable,0.0,0.0,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 2, first hit",vulnerable,Hilde,0.098,0.054,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 2, first hit",vulnerable,Browndog,0.0,0.0,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 2, first hit",vulnerable,Carrick,0.082,0.038,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 2, first hit",vulnerable,Sable,0.049,0.038,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 3, first hit",vulnerable,Hilde,0.114,0.06,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 3, first hit",vulnerable,Browndog,0.023,0.014,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 3, first hit",vulnerable,Carrick,0.049,0.051,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 3, first hit",vulnerable,Sable,0.072,0.042,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4, first hit",vulnerable,Hilde,0.203,0.089,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4, first hit",vulnerable,Browndog,0.005,0.021,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4, first hit",vulnerable,Carrick,0.07,0.055,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4, first hit",vulnerable,Sable,0.093,0.052,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 6, first hit",vulnerable,Hilde,0.189,0.094,0.997,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 6, first hit",vulnerable,Browndog,0.049,0.03,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 6, first hit",vulnerable,Carrick,0.023,0.06,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 6, first hit",vulnerable,Sable,0.114,0.056,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, every hit",vulnerable,Hilde,0.131,0.057,4.567,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, every hit",vulnerable,Browndog,0.0,0.0,4.47,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, every hit",vulnerable,Carrick,0.086,0.029,4.231,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1, every hit",vulnerable,Sable,0.056,0.022,7.342,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hilde,0.014,0.05,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog,0.091,0.061,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Carrick,0.009,0.007,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hilde,0.173,0.079,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog,0.285,0.098,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Carrick,0.17,0.067,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Sable,0.18,0.081,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1, first hit",taunt,Hilde,-0.315,0.327,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1, first hit",taunt,Browndog,0.667,0.212,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1, first hit",taunt,Carrick,-1.377,0.399,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1, first hit",taunt,Sable,0.233,0.461,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4, first hit",taunt,Hilde,-0.028,0.366,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4, first hit",taunt,Browndog,1.874,0.318,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4, first hit",taunt,Carrick,-1.601,0.496,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4, first hit",taunt,Sable,-0.329,0.565,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Hilde,2.102,0.543,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog,4.043,0.56,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Carrick,-1.174,0.575,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 1 on the boss, first turn",aim_taunt,Sable,-1.843,0.672,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Hilde,2.791,0.619,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog,7.87,0.616,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Carrick,-4.991,0.727,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"taunt 4 on the boss, first turn",aim_taunt,Sable,-8.787,0.861,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1, first hit",fright,Hilde,0.098,0.244,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1, first hit",fright,Browndog,-3.162,0.394,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1, first hit",fright,Carrick,-0.051,0.192,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1, first hit",fright,Sable,-0.028,0.305,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4, first hit",fright,Hilde,0.975,0.349,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4, first hit",fright,Browndog,-3.117,0.449,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4, first hit",fright,Carrick,0.231,0.24,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4, first hit",fright,Sable,0.303,0.306,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Hilde,0.362,0.377,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog,-0.084,0.44,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Carrick,0.877,0.353,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"fright 1 on the boss, first turn",aim_fright,Sable,0.726,0.341,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Hilde,1.937,0.482,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog,-0.511,0.527,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Carrick,1.869,0.417,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"fright 4 on the boss, first turn",aim_fright,Sable,1.346,0.417,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, first hit",bleeding,Hilde,0.394,0.127,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, first hit",bleeding,Browndog,0.336,0.137,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, first hit",bleeding,Carrick,0.187,0.102,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, first hit",bleeding,Sable,0.504,0.198,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 4, first hit",bleeding,Hilde,1.535,0.258,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 4, first hit",bleeding,Browndog,1.556,0.269,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 4, first hit",bleeding,Carrick,1.727,0.28,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 4, first hit",bleeding,Sable,1.897,0.323,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, every hit",bleeding,Hilde,1.797,0.233,4.503,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, every hit",bleeding,Browndog,1.283,0.199,4.333,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, every hit",bleeding,Carrick,1.218,0.19,4.142,0.857,8.12,0.063
+1,A,standard,1.75,"bleeding 1, every hit",bleeding,Sable,1.927,0.276,6.953,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 1, first hit",necrotic,Hilde,0.25,0.123,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 1, first hit",necrotic,Browndog,0.287,0.1,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 1, first hit",necrotic,Carrick,0.471,0.13,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 1, first hit",necrotic,Sable,0.404,0.134,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 4, first hit",necrotic,Hilde,0.462,0.156,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 4, first hit",necrotic,Browndog,0.406,0.109,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 4, first hit",necrotic,Carrick,0.574,0.145,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"necrotic 4, first hit",necrotic,Sable,0.569,0.167,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, first hit",weak_fire,Hilde,0.0,0.0,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, first hit",weak_fire,Browndog,0.0,0.0,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, first hit",weak_fire,Carrick,0.0,0.0,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, first hit",weak_fire,Sable,0.0,0.0,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4, first hit",weak_fire,Hilde,0.0,0.0,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4, first hit",weak_fire,Browndog,0.0,0.0,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4, first hit",weak_fire,Carrick,0.0,0.0,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4, first hit",weak_fire,Sable,0.0,0.0,0.991,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, every hit",weak_fire,Hilde,0.0,0.0,4.562,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, every hit",weak_fire,Browndog,0.0,0.0,4.47,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, every hit",weak_fire,Carrick,0.0,0.0,4.239,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1, every hit",weak_fire,Sable,0.0,0.0,7.344,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, every hit",badluck,Hilde,4.134,0.483,4.662,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, every hit",badluck,Browndog,4.421,0.481,4.62,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, every hit",badluck,Carrick,5.308,0.488,4.232,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, every hit",badluck,Sable,7.912,0.534,7.349,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Hilde,1.568,0.538,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog,1.617,0.521,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Carrick,1.526,0.561,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1 on the boss, first turn",aim_badluck,Sable,2.753,0.612,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, first turn",hasted,Hilde,2.662,0.462,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, first turn",hasted,Browndog,1.584,0.366,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, first turn",hasted,Carrick,0.59,0.576,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, first turn",hasted,Sable,0.847,0.733,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 2, first turn",hasted,Hilde,3.194,0.568,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 2, first turn",hasted,Browndog,2.399,0.395,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 2, first turn",hasted,Carrick,0.726,0.582,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 2, first turn",hasted,Sable,0.735,0.727,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 4, first turn",hasted,Hilde,4.753,0.599,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 4, first turn",hasted,Browndog,2.599,0.423,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 4, first turn",hasted,Carrick,0.191,0.581,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 4, first turn",hasted,Sable,0.625,0.722,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 6, first turn",hasted,Hilde,5.609,0.604,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 6, first turn",hasted,Browndog,3.224,0.431,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 6, first turn",hasted,Carrick,0.422,0.582,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 6, first turn",hasted,Sable,0.553,0.732,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, every turn",hasted,Hilde,7.063,0.537,6.141,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, every turn",hasted,Browndog,3.514,0.432,6.788,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, every turn",hasted,Carrick,0.595,0.585,6.611,0.857,8.12,0.063
+1,A,standard,1.75,"hasted 1, every turn",hasted,Sable,0.497,0.73,6.952,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, first turn",protected,Hilde,1.974,0.231,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, first turn",protected,Browndog,-0.73,0.35,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, first turn",protected,Carrick,0.754,0.27,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, first turn",protected,Sable,0.614,0.23,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"protected 4, first turn",protected,Hilde,7.448,0.352,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"protected 4, first turn",protected,Browndog,4.676,0.323,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"protected 4, first turn",protected,Carrick,3.95,0.391,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"protected 4, first turn",protected,Sable,4.078,0.426,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, every turn",protected,Hilde,8.488,0.36,7.014,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, every turn",protected,Browndog,3.127,0.327,7.383,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, every turn",protected,Carrick,3.311,0.364,6.728,0.857,8.12,0.063
+1,A,standard,1.75,"protected 1, every turn",protected,Sable,2.665,0.346,7.091,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, first turn",ward_fire,Hilde,0.565,0.113,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, first turn",ward_fire,Browndog,0.667,0.126,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, first turn",ward_fire,Carrick,0.215,0.06,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, first turn",ward_fire,Sable,0.007,0.007,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 4, first turn",ward_fire,Hilde,0.854,0.133,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 4, first turn",ward_fire,Browndog,0.847,0.158,0.995,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 4, first turn",ward_fire,Carrick,0.287,0.061,0.998,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 4, first turn",ward_fire,Sable,0.009,0.009,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, every turn",ward_fire,Hilde,0.621,0.116,6.7,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, every turn",ward_fire,Browndog,0.707,0.13,7.146,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, every turn",ward_fire,Carrick,0.222,0.06,6.61,0.857,8.12,0.063
+1,A,standard,1.75,"ward_fire 1, every turn",ward_fire,Sable,0.007,0.007,6.964,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, every turn",goodluck,Hilde,4.498,0.441,5.596,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, every turn",goodluck,Browndog,5.401,0.449,6.496,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, every turn",goodluck,Carrick,2.926,0.394,6.069,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, every turn",goodluck,Sable,5.999,0.624,6.41,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, first attack",goodluck,Hilde,1.064,0.413,1.0,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, first attack",goodluck,Browndog,2.021,0.421,0.99,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, first attack",goodluck,Carrick,0.31,0.345,0.99,0.857,8.12,0.063
+1,A,standard,1.75,"goodluck 1, first attack",goodluck,Sable,3.348,0.619,0.999,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, first hit",badluck,Hilde,0.315,0.393,0.996,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, first hit",badluck,Browndog,0.352,0.411,0.981,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, first hit",badluck,Carrick,0.73,0.412,0.971,0.857,8.12,0.063
+1,A,standard,1.75,"badluck 1, first hit",badluck,Sable,1.087,0.487,0.991,0.857,8.12,0.063
+1,A,standard,1.75,Accuracy +1,stat,Hilde,2.179,0.328,,0.857,8.12,0.063
+1,A,standard,1.75,Accuracy +1,stat,Browndog,1.792,0.248,,0.857,8.12,0.063
+1,A,standard,1.75,Accuracy +1,stat,Carrick,2.235,0.311,,0.857,8.12,0.063
+1,A,standard,1.75,Accuracy +1,stat,Sable,3.259,0.443,,0.857,8.12,0.063
+1,A,standard,1.75,Damage +1,stat,Hilde,5.07,0.453,,0.857,8.12,0.063
+1,A,standard,1.75,Damage +1,stat,Browndog,3.994,0.342,,0.857,8.12,0.063
+1,A,standard,1.75,Damage +1,stat,Carrick,4.995,0.455,,0.857,8.12,0.063
+1,A,standard,1.75,Damage +1,stat,Sable,7.252,0.525,,0.857,8.12,0.063
+1,A,standard,1.75,Parry/Dodge +1,stat,Hilde,4.134,0.295,,0.857,8.12,0.063
+1,A,standard,1.75,Parry/Dodge +1,stat,Browndog,6.388,0.362,,0.857,8.12,0.063
+1,A,standard,1.75,Parry/Dodge +1,stat,Carrick,1.449,0.22,,0.857,8.12,0.063
+1,A,standard,1.75,Parry/Dodge +1,stat,Sable,1.339,0.244,,0.857,8.12,0.063
+1,A,standard,1.75,Autoswing,stat,Hilde,3.605,0.579,,0.857,8.12,0.063
+1,A,standard,1.75,Autoswing,stat,Browndog,2.7,0.548,,0.857,8.12,0.063
+1,A,standard,1.75,Autoswing,stat,Carrick,1.423,0.477,,0.857,8.12,0.063
+1,A,standard,1.75,Autoswing,stat,Sable,5.684,0.696,,0.857,8.12,0.063
+1,A,horde,1.25,"crippled 1, first hit",crippled,Hilde,0.046,0.046,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, first hit",crippled,Browndog,0.605,0.691,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, first hit",crippled,Carrick,0.57,0.531,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, first hit",crippled,Sable,-0.228,0.276,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 2, first hit",crippled,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 2, first hit",crippled,Browndog,0.593,0.737,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 2, first hit",crippled,Carrick,0.388,0.481,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 2, first hit",crippled,Sable,-0.171,0.275,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 3, first hit",crippled,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 3, first hit",crippled,Browndog,0.536,0.751,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 3, first hit",crippled,Carrick,0.582,0.515,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 3, first hit",crippled,Sable,-0.171,0.275,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4, first hit",crippled,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4, first hit",crippled,Browndog,0.662,0.757,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4, first hit",crippled,Carrick,0.605,0.52,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4, first hit",crippled,Sable,-0.171,0.275,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 6, first hit",crippled,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 6, first hit",crippled,Browndog,0.673,0.758,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 6, first hit",crippled,Carrick,0.605,0.52,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 6, first hit",crippled,Sable,-0.171,0.275,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, every hit",crippled,Hilde,0.194,0.329,3.394,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, every hit",crippled,Browndog,1.209,0.79,2.618,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, every hit",crippled,Carrick,0.856,0.6,1.482,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1, every hit",crippled,Sable,0.16,0.57,2.52,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1 on the boss, first turn",aim_crippled,Hilde,-0.639,0.545,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1 on the boss, first turn",aim_crippled,Browndog,0.0,0.722,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1 on the boss, first turn",aim_crippled,Carrick,-0.616,0.74,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 1 on the boss, first turn",aim_crippled,Sable,-0.65,0.306,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4 on the boss, first turn",aim_crippled,Hilde,-0.228,0.666,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4 on the boss, first turn",aim_crippled,Browndog,0.73,0.701,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4 on the boss, first turn",aim_crippled,Carrick,0.319,0.841,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"crippled 4 on the boss, first turn",aim_crippled,Sable,-0.513,0.308,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, first hit",slowed,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, first hit",slowed,Browndog,0.308,0.582,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, first hit",slowed,Carrick,-0.274,0.259,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, first hit",slowed,Sable,0.091,0.205,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 2, first hit",slowed,Hilde,-0.137,0.137,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 2, first hit",slowed,Browndog,0.753,0.728,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 2, first hit",slowed,Carrick,-0.16,0.416,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 2, first hit",slowed,Sable,0.046,0.448,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 3, first hit",slowed,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 3, first hit",slowed,Browndog,1.472,0.819,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 3, first hit",slowed,Carrick,0.103,0.472,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 3, first hit",slowed,Sable,-0.411,0.371,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4, first hit",slowed,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4, first hit",slowed,Browndog,1.62,0.824,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4, first hit",slowed,Carrick,0.776,0.474,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4, first hit",slowed,Sable,-0.171,0.672,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 6, first hit",slowed,Hilde,0.034,0.034,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 6, first hit",slowed,Browndog,1.894,0.863,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 6, first hit",slowed,Carrick,0.411,0.559,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 6, first hit",slowed,Sable,1.494,0.624,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, every hit",slowed,Hilde,0.068,0.133,3.386,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, every hit",slowed,Browndog,0.171,0.714,2.638,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, every hit",slowed,Carrick,-0.148,0.324,1.478,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1, every hit",slowed,Sable,1.107,0.486,2.52,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1 on the boss, first turn",aim_slowed,Hilde,-0.114,0.747,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1 on the boss, first turn",aim_slowed,Browndog,1.243,0.902,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1 on the boss, first turn",aim_slowed,Carrick,1.46,0.914,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 1 on the boss, first turn",aim_slowed,Sable,-0.73,0.714,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4 on the boss, first turn",aim_slowed,Hilde,6.651,1.626,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4 on the boss, first turn",aim_slowed,Browndog,9.606,1.762,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4 on the boss, first turn",aim_slowed,Carrick,7.837,1.768,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"slowed 4 on the boss, first turn",aim_slowed,Sable,12.994,2.339,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, first hit",harried,Hilde,0.011,0.026,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, first hit",harried,Browndog,0.068,0.154,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, first hit",harried,Carrick,-0.194,0.311,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, first hit",harried,Sable,0.262,0.405,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"harried 2, first hit",harried,Hilde,-0.068,0.094,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 2, first hit",harried,Browndog,-0.08,0.262,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"harried 2, first hit",harried,Carrick,0.411,0.271,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"harried 2, first hit",harried,Sable,0.046,0.381,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"harried 3, first hit",harried,Hilde,-0.023,0.016,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 3, first hit",harried,Browndog,-0.091,0.284,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"harried 3, first hit",harried,Carrick,-0.125,0.422,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"harried 3, first hit",harried,Sable,-0.068,0.216,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4, first hit",harried,Hilde,0.057,0.069,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4, first hit",harried,Browndog,0.194,0.192,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4, first hit",harried,Carrick,0.262,0.386,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4, first hit",harried,Sable,0.297,0.413,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"harried 6, first hit",harried,Hilde,0.057,0.05,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 6, first hit",harried,Browndog,0.262,0.237,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"harried 6, first hit",harried,Carrick,0.171,0.363,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"harried 6, first hit",harried,Sable,0.114,0.395,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, every hit",harried,Hilde,-0.011,0.061,3.394,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, every hit",harried,Browndog,-0.011,0.323,2.648,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, every hit",harried,Carrick,0.023,0.296,1.478,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1, every hit",harried,Sable,0.342,0.462,2.504,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1 on the boss, first turn",aim_harried,Hilde,0.89,1.064,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1 on the boss, first turn",aim_harried,Browndog,3.08,1.135,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1 on the boss, first turn",aim_harried,Carrick,4.461,0.985,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"harried 1 on the boss, first turn",aim_harried,Sable,6.081,2.194,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4 on the boss, first turn",aim_harried,Hilde,3.993,1.192,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4 on the boss, first turn",aim_harried,Browndog,6.081,1.317,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4 on the boss, first turn",aim_harried,Carrick,7.815,1.213,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"harried 4 on the boss, first turn",aim_harried,Sable,12.23,2.263,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, first hit",vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, first hit",vulnerable,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, first hit",vulnerable,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, first hit",vulnerable,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 2, first hit",vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 2, first hit",vulnerable,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 2, first hit",vulnerable,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 2, first hit",vulnerable,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 3, first hit",vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 3, first hit",vulnerable,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 3, first hit",vulnerable,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 3, first hit",vulnerable,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4, first hit",vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4, first hit",vulnerable,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4, first hit",vulnerable,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4, first hit",vulnerable,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 6, first hit",vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 6, first hit",vulnerable,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 6, first hit",vulnerable,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 6, first hit",vulnerable,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, every hit",vulnerable,Hilde,0.0,0.0,3.38,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, every hit",vulnerable,Browndog,0.0,0.0,2.648,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, every hit",vulnerable,Carrick,0.0,0.0,1.46,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1, every hit",vulnerable,Sable,0.0,0.0,2.504,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog,0.947,0.42,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Carrick,0.205,0.153,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hilde,0.228,0.292,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog,1.221,0.503,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Carrick,0.445,0.328,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Sable,0.08,0.061,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1, first hit",taunt,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1, first hit",taunt,Browndog,0.924,0.407,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1, first hit",taunt,Carrick,-0.491,0.467,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1, first hit",taunt,Sable,-0.559,0.524,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4, first hit",taunt,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4, first hit",taunt,Browndog,0.821,0.36,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4, first hit",taunt,Carrick,-0.376,0.539,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4, first hit",taunt,Sable,-0.285,0.521,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1 on the boss, first turn",aim_taunt,Hilde,0.376,1.372,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1 on the boss, first turn",aim_taunt,Browndog,3.388,1.608,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1 on the boss, first turn",aim_taunt,Carrick,-2.92,1.532,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 1 on the boss, first turn",aim_taunt,Sable,-1.928,1.246,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4 on the boss, first turn",aim_taunt,Hilde,1.129,1.418,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4 on the boss, first turn",aim_taunt,Browndog,4.757,1.548,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4 on the boss, first turn",aim_taunt,Carrick,-2.681,1.55,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"taunt 4 on the boss, first turn",aim_taunt,Sable,-1.186,1.312,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1, first hit",fright,Hilde,-0.137,0.137,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1, first hit",fright,Browndog,-0.684,0.737,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1, first hit",fright,Carrick,0.24,0.42,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1, first hit",fright,Sable,-0.023,0.459,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4, first hit",fright,Hilde,-0.137,0.137,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4, first hit",fright,Browndog,-0.639,0.768,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4, first hit",fright,Carrick,0.137,0.396,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4, first hit",fright,Sable,-0.023,0.459,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1 on the boss, first turn",aim_fright,Hilde,0.684,1.005,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1 on the boss, first turn",aim_fright,Browndog,-1.403,1.178,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1 on the boss, first turn",aim_fright,Carrick,-3.833,1.47,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"fright 1 on the boss, first turn",aim_fright,Sable,-3.035,1.251,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4 on the boss, first turn",aim_fright,Hilde,0.513,1.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4 on the boss, first turn",aim_fright,Browndog,-0.913,1.13,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4 on the boss, first turn",aim_fright,Carrick,-3.594,1.513,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"fright 4 on the boss, first turn",aim_fright,Sable,-3.08,1.266,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, first hit",bleeding,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, first hit",bleeding,Browndog,1.449,0.432,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, first hit",bleeding,Carrick,-0.057,0.083,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, first hit",bleeding,Sable,0.262,0.166,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 4, first hit",bleeding,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 4, first hit",bleeding,Browndog,2.875,0.63,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 4, first hit",bleeding,Carrick,0.787,0.464,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 4, first hit",bleeding,Sable,1.962,0.626,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, every hit",bleeding,Hilde,0.114,0.097,3.382,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, every hit",bleeding,Browndog,1.985,0.587,2.532,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, every hit",bleeding,Carrick,0.673,0.334,1.468,0.701,5.84,0.126
+1,A,horde,1.25,"bleeding 1, every hit",bleeding,Sable,0.582,0.378,2.476,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 1, first hit",necrotic,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 1, first hit",necrotic,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 1, first hit",necrotic,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 1, first hit",necrotic,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 4, first hit",necrotic,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 4, first hit",necrotic,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 4, first hit",necrotic,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"necrotic 4, first hit",necrotic,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, first hit",weak_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, first hit",weak_fire,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, first hit",weak_fire,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, first hit",weak_fire,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4, first hit",weak_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4, first hit",weak_fire,Browndog,0.0,0.0,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4, first hit",weak_fire,Carrick,0.0,0.0,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4, first hit",weak_fire,Sable,0.0,0.0,0.918,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, every hit",weak_fire,Hilde,0.0,0.0,3.38,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, every hit",weak_fire,Browndog,0.0,0.0,2.648,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, every hit",weak_fire,Carrick,0.0,0.0,1.46,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1, every hit",weak_fire,Sable,0.0,0.0,2.504,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, every hit",badluck,Hilde,0.194,0.329,3.394,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, every hit",badluck,Browndog,1.209,0.79,2.618,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, every hit",badluck,Carrick,0.787,0.602,1.48,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, every hit",badluck,Sable,0.365,0.596,2.522,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1 on the boss, first turn",aim_badluck,Hilde,-0.719,0.745,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1 on the boss, first turn",aim_badluck,Browndog,0.023,0.816,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1 on the boss, first turn",aim_badluck,Carrick,-0.319,0.865,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1 on the boss, first turn",aim_badluck,Sable,-0.65,0.481,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, first turn",hasted,Hilde,2.818,1.535,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, first turn",hasted,Browndog,2.555,0.868,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, first turn",hasted,Carrick,-2.978,1.629,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, first turn",hasted,Sable,0.411,2.461,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 2, first turn",hasted,Hilde,2.156,1.883,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 2, first turn",hasted,Browndog,1.472,1.136,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 2, first turn",hasted,Carrick,-2.384,1.656,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 2, first turn",hasted,Sable,0.89,2.431,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 4, first turn",hasted,Hilde,-2.772,2.095,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 4, first turn",hasted,Browndog,1.917,1.219,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 4, first turn",hasted,Carrick,-2.293,1.668,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 4, first turn",hasted,Sable,0.103,2.423,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 6, first turn",hasted,Hilde,-3.229,2.11,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 6, first turn",hasted,Browndog,2.202,1.223,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 6, first turn",hasted,Carrick,-2.065,1.677,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 6, first turn",hasted,Sable,0.171,2.424,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, every turn",hasted,Hilde,5.499,1.641,4.838,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, every turn",hasted,Browndog,4.746,0.989,4.88,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, every turn",hasted,Carrick,-2.065,1.677,3.414,0.701,5.84,0.126
+1,A,horde,1.25,"hasted 1, every turn",hasted,Sable,0.171,2.424,3.58,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, first turn",protected,Hilde,0.376,0.547,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, first turn",protected,Browndog,-1.027,0.953,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, first turn",protected,Carrick,1.848,1.007,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, first turn",protected,Sable,-0.582,0.924,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"protected 4, first turn",protected,Hilde,3.673,0.847,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"protected 4, first turn",protected,Browndog,3.08,0.745,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"protected 4, first turn",protected,Carrick,8.796,1.766,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"protected 4, first turn",protected,Sable,10.188,2.007,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, every turn",protected,Hilde,4.004,0.759,5.386,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, every turn",protected,Browndog,2.715,0.864,5.184,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, every turn",protected,Carrick,6.788,1.159,3.662,0.701,5.84,0.126
+1,A,horde,1.25,"protected 1, every turn",protected,Sable,5.852,1.272,3.7,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, first turn",ward_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, first turn",ward_fire,Browndog,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, first turn",ward_fire,Carrick,0.0,0.0,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, first turn",ward_fire,Sable,0.0,0.0,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 4, first turn",ward_fire,Hilde,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 4, first turn",ward_fire,Browndog,0.0,0.0,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 4, first turn",ward_fire,Carrick,0.0,0.0,0.986,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 4, first turn",ward_fire,Sable,0.0,0.0,0.998,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, every turn",ward_fire,Hilde,0.0,0.0,5.108,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, every turn",ward_fire,Browndog,0.0,0.0,5.108,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, every turn",ward_fire,Carrick,0.0,0.0,3.474,0.701,5.84,0.126
+1,A,horde,1.25,"ward_fire 1, every turn",ward_fire,Sable,0.0,0.0,3.546,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, every turn",goodluck,Hilde,4.609,1.043,4.338,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, every turn",goodluck,Browndog,9.708,1.331,4.46,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, every turn",goodluck,Carrick,5.864,1.01,2.85,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, every turn",goodluck,Sable,8.031,2.082,3.162,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, first attack",goodluck,Hilde,0.502,0.991,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, first attack",goodluck,Browndog,3.388,1.236,0.992,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, first attack",goodluck,Carrick,2.841,0.827,0.898,0.701,5.84,0.126
+1,A,horde,1.25,"goodluck 1, first attack",goodluck,Sable,3.445,2.051,0.99,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, first hit",badluck,Hilde,0.046,0.046,1.0,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, first hit",badluck,Browndog,0.605,0.691,0.956,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, first hit",badluck,Carrick,0.57,0.531,0.702,0.701,5.84,0.126
+1,A,horde,1.25,"badluck 1, first hit",badluck,Sable,-0.228,0.276,0.918,0.701,5.84,0.126
+1,A,horde,1.25,Accuracy +1,stat,Hilde,3.696,0.763,,0.701,5.84,0.126
+1,A,horde,1.25,Accuracy +1,stat,Browndog,4.666,0.873,,0.701,5.84,0.126
+1,A,horde,1.25,Accuracy +1,stat,Carrick,3.4,0.817,,0.701,5.84,0.126
+1,A,horde,1.25,Accuracy +1,stat,Sable,4.175,1.43,,0.701,5.84,0.126
+1,A,horde,1.25,Damage +1,stat,Hilde,1.517,0.463,,0.701,5.84,0.126
+1,A,horde,1.25,Damage +1,stat,Browndog,9.617,1.238,,0.701,5.84,0.126
+1,A,horde,1.25,Damage +1,stat,Carrick,7.94,1.194,,0.701,5.84,0.126
+1,A,horde,1.25,Damage +1,stat,Sable,17.226,2.139,,0.701,5.84,0.126
+1,A,horde,1.25,Parry/Dodge +1,stat,Hilde,2.327,0.513,,0.701,5.84,0.126
+1,A,horde,1.25,Parry/Dodge +1,stat,Browndog,2.829,0.826,,0.701,5.84,0.126
+1,A,horde,1.25,Parry/Dodge +1,stat,Carrick,3.126,1.269,,0.701,5.84,0.126
+1,A,horde,1.25,Parry/Dodge +1,stat,Sable,5.419,1.125,,0.701,5.84,0.126
+1,A,horde,1.25,Autoswing,stat,Hilde,-4.084,1.217,,0.701,5.84,0.126
+1,A,horde,1.25,Autoswing,stat,Browndog,3.525,1.601,,0.701,5.84,0.126
+1,A,horde,1.25,Autoswing,stat,Carrick,1.529,1.266,,0.701,5.84,0.126
+1,A,horde,1.25,Autoswing,stat,Sable,1.141,2.178,,0.701,5.84,0.126
+1,A,elites,1.75,"crippled 1, first hit",crippled,Hilde,0.781,1.686,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, first hit",crippled,Browndog,1.826,1.55,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, first hit",crippled,Carrick,2.14,1.494,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, first hit",crippled,Sable,2.335,1.59,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 2, first hit",crippled,Hilde,3.185,1.544,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 2, first hit",crippled,Browndog,3.983,1.486,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 2, first hit",crippled,Carrick,3.372,1.519,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 2, first hit",crippled,Sable,3.04,1.494,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 3, first hit",crippled,Hilde,6.318,1.658,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 3, first hit",crippled,Browndog,7.448,1.545,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 3, first hit",crippled,Carrick,7.244,1.577,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 3, first hit",crippled,Sable,4.51,1.667,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4, first hit",crippled,Hilde,9.478,1.527,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4, first hit",crippled,Browndog,8.747,1.506,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4, first hit",crippled,Carrick,9.766,1.511,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4, first hit",crippled,Sable,6.463,1.584,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 6, first hit",crippled,Hilde,11.236,1.6,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 6, first hit",crippled,Browndog,11.703,1.567,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 6, first hit",crippled,Carrick,11.626,1.521,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 6, first hit",crippled,Sable,7.253,1.641,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, every hit",crippled,Hilde,8.323,1.59,4.938,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, every hit",crippled,Browndog,10.887,1.634,5.758,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, every hit",crippled,Carrick,12.0,1.555,6.428,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1, every hit",crippled,Sable,16.866,1.577,11.278,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Hilde,0.442,1.726,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog,1.138,1.752,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Carrick,1.631,1.758,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 1 on the boss, first turn",aim_crippled,Sable,1.223,1.817,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Hilde,10.582,1.573,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog,8.866,1.56,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Carrick,9.809,1.599,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"crippled 4 on the boss, first turn",aim_crippled,Sable,10.14,1.628,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, first hit",slowed,Hilde,-0.603,0.982,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, first hit",slowed,Browndog,0.246,0.896,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, first hit",slowed,Carrick,1.563,0.895,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, first hit",slowed,Sable,1.919,0.883,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 2, first hit",slowed,Hilde,-0.994,1.151,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 2, first hit",slowed,Browndog,0.433,1.132,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 2, first hit",slowed,Carrick,1.962,1.063,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 2, first hit",slowed,Sable,3.575,1.208,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 3, first hit",slowed,Hilde,0.314,1.419,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 3, first hit",slowed,Browndog,2.047,1.308,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 3, first hit",slowed,Carrick,3.193,1.267,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 3, first hit",slowed,Sable,4.365,1.42,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4, first hit",slowed,Hilde,5.444,1.525,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4, first hit",slowed,Browndog,5.563,1.535,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4, first hit",slowed,Carrick,6.921,1.381,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4, first hit",slowed,Sable,8.374,1.513,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 6, first hit",slowed,Hilde,12.416,1.419,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 6, first hit",slowed,Browndog,12.459,1.378,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 6, first hit",slowed,Carrick,11.924,1.307,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 6, first hit",slowed,Sable,11.592,1.43,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, every hit",slowed,Hilde,1.809,1.213,5.24,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, every hit",slowed,Browndog,3.728,1.194,5.246,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, every hit",slowed,Carrick,7.185,1.223,6.644,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1, every hit",slowed,Sable,11.04,1.32,10.192,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Hilde,0.459,1.014,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog,-0.323,1.114,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Carrick,0.977,1.073,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 1 on the boss, first turn",aim_slowed,Sable,1.325,1.078,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Hilde,10.82,1.734,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog,12.357,1.673,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Carrick,10.913,1.594,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"slowed 4 on the boss, first turn",aim_slowed,Sable,12.28,1.737,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, first hit",harried,Hilde,1.682,0.96,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, first hit",harried,Browndog,0.535,0.954,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, first hit",harried,Carrick,0.688,0.673,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, first hit",harried,Sable,0.841,0.784,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 2, first hit",harried,Hilde,0.875,0.814,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 2, first hit",harried,Browndog,1.945,0.844,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"harried 2, first hit",harried,Carrick,1.308,0.823,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 2, first hit",harried,Sable,1.418,0.866,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 3, first hit",harried,Hilde,2.921,0.893,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 3, first hit",harried,Browndog,4.034,0.91,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"harried 3, first hit",harried,Carrick,2.31,0.77,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 3, first hit",harried,Sable,0.662,0.764,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4, first hit",harried,Hilde,4.535,0.994,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4, first hit",harried,Browndog,4.391,0.951,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4, first hit",harried,Carrick,3.355,0.887,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4, first hit",harried,Sable,2.862,0.867,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 6, first hit",harried,Hilde,5.41,1.018,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 6, first hit",harried,Browndog,5.291,0.939,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"harried 6, first hit",harried,Carrick,3.686,0.922,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 6, first hit",harried,Sable,2.65,0.783,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, every hit",harried,Hilde,2.191,1.011,4.862,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, every hit",harried,Browndog,3.473,0.943,5.208,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, every hit",harried,Carrick,2.429,0.866,6.458,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1, every hit",harried,Sable,3.822,0.918,11.018,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Hilde,2.251,0.926,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog,2.335,1.1,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Carrick,1.631,0.866,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 1 on the boss, first turn",aim_harried,Sable,1.41,1.207,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Hilde,4.824,1.011,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog,6.242,1.121,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Carrick,3.439,0.99,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"harried 4 on the boss, first turn",aim_harried,Sable,4.34,1.048,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, first hit",vulnerable,Hilde,0.0,0.055,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, first hit",vulnerable,Browndog,0.0,0.0,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, first hit",vulnerable,Carrick,0.0,0.11,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, first hit",vulnerable,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 2, first hit",vulnerable,Hilde,-0.662,0.364,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 2, first hit",vulnerable,Browndog,-0.042,0.065,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 2, first hit",vulnerable,Carrick,-0.476,0.342,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 2, first hit",vulnerable,Sable,0.119,0.111,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 3, first hit",vulnerable,Hilde,-0.645,0.38,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 3, first hit",vulnerable,Browndog,-0.008,0.121,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 3, first hit",vulnerable,Carrick,-0.561,0.4,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 3, first hit",vulnerable,Sable,-0.187,0.288,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4, first hit",vulnerable,Hilde,-0.501,0.395,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4, first hit",vulnerable,Browndog,0.076,0.148,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4, first hit",vulnerable,Carrick,-0.501,0.409,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4, first hit",vulnerable,Sable,0.093,0.332,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 6, first hit",vulnerable,Hilde,-0.348,0.419,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 6, first hit",vulnerable,Browndog,0.306,0.209,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 6, first hit",vulnerable,Carrick,-0.433,0.484,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 6, first hit",vulnerable,Sable,-0.008,0.483,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, every hit",vulnerable,Hilde,-0.297,0.207,4.934,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, every hit",vulnerable,Browndog,-0.042,0.061,5.276,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, every hit",vulnerable,Carrick,0.153,0.225,6.56,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1, every hit",vulnerable,Sable,0.017,0.156,11.204,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hilde,0.034,0.043,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog,0.144,0.097,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Carrick,-0.017,0.036,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hilde,-0.212,0.348,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog,-0.178,0.358,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Carrick,-0.204,0.35,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Sable,-0.178,0.355,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1, first hit",taunt,Hilde,-2.548,1.118,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1, first hit",taunt,Browndog,1.35,0.972,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1, first hit",taunt,Carrick,0.144,1.691,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1, first hit",taunt,Sable,-2.327,1.839,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4, first hit",taunt,Hilde,-2.769,1.714,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4, first hit",taunt,Browndog,3.159,1.324,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4, first hit",taunt,Carrick,-3.516,1.803,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4, first hit",taunt,Sable,-11.592,2.007,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Hilde,-1.554,0.997,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog,1.631,1.334,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Carrick,2.59,1.79,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 1 on the boss, first turn",aim_taunt,Sable,-6.463,1.997,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Hilde,-2.76,1.688,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog,3.711,1.545,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Carrick,-9.41,1.824,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"taunt 4 on the boss, first turn",aim_taunt,Sable,-29.045,2.158,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1, first hit",fright,Hilde,3.355,1.335,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1, first hit",fright,Browndog,-1.316,1.248,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1, first hit",fright,Carrick,-0.187,0.305,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1, first hit",fright,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4, first hit",fright,Hilde,4.153,1.417,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4, first hit",fright,Browndog,-0.713,1.651,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4, first hit",fright,Carrick,-0.425,0.559,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4, first hit",fright,Sable,0.017,0.027,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Hilde,3.304,1.405,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog,1.605,1.372,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Carrick,-0.229,0.389,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 1 on the boss, first turn",aim_fright,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Hilde,4.705,1.444,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog,5.24,1.555,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Carrick,-0.153,0.514,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"fright 4 on the boss, first turn",aim_fright,Sable,0.017,0.027,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, first hit",bleeding,Hilde,0.832,0.431,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, first hit",bleeding,Browndog,0.985,0.417,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, first hit",bleeding,Carrick,0.849,0.424,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, first hit",bleeding,Sable,1.478,0.421,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 4, first hit",bleeding,Hilde,3.941,0.798,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 4, first hit",bleeding,Browndog,3.321,0.738,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 4, first hit",bleeding,Carrick,3.125,0.771,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 4, first hit",bleeding,Sable,4.059,0.842,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, every hit",bleeding,Hilde,2.667,0.558,4.776,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, every hit",bleeding,Browndog,3.27,0.646,5.076,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, every hit",bleeding,Carrick,3.439,0.695,6.236,0.942,9.27,0.058
+1,A,elites,1.75,"bleeding 1, every hit",bleeding,Sable,5.996,0.86,10.312,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 1, first hit",necrotic,Hilde,0.255,0.336,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 1, first hit",necrotic,Browndog,0.289,0.318,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 1, first hit",necrotic,Carrick,0.204,0.116,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 1, first hit",necrotic,Sable,0.628,0.271,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 4, first hit",necrotic,Hilde,0.484,0.43,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 4, first hit",necrotic,Browndog,0.416,0.374,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 4, first hit",necrotic,Carrick,0.45,0.281,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"necrotic 4, first hit",necrotic,Sable,0.798,0.389,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, first hit",weak_fire,Hilde,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, first hit",weak_fire,Browndog,0.0,0.0,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, first hit",weak_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, first hit",weak_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4, first hit",weak_fire,Hilde,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4, first hit",weak_fire,Browndog,0.0,0.0,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4, first hit",weak_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4, first hit",weak_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, every hit",weak_fire,Hilde,0.0,0.0,4.928,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, every hit",weak_fire,Browndog,0.0,0.0,5.284,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, every hit",weak_fire,Carrick,0.0,0.0,6.552,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1, every hit",weak_fire,Sable,0.0,0.0,11.22,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, every hit",badluck,Hilde,8.535,1.592,4.948,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, every hit",badluck,Browndog,10.862,1.634,5.764,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, every hit",badluck,Carrick,12.263,1.56,6.424,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, every hit",badluck,Sable,16.501,1.571,11.318,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Hilde,0.459,1.726,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog,1.138,1.752,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Carrick,1.622,1.758,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1 on the boss, first turn",aim_badluck,Sable,1.223,1.817,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, first turn",hasted,Hilde,2.471,1.05,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, first turn",hasted,Browndog,0.679,0.78,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, first turn",hasted,Carrick,0.263,1.074,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, first turn",hasted,Sable,-0.883,1.366,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 2, first turn",hasted,Hilde,4.17,1.207,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 2, first turn",hasted,Browndog,0.467,0.979,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 2, first turn",hasted,Carrick,1.342,1.099,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 2, first turn",hasted,Sable,-0.662,1.437,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 4, first turn",hasted,Hilde,6.378,1.35,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 4, first turn",hasted,Browndog,0.501,1.022,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 4, first turn",hasted,Carrick,0.977,1.102,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 4, first turn",hasted,Sable,-0.076,1.433,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 6, first turn",hasted,Hilde,8.119,1.374,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 6, first turn",hasted,Browndog,1.206,1.065,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 6, first turn",hasted,Carrick,0.9,1.114,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 6, first turn",hasted,Sable,-0.645,1.348,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, every turn",hasted,Hilde,9.002,1.382,6.822,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, every turn",hasted,Browndog,2.59,0.948,7.414,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, every turn",hasted,Carrick,1.384,1.131,8.26,0.942,9.27,0.058
+1,A,elites,1.75,"hasted 1, every turn",hasted,Sable,0.382,1.34,9.122,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, first turn",protected,Hilde,0.637,0.805,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, first turn",protected,Browndog,0.348,0.767,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, first turn",protected,Carrick,0.042,0.025,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, first turn",protected,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 4, first turn",protected,Hilde,7.601,1.043,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 4, first turn",protected,Browndog,6.845,0.902,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"protected 4, first turn",protected,Carrick,0.374,0.231,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 4, first turn",protected,Sable,0.017,0.027,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, every turn",protected,Hilde,7.253,1.024,7.776,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, every turn",protected,Browndog,5.902,0.829,7.688,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, every turn",protected,Carrick,1.622,0.399,8.524,0.942,9.27,0.058
+1,A,elites,1.75,"protected 1, every turn",protected,Sable,0.042,0.052,9.1,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, first turn",ward_fire,Hilde,-0.017,0.027,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, first turn",ward_fire,Browndog,0.051,0.051,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, first turn",ward_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, first turn",ward_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 4, first turn",ward_fire,Hilde,0.34,0.264,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 4, first turn",ward_fire,Browndog,1.673,0.48,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 4, first turn",ward_fire,Carrick,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 4, first turn",ward_fire,Sable,0.0,0.0,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, every turn",ward_fire,Hilde,0.577,0.303,7.652,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, every turn",ward_fire,Browndog,2.149,0.522,7.742,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, every turn",ward_fire,Carrick,0.0,0.0,8.396,0.942,9.27,0.058
+1,A,elites,1.75,"ward_fire 1, every turn",ward_fire,Sable,0.0,0.0,9.102,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, every turn",goodluck,Hilde,5.13,0.787,5.994,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, every turn",goodluck,Browndog,5.996,1.067,7.052,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, every turn",goodluck,Carrick,2.794,0.636,7.796,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, every turn",goodluck,Sable,7.083,1.147,8.45,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, first attack",goodluck,Hilde,2.115,0.662,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, first attack",goodluck,Browndog,0.628,1.042,0.998,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, first attack",goodluck,Carrick,0.399,0.564,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"goodluck 1, first attack",goodluck,Sable,2.446,1.218,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, first hit",badluck,Hilde,1.138,1.695,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, first hit",badluck,Browndog,1.877,1.556,0.988,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, first hit",badluck,Carrick,2.633,1.521,1.0,0.942,9.27,0.058
+1,A,elites,1.75,"badluck 1, first hit",badluck,Sable,2.972,1.721,1.0,0.942,9.27,0.058
+1,A,elites,1.75,Accuracy +1,stat,Hilde,1.571,0.403,,0.942,9.27,0.058
+1,A,elites,1.75,Accuracy +1,stat,Browndog,2.972,0.819,,0.942,9.27,0.058
+1,A,elites,1.75,Accuracy +1,stat,Carrick,2.225,0.814,,0.942,9.27,0.058
+1,A,elites,1.75,Accuracy +1,stat,Sable,3.414,0.565,,0.942,9.27,0.058
+1,A,elites,1.75,Damage +1,stat,Hilde,3.754,0.66,,0.942,9.27,0.058
+1,A,elites,1.75,Damage +1,stat,Browndog,5.121,0.755,,0.942,9.27,0.058
+1,A,elites,1.75,Damage +1,stat,Carrick,5.546,0.832,,0.942,9.27,0.058
+1,A,elites,1.75,Damage +1,stat,Sable,6.921,1.316,,0.942,9.27,0.058
+1,A,elites,1.75,Parry/Dodge +1,stat,Hilde,4.246,0.879,,0.942,9.27,0.058
+1,A,elites,1.75,Parry/Dodge +1,stat,Browndog,8.696,1.092,,0.942,9.27,0.058
+1,A,elites,1.75,Parry/Dodge +1,stat,Carrick,1.282,0.374,,0.942,9.27,0.058
+1,A,elites,1.75,Parry/Dodge +1,stat,Sable,0.968,0.435,,0.942,9.27,0.058
+1,A,elites,1.75,Autoswing,stat,Hilde,5.953,1.145,,0.942,9.27,0.058
+1,A,elites,1.75,Autoswing,stat,Browndog,1.885,1.203,,0.942,9.27,0.058
+1,A,elites,1.75,Autoswing,stat,Carrick,1.631,0.893,,0.942,9.27,0.058
+1,A,elites,1.75,Autoswing,stat,Sable,2.471,1.188,,0.942,9.27,0.058
+1,A,boss,1.5,"crippled 1, first hit",crippled,Hilde,4.349,1.702,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, first hit",crippled,Browndog,2.938,1.739,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, first hit",crippled,Carrick,3.654,1.585,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, first hit",crippled,Sable,3.526,1.813,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 2, first hit",crippled,Hilde,6.455,1.715,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 2, first hit",crippled,Browndog,5.994,1.452,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 2, first hit",crippled,Carrick,6.308,1.594,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 2, first hit",crippled,Sable,6.504,1.648,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 3, first hit",crippled,Hilde,8.874,1.685,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 3, first hit",crippled,Browndog,8.796,1.762,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 3, first hit",crippled,Carrick,9.384,1.593,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 3, first hit",crippled,Sable,8.796,1.84,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4, first hit",crippled,Hilde,11.676,1.682,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4, first hit",crippled,Browndog,11.96,1.661,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4, first hit",crippled,Carrick,11.813,1.621,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4, first hit",crippled,Sable,11.186,1.813,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 6, first hit",crippled,Hilde,18.483,1.868,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 6, first hit",crippled,Browndog,16.935,1.758,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 6, first hit",crippled,Carrick,17.249,1.771,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 6, first hit",crippled,Sable,17.582,1.925,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, every hit",crippled,Hilde,8.522,1.883,3.492,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, every hit",crippled,Browndog,11.294,1.877,4.302,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, every hit",crippled,Carrick,13.458,1.675,3.986,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1, every hit",crippled,Sable,23.449,1.961,7.642,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1 on the boss, first turn",aim_crippled,Hilde,6.847,1.855,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1 on the boss, first turn",aim_crippled,Browndog,4.006,2.009,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1 on the boss, first turn",aim_crippled,Carrick,6.974,1.961,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 1 on the boss, first turn",aim_crippled,Sable,4.535,2.052,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4 on the boss, first turn",aim_crippled,Hilde,15.084,1.821,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4 on the boss, first turn",aim_crippled,Browndog,15.221,1.884,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4 on the boss, first turn",aim_crippled,Carrick,13.703,1.859,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"crippled 4 on the boss, first turn",aim_crippled,Sable,15.016,1.955,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, first hit",slowed,Hilde,-0.549,1.325,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, first hit",slowed,Browndog,0.186,1.296,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, first hit",slowed,Carrick,1.89,1.01,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, first hit",slowed,Sable,-1.028,1.506,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 2, first hit",slowed,Hilde,-3.8,1.676,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 2, first hit",slowed,Browndog,-3.546,1.557,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 2, first hit",slowed,Carrick,-2.008,1.434,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 2, first hit",slowed,Sable,0.235,1.818,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 3, first hit",slowed,Hilde,-8.159,1.771,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 3, first hit",slowed,Browndog,-3.183,1.652,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 3, first hit",slowed,Carrick,-3.996,1.578,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 3, first hit",slowed,Sable,-1.195,2.069,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4, first hit",slowed,Hilde,-3.389,1.633,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4, first hit",slowed,Browndog,-2.077,1.677,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4, first hit",slowed,Carrick,-0.833,1.762,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4, first hit",slowed,Sable,0.451,1.995,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 6, first hit",slowed,Hilde,-2.537,1.6,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 6, first hit",slowed,Browndog,0.842,1.605,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 6, first hit",slowed,Carrick,0.656,1.546,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 6, first hit",slowed,Sable,3.761,1.911,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, every hit",slowed,Hilde,-3.702,1.505,3.432,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, every hit",slowed,Browndog,-1.156,1.37,3.832,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, every hit",slowed,Carrick,2.223,1.475,4.0,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1, every hit",slowed,Sable,2.478,1.922,7.764,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1 on the boss, first turn",aim_slowed,Hilde,-0.098,1.37,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1 on the boss, first turn",aim_slowed,Browndog,-0.607,1.335,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1 on the boss, first turn",aim_slowed,Carrick,3.193,1.448,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 1 on the boss, first turn",aim_slowed,Sable,0.431,1.502,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4 on the boss, first turn",aim_slowed,Hilde,0.49,1.88,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4 on the boss, first turn",aim_slowed,Browndog,2.047,1.912,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4 on the boss, first turn",aim_slowed,Carrick,5.534,2.087,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"slowed 4 on the boss, first turn",aim_slowed,Sable,7.229,2.233,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, first hit",harried,Hilde,1.979,0.84,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, first hit",harried,Browndog,2.341,0.855,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, first hit",harried,Carrick,0.784,0.762,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, first hit",harried,Sable,0.852,0.692,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 2, first hit",harried,Hilde,2.39,0.845,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"harried 2, first hit",harried,Browndog,2.674,0.868,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"harried 2, first hit",harried,Carrick,1.998,0.709,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"harried 2, first hit",harried,Sable,1.93,0.778,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 3, first hit",harried,Hilde,3.252,0.867,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"harried 3, first hit",harried,Browndog,5.26,0.962,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"harried 3, first hit",harried,Carrick,2.302,0.773,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"harried 3, first hit",harried,Sable,1.979,0.725,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4, first hit",harried,Hilde,4.124,0.889,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4, first hit",harried,Browndog,4.036,0.938,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4, first hit",harried,Carrick,3.624,0.656,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4, first hit",harried,Sable,1.743,0.816,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 6, first hit",harried,Hilde,4.143,0.889,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"harried 6, first hit",harried,Browndog,4.241,0.981,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"harried 6, first hit",harried,Carrick,4.604,0.812,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"harried 6, first hit",harried,Sable,3.203,0.823,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, every hit",harried,Hilde,4.084,0.833,3.404,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, every hit",harried,Browndog,3.526,0.899,4.036,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, every hit",harried,Carrick,3.546,0.729,3.9,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1, every hit",harried,Sable,4.29,1.052,7.5,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1 on the boss, first turn",aim_harried,Hilde,3.781,1.056,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1 on the boss, first turn",aim_harried,Browndog,3.174,1.137,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1 on the boss, first turn",aim_harried,Carrick,0.343,0.737,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"harried 1 on the boss, first turn",aim_harried,Sable,2.596,1.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4 on the boss, first turn",aim_harried,Hilde,6.073,1.172,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4 on the boss, first turn",aim_harried,Browndog,6.2,1.283,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4 on the boss, first turn",aim_harried,Carrick,3.203,0.743,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"harried 4 on the boss, first turn",aim_harried,Sable,3.82,1.096,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, first hit",vulnerable,Hilde,-0.088,0.11,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, first hit",vulnerable,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, first hit",vulnerable,Carrick,-0.088,0.11,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, first hit",vulnerable,Sable,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 2, first hit",vulnerable,Hilde,0.176,0.224,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 2, first hit",vulnerable,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 2, first hit",vulnerable,Carrick,-0.137,0.261,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 2, first hit",vulnerable,Sable,-0.206,0.169,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 3, first hit",vulnerable,Hilde,-0.039,0.277,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 3, first hit",vulnerable,Browndog,-0.039,0.097,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 3, first hit",vulnerable,Carrick,0.137,0.371,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 3, first hit",vulnerable,Sable,-0.186,0.187,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4, first hit",vulnerable,Hilde,-0.049,0.277,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4, first hit",vulnerable,Browndog,0.49,0.345,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4, first hit",vulnerable,Carrick,0.127,0.371,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4, first hit",vulnerable,Sable,0.176,0.232,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 6, first hit",vulnerable,Hilde,0.451,0.482,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 6, first hit",vulnerable,Browndog,0.382,0.517,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 6, first hit",vulnerable,Carrick,0.01,0.429,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 6, first hit",vulnerable,Sable,0.392,0.548,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, every hit",vulnerable,Hilde,-0.029,0.178,3.394,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, every hit",vulnerable,Browndog,0.0,0.0,4.1,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, every hit",vulnerable,Carrick,-0.235,0.23,3.954,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1, every hit",vulnerable,Sable,-0.069,0.14,7.674,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hilde,0.02,0.142,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog,-0.108,0.188,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Carrick,0.078,0.048,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 1 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hilde,0.646,0.383,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog,1.401,0.557,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Carrick,0.5,0.39,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"vulnerable 4 on the boss, first turn",aim_vulnerable,Sable,1.097,0.462,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1, first hit",taunt,Hilde,-1.077,1.731,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1, first hit",taunt,Browndog,2.243,1.108,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1, first hit",taunt,Carrick,-16.044,2.069,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1, first hit",taunt,Sable,-12.009,2.058,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4, first hit",taunt,Hilde,-2.958,1.971,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4, first hit",taunt,Browndog,5.054,1.573,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4, first hit",taunt,Carrick,-23.312,2.212,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4, first hit",taunt,Sable,-29.512,2.644,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1 on the boss, first turn",aim_taunt,Hilde,-2.547,1.858,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1 on the boss, first turn",aim_taunt,Browndog,4.075,1.543,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1 on the boss, first turn",aim_taunt,Carrick,-17.425,2.266,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 1 on the boss, first turn",aim_taunt,Sable,-17.876,2.391,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4 on the boss, first turn",aim_taunt,Hilde,-5.319,2.139,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4 on the boss, first turn",aim_taunt,Browndog,8.218,1.803,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4 on the boss, first turn",aim_taunt,Carrick,-27.553,2.458,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"taunt 4 on the boss, first turn",aim_taunt,Sable,-49.082,2.774,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1, first hit",fright,Hilde,-0.235,1.607,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1, first hit",fright,Browndog,-6.181,1.837,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1, first hit",fright,Carrick,0.029,0.377,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1, first hit",fright,Sable,-0.931,0.54,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4, first hit",fright,Hilde,3.369,1.652,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4, first hit",fright,Browndog,-6.416,1.926,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4, first hit",fright,Carrick,0.362,0.561,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4, first hit",fright,Sable,-0.931,0.54,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1 on the boss, first turn",aim_fright,Hilde,0.029,1.7,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1 on the boss, first turn",aim_fright,Browndog,-3.487,1.948,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1 on the boss, first turn",aim_fright,Carrick,1.048,1.062,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"fright 1 on the boss, first turn",aim_fright,Sable,0.147,0.179,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4 on the boss, first turn",aim_fright,Hilde,4.31,1.78,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4 on the boss, first turn",aim_fright,Browndog,-4.535,1.949,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4 on the boss, first turn",aim_fright,Carrick,1.381,1.072,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"fright 4 on the boss, first turn",aim_fright,Sable,0.402,0.254,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, first hit",bleeding,Hilde,1.205,0.287,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, first hit",bleeding,Browndog,1.205,0.297,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, first hit",bleeding,Carrick,1.175,0.275,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, first hit",bleeding,Sable,1.303,0.345,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 4, first hit",bleeding,Hilde,4.711,0.614,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 4, first hit",bleeding,Browndog,4.702,0.67,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 4, first hit",bleeding,Carrick,4.858,0.602,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 4, first hit",bleeding,Sable,5.515,0.693,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, every hit",bleeding,Hilde,4.133,0.576,3.3,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, every hit",bleeding,Browndog,4.584,0.599,3.93,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, every hit",bleeding,Carrick,4.966,0.599,3.774,0.817,7.7,0.132
+1,A,boss,1.5,"bleeding 1, every hit",bleeding,Sable,9.56,0.881,6.992,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 1, first hit",necrotic,Hilde,0.0,0.0,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 1, first hit",necrotic,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 1, first hit",necrotic,Carrick,0.0,0.0,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 1, first hit",necrotic,Sable,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 4, first hit",necrotic,Hilde,0.0,0.0,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 4, first hit",necrotic,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 4, first hit",necrotic,Carrick,0.0,0.0,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"necrotic 4, first hit",necrotic,Sable,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, first hit",weak_fire,Hilde,0.0,0.0,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, first hit",weak_fire,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, first hit",weak_fire,Carrick,0.0,0.0,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, first hit",weak_fire,Sable,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4, first hit",weak_fire,Hilde,0.0,0.0,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4, first hit",weak_fire,Browndog,0.0,0.0,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4, first hit",weak_fire,Carrick,0.0,0.0,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4, first hit",weak_fire,Sable,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, every hit",weak_fire,Hilde,0.0,0.0,3.392,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, every hit",weak_fire,Browndog,0.0,0.0,4.1,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, every hit",weak_fire,Carrick,0.0,0.0,3.964,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1, every hit",weak_fire,Sable,0.0,0.0,7.68,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 1 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"weak_fire 4 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, every hit",badluck,Hilde,5.044,1.748,3.438,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, every hit",badluck,Browndog,7.052,1.867,4.258,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, every hit",badluck,Carrick,8.267,1.677,3.986,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, every hit",badluck,Sable,19.433,2.018,7.726,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1 on the boss, first turn",aim_badluck,Hilde,3.928,1.859,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1 on the boss, first turn",aim_badluck,Browndog,3.654,1.919,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1 on the boss, first turn",aim_badluck,Carrick,4.956,1.941,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1 on the boss, first turn",aim_badluck,Sable,3.957,1.977,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, first turn",hasted,Hilde,4.418,1.285,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, first turn",hasted,Browndog,1.469,0.966,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, first turn",hasted,Carrick,1.636,1.12,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, first turn",hasted,Sable,-1.205,1.64,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 2, first turn",hasted,Hilde,5.671,1.514,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 2, first turn",hasted,Browndog,1.685,0.985,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 2, first turn",hasted,Carrick,1.352,1.162,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 2, first turn",hasted,Sable,-0.852,1.642,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 4, first turn",hasted,Hilde,8.433,1.573,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 4, first turn",hasted,Browndog,2.39,0.969,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 4, first turn",hasted,Carrick,1.979,1.221,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 4, first turn",hasted,Sable,-0.666,1.678,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 6, first turn",hasted,Hilde,9.854,1.568,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 6, first turn",hasted,Browndog,3.174,1.012,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 6, first turn",hasted,Carrick,1.91,1.19,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 6, first turn",hasted,Sable,-0.646,1.649,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, every turn",hasted,Hilde,10.343,1.482,5.472,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, every turn",hasted,Browndog,3.281,1.017,6.266,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, every turn",hasted,Carrick,2.047,1.214,6.332,0.817,7.7,0.132
+1,A,boss,1.5,"hasted 1, every turn",hasted,Sable,-1.43,1.686,6.9,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, first turn",protected,Hilde,1.264,0.803,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, first turn",protected,Browndog,-0.353,1.02,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, first turn",protected,Carrick,1.126,0.505,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, first turn",protected,Sable,0.245,0.537,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"protected 4, first turn",protected,Hilde,8.247,1.245,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"protected 4, first turn",protected,Browndog,7.111,1.179,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"protected 4, first turn",protected,Carrick,5.005,0.892,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"protected 4, first turn",protected,Sable,3.575,0.839,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, every turn",protected,Hilde,10.451,1.246,6.252,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, every turn",protected,Browndog,4.3,0.845,6.49,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, every turn",protected,Carrick,4.143,0.767,6.74,0.817,7.7,0.132
+1,A,boss,1.5,"protected 1, every turn",protected,Sable,2.684,0.666,7.182,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, first turn",ward_fire,Hilde,0.0,0.0,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, first turn",ward_fire,Browndog,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, first turn",ward_fire,Carrick,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, first turn",ward_fire,Sable,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 4, first turn",ward_fire,Hilde,0.0,0.0,0.992,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 4, first turn",ward_fire,Browndog,0.0,0.0,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 4, first turn",ward_fire,Carrick,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 4, first turn",ward_fire,Sable,0.0,0.0,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, every turn",ward_fire,Hilde,0.0,0.0,5.976,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, every turn",ward_fire,Browndog,0.0,0.0,6.372,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, every turn",ward_fire,Carrick,0.0,0.0,6.552,0.817,7.7,0.132
+1,A,boss,1.5,"ward_fire 1, every turn",ward_fire,Sable,0.0,0.0,7.12,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, every turn",goodluck,Hilde,9.139,1.164,5.002,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, every turn",goodluck,Browndog,6.807,1.36,5.814,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, every turn",goodluck,Carrick,5.035,0.832,5.932,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, every turn",goodluck,Sable,9.246,1.292,6.512,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, first attack",goodluck,Hilde,4.182,0.885,0.986,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, first attack",goodluck,Browndog,2.576,1.147,0.994,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, first attack",goodluck,Carrick,1.352,0.712,0.982,0.817,7.7,0.132
+1,A,boss,1.5,"goodluck 1, first attack",goodluck,Sable,2.654,1.226,1.0,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, first hit",badluck,Hilde,1.548,1.701,0.972,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, first hit",badluck,Browndog,1.988,1.658,0.984,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, first hit",badluck,Carrick,3.174,1.607,0.962,0.817,7.7,0.132
+1,A,boss,1.5,"badluck 1, first hit",badluck,Sable,2.86,1.816,0.994,0.817,7.7,0.132
+1,A,boss,1.5,Accuracy +1,stat,Hilde,4.506,0.8,,0.817,7.7,0.132
+1,A,boss,1.5,Accuracy +1,stat,Browndog,2.223,0.981,,0.817,7.7,0.132
+1,A,boss,1.5,Accuracy +1,stat,Carrick,4.466,0.678,,0.817,7.7,0.132
+1,A,boss,1.5,Accuracy +1,stat,Sable,6.749,1.065,,0.817,7.7,0.132
+1,A,boss,1.5,Damage +1,stat,Hilde,8.1,0.96,,0.817,7.7,0.132
+1,A,boss,1.5,Damage +1,stat,Browndog,7.522,0.873,,0.817,7.7,0.132
+1,A,boss,1.5,Damage +1,stat,Carrick,7.895,0.907,,0.817,7.7,0.132
+1,A,boss,1.5,Damage +1,stat,Sable,15.006,1.269,,0.817,7.7,0.132
+1,A,boss,1.5,Parry/Dodge +1,stat,Hilde,7.101,1.016,,0.817,7.7,0.132
+1,A,boss,1.5,Parry/Dodge +1,stat,Browndog,13.968,1.384,,0.817,7.7,0.132
+1,A,boss,1.5,Parry/Dodge +1,stat,Carrick,3.056,0.728,,0.817,7.7,0.132
+1,A,boss,1.5,Parry/Dodge +1,stat,Sable,1.92,0.515,,0.817,7.7,0.132
+1,A,boss,1.5,Autoswing,stat,Hilde,6.866,1.204,,0.817,7.7,0.132
+1,A,boss,1.5,Autoswing,stat,Browndog,5.769,1.294,,0.817,7.7,0.132
+1,A,boss,1.5,Autoswing,stat,Carrick,1.743,1.021,,0.817,7.7,0.132
+1,A,boss,1.5,Autoswing,stat,Sable,4.662,1.56,,0.817,7.7,0.132
+1,A,fire,1.75,"crippled 1, first hit",crippled,Hilde,0.408,0.293,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, first hit",crippled,Browndog,0.73,0.398,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, first hit",crippled,Carrick,0.392,0.445,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, first hit",crippled,Sable,2.276,0.787,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 2, first hit",crippled,Hilde,0.722,0.409,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 2, first hit",crippled,Browndog,0.785,0.402,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 2, first hit",crippled,Carrick,0.589,0.469,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 2, first hit",crippled,Sable,2.527,0.781,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 3, first hit",crippled,Hilde,0.84,0.403,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 3, first hit",crippled,Browndog,0.918,0.391,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 3, first hit",crippled,Carrick,0.698,0.47,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 3, first hit",crippled,Sable,2.55,0.781,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4, first hit",crippled,Hilde,1.091,0.41,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4, first hit",crippled,Browndog,1.036,0.389,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4, first hit",crippled,Carrick,0.636,0.468,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4, first hit",crippled,Sable,2.527,0.783,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 6, first hit",crippled,Hilde,1.177,0.404,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 6, first hit",crippled,Browndog,1.13,0.389,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 6, first hit",crippled,Carrick,0.761,0.481,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 6, first hit",crippled,Sable,2.542,0.781,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, every hit",crippled,Hilde,1.593,0.522,3.468,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, every hit",crippled,Browndog,1.02,0.406,1.834,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, every hit",crippled,Carrick,1.31,0.487,3.526,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1, every hit",crippled,Sable,5.218,0.832,5.456,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Hilde,1.248,0.582,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Browndog,1.436,0.532,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Carrick,1.585,0.713,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 1 on the boss, first turn",aim_crippled,Sable,2.558,0.823,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Hilde,1.977,0.579,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Browndog,1.648,0.564,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Carrick,2.527,0.706,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"crippled 4 on the boss, first turn",aim_crippled,Sable,2.715,0.827,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, first hit",slowed,Hilde,-0.228,0.159,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, first hit",slowed,Browndog,-0.251,0.137,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, first hit",slowed,Carrick,-0.165,0.163,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, first hit",slowed,Sable,0.337,0.283,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 2, first hit",slowed,Hilde,-0.235,0.27,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 2, first hit",slowed,Browndog,-0.526,0.275,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 2, first hit",slowed,Carrick,-0.4,0.215,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 2, first hit",slowed,Sable,1.616,0.489,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 3, first hit",slowed,Hilde,0.228,0.358,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 3, first hit",slowed,Browndog,-0.361,0.377,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 3, first hit",slowed,Carrick,-0.408,0.278,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 3, first hit",slowed,Sable,3.955,0.744,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4, first hit",slowed,Hilde,0.016,0.35,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4, first hit",slowed,Browndog,-0.353,0.387,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4, first hit",slowed,Carrick,0.502,0.453,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4, first hit",slowed,Sable,5.854,0.947,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 6, first hit",slowed,Hilde,0.047,0.369,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 6, first hit",slowed,Browndog,0.047,0.411,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 6, first hit",slowed,Carrick,0.989,0.468,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 6, first hit",slowed,Sable,7.039,0.975,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, every hit",slowed,Hilde,-0.031,0.262,3.442,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, every hit",slowed,Browndog,-0.196,0.145,1.814,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, every hit",slowed,Carrick,-0.118,0.202,3.536,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1, every hit",slowed,Sable,1.248,0.402,5.476,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Hilde,0.086,0.091,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Browndog,0.251,0.158,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Carrick,0.432,0.239,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 1 on the boss, first turn",aim_slowed,Sable,0.683,0.352,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Hilde,2.676,0.569,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Browndog,2.597,0.567,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Carrick,5.093,0.792,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"slowed 4 on the boss, first turn",aim_slowed,Sable,7.274,1.031,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, first hit",harried,Hilde,0.628,0.291,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, first hit",harried,Browndog,0.157,0.236,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, first hit",harried,Carrick,0.589,0.294,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, first hit",harried,Sable,0.275,0.382,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 2, first hit",harried,Hilde,1.326,0.441,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 2, first hit",harried,Browndog,0.408,0.257,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"harried 2, first hit",harried,Carrick,1.154,0.491,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"harried 2, first hit",harried,Sable,1.201,0.48,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 3, first hit",harried,Hilde,1.389,0.454,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 3, first hit",harried,Browndog,0.251,0.272,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"harried 3, first hit",harried,Carrick,0.863,0.499,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"harried 3, first hit",harried,Sable,1.169,0.521,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4, first hit",harried,Hilde,2.001,0.507,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4, first hit",harried,Browndog,0.518,0.301,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4, first hit",harried,Carrick,1.208,0.498,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4, first hit",harried,Sable,1.562,0.532,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 6, first hit",harried,Hilde,2.323,0.497,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 6, first hit",harried,Browndog,1.099,0.297,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"harried 6, first hit",harried,Carrick,1.154,0.506,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"harried 6, first hit",harried,Sable,2.111,0.587,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, every hit",harried,Hilde,1.036,0.374,3.478,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, every hit",harried,Browndog,0.141,0.24,1.82,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, every hit",harried,Carrick,1.13,0.399,3.542,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1, every hit",harried,Sable,0.832,0.435,5.408,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Hilde,0.589,0.466,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Browndog,0.11,0.477,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Carrick,1.554,0.605,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 1 on the boss, first turn",aim_harried,Sable,3.147,0.895,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Hilde,1.216,0.594,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Browndog,1.632,0.598,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Carrick,3.217,0.707,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"harried 4 on the boss, first turn",aim_harried,Sable,7.235,1.03,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, first hit",vulnerable,Hilde,0.031,0.031,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, first hit",vulnerable,Browndog,0.0,0.0,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, first hit",vulnerable,Carrick,0.039,0.028,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, first hit",vulnerable,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 2, first hit",vulnerable,Hilde,0.047,0.04,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 2, first hit",vulnerable,Browndog,0.0,0.0,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 2, first hit",vulnerable,Carrick,0.063,0.043,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 2, first hit",vulnerable,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 3, first hit",vulnerable,Hilde,0.039,0.044,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 3, first hit",vulnerable,Browndog,0.0,0.0,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 3, first hit",vulnerable,Carrick,0.047,0.046,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 3, first hit",vulnerable,Sable,0.031,0.031,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4, first hit",vulnerable,Hilde,0.039,0.044,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4, first hit",vulnerable,Browndog,0.016,0.016,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4, first hit",vulnerable,Carrick,0.047,0.046,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4, first hit",vulnerable,Sable,0.031,0.031,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 6, first hit",vulnerable,Hilde,0.024,0.046,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 6, first hit",vulnerable,Browndog,0.016,0.016,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 6, first hit",vulnerable,Carrick,0.071,0.062,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 6, first hit",vulnerable,Sable,0.016,0.033,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, every hit",vulnerable,Hilde,0.039,0.044,3.43,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, every hit",vulnerable,Browndog,0.0,0.0,1.812,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, every hit",vulnerable,Carrick,0.0,0.043,3.506,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1, every hit",vulnerable,Sable,0.0,0.0,5.508,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hilde,-0.024,0.024,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Browndog,0.0,0.0,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Carrick,-0.024,0.024,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 1 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hilde,0.0,0.043,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Browndog,0.047,0.048,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Carrick,0.039,0.051,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"vulnerable 4 on the boss, first turn",aim_vulnerable,Sable,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1, first hit",taunt,Hilde,-0.031,0.249,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1, first hit",taunt,Browndog,0.118,0.066,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1, first hit",taunt,Carrick,-1.106,0.475,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1, first hit",taunt,Sable,0.612,0.925,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4, first hit",taunt,Hilde,0.024,0.249,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4, first hit",taunt,Browndog,0.298,0.242,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4, first hit",taunt,Carrick,-1.389,0.529,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4, first hit",taunt,Sable,0.604,0.905,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Hilde,-0.463,0.484,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Browndog,1.342,0.518,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Carrick,2.574,0.874,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 1 on the boss, first turn",aim_taunt,Sable,1.773,0.952,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Hilde,-0.463,0.525,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Browndog,1.514,0.559,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Carrick,2.864,0.889,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"taunt 4 on the boss, first turn",aim_taunt,Sable,1.405,0.909,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1, first hit",fright,Hilde,-0.243,0.349,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1, first hit",fright,Browndog,-0.392,0.505,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1, first hit",fright,Carrick,0.29,0.288,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1, first hit",fright,Sable,0.541,0.286,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4, first hit",fright,Hilde,-0.243,0.433,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4, first hit",fright,Browndog,-0.895,0.571,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4, first hit",fright,Carrick,0.228,0.315,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4, first hit",fright,Sable,0.502,0.284,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Hilde,0.557,0.525,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Browndog,-0.055,0.556,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Carrick,-0.212,0.394,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 1 on the boss, first turn",aim_fright,Sable,0.534,0.287,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Hilde,0.581,0.565,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Browndog,0.086,0.555,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Carrick,-0.165,0.406,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"fright 4 on the boss, first turn",aim_fright,Sable,0.494,0.284,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, first hit",bleeding,Hilde,0.016,0.073,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, first hit",bleeding,Browndog,0.086,0.185,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, first hit",bleeding,Carrick,0.078,0.07,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, first hit",bleeding,Sable,0.573,0.367,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 4, first hit",bleeding,Hilde,0.322,0.237,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 4, first hit",bleeding,Browndog,0.141,0.271,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 4, first hit",bleeding,Carrick,0.612,0.283,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 4, first hit",bleeding,Sable,1.389,0.52,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, every hit",bleeding,Hilde,0.063,0.107,3.406,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, every hit",bleeding,Browndog,0.267,0.252,1.768,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, every hit",bleeding,Carrick,0.557,0.246,3.458,1.019,5.66,0.046
+1,A,fire,1.75,"bleeding 1, every hit",bleeding,Sable,1.263,0.448,5.37,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 1, first hit",necrotic,Hilde,-0.078,0.115,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 1, first hit",necrotic,Browndog,0.0,0.035,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 1, first hit",necrotic,Carrick,0.118,0.101,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 1, first hit",necrotic,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 4, first hit",necrotic,Hilde,0.063,0.22,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 4, first hit",necrotic,Browndog,0.039,0.048,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 4, first hit",necrotic,Carrick,-0.024,0.18,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"necrotic 4, first hit",necrotic,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, first hit",weak_fire,Hilde,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, first hit",weak_fire,Browndog,0.0,0.0,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, first hit",weak_fire,Carrick,0.0,0.0,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, first hit",weak_fire,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4, first hit",weak_fire,Hilde,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4, first hit",weak_fire,Browndog,0.0,0.0,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4, first hit",weak_fire,Carrick,0.0,0.0,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4, first hit",weak_fire,Sable,0.0,0.0,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, every hit",weak_fire,Hilde,0.0,0.0,3.428,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, every hit",weak_fire,Browndog,0.0,0.0,1.812,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, every hit",weak_fire,Carrick,0.0,0.0,3.512,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1, every hit",weak_fire,Sable,0.0,0.0,5.508,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 1 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hilde,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Browndog,0.0,0.0,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Carrick,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"weak_fire 4 on the boss, first turn",aim_weak_fire,Sable,0.0,0.0,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, every hit",badluck,Hilde,2.087,0.531,3.462,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, every hit",badluck,Browndog,1.35,0.423,1.838,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, every hit",badluck,Carrick,2.189,0.474,3.54,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, every hit",badluck,Sable,5.556,0.839,5.468,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Hilde,0.981,0.576,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Browndog,1.256,0.512,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Carrick,1.318,0.679,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1 on the boss, first turn",aim_badluck,Sable,2.362,0.812,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, first turn",hasted,Hilde,3.233,0.633,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, first turn",hasted,Browndog,0.62,0.246,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, first turn",hasted,Carrick,0.18,0.762,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, first turn",hasted,Sable,2.315,1.23,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 2, first turn",hasted,Hilde,3.335,0.747,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 2, first turn",hasted,Browndog,0.793,0.257,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 2, first turn",hasted,Carrick,-0.055,0.776,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 2, first turn",hasted,Sable,1.97,1.229,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 4, first turn",hasted,Hilde,3.476,0.752,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 4, first turn",hasted,Browndog,0.981,0.251,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 4, first turn",hasted,Carrick,-0.22,0.781,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 4, first turn",hasted,Sable,2.378,1.221,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 6, first turn",hasted,Hilde,3.508,0.753,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 6, first turn",hasted,Browndog,0.965,0.251,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 6, first turn",hasted,Carrick,-0.188,0.786,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 6, first turn",hasted,Sable,2.331,1.216,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, every turn",hasted,Hilde,3.625,0.648,4.366,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, every turn",hasted,Browndog,0.965,0.251,3.716,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, every turn",hasted,Carrick,-0.188,0.789,5.01,1.019,5.66,0.046
+1,A,fire,1.75,"hasted 1, every turn",hasted,Sable,2.276,1.219,5.454,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, first turn",protected,Hilde,2.66,0.476,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, first turn",protected,Browndog,-2.142,0.621,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, first turn",protected,Carrick,0.424,0.236,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, first turn",protected,Sable,0.643,0.17,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 4, first turn",protected,Hilde,9.079,0.693,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 4, first turn",protected,Browndog,4.991,0.514,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"protected 4, first turn",protected,Carrick,2.299,0.351,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 4, first turn",protected,Sable,2.417,0.415,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, every turn",protected,Hilde,7.447,0.58,4.62,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, every turn",protected,Browndog,-1.601,0.624,3.628,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, every turn",protected,Carrick,1.546,0.349,5.058,1.019,5.66,0.046
+1,A,fire,1.75,"protected 1, every turn",protected,Sable,0.855,0.203,5.496,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, first turn",ward_fire,Hilde,6.317,0.632,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, first turn",ward_fire,Browndog,4.033,0.469,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, first turn",ward_fire,Carrick,0.926,0.249,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, first turn",ward_fire,Sable,0.769,0.299,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 4, first turn",ward_fire,Hilde,11.464,0.829,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 4, first turn",ward_fire,Browndog,9.267,0.709,0.89,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 4, first turn",ward_fire,Carrick,2.652,0.399,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 4, first turn",ward_fire,Sable,1.232,0.378,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, every turn",ward_fire,Hilde,9.809,0.796,4.776,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, every turn",ward_fire,Browndog,8.263,0.662,4.14,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, every turn",ward_fire,Carrick,2.558,0.428,5.112,1.019,5.66,0.046
+1,A,fire,1.75,"ward_fire 1, every turn",ward_fire,Sable,1.059,0.34,5.536,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, every turn",goodluck,Hilde,2.794,0.635,3.964,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, every turn",goodluck,Browndog,1.514,0.489,3.334,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, every turn",goodluck,Carrick,2.535,0.621,4.6,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, every turn",goodluck,Sable,6.411,0.977,4.888,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, first attack",goodluck,Hilde,1.436,0.598,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, first attack",goodluck,Browndog,0.745,0.535,0.854,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, first attack",goodluck,Carrick,0.926,0.543,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"goodluck 1, first attack",goodluck,Sable,3.154,0.978,1.0,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, first hit",badluck,Hilde,0.573,0.385,0.998,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, first hit",badluck,Browndog,0.785,0.41,0.786,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, first hit",badluck,Carrick,0.541,0.454,0.992,1.019,5.66,0.046
+1,A,fire,1.75,"badluck 1, first hit",badluck,Sable,2.095,0.778,0.998,1.019,5.66,0.046
+1,A,fire,1.75,Accuracy +1,stat,Hilde,1.303,0.382,,1.019,5.66,0.046
+1,A,fire,1.75,Accuracy +1,stat,Browndog,0.487,0.268,,1.019,5.66,0.046
+1,A,fire,1.75,Accuracy +1,stat,Carrick,1.444,0.392,,1.019,5.66,0.046
+1,A,fire,1.75,Accuracy +1,stat,Sable,1.977,0.62,,1.019,5.66,0.046
+1,A,fire,1.75,Damage +1,stat,Hilde,1.907,0.494,,1.019,5.66,0.046
+1,A,fire,1.75,Damage +1,stat,Browndog,0.526,0.373,,1.019,5.66,0.046
+1,A,fire,1.75,Damage +1,stat,Carrick,3.037,0.62,,1.019,5.66,0.046
+1,A,fire,1.75,Damage +1,stat,Sable,4.638,0.699,,1.019,5.66,0.046
+1,A,fire,1.75,Parry/Dodge +1,stat,Hilde,0.973,0.239,,1.019,5.66,0.046
+1,A,fire,1.75,Parry/Dodge +1,stat,Browndog,2.487,0.466,,1.019,5.66,0.046
+1,A,fire,1.75,Parry/Dodge +1,stat,Carrick,0.589,0.191,,1.019,5.66,0.046
+1,A,fire,1.75,Parry/Dodge +1,stat,Sable,0.769,0.232,,1.019,5.66,0.046
+1,A,fire,1.75,Autoswing,stat,Hilde,3.123,0.789,,1.019,5.66,0.046
+1,A,fire,1.75,Autoswing,stat,Browndog,1.562,0.575,,1.019,5.66,0.046
+1,A,fire,1.75,Autoswing,stat,Carrick,1.31,0.645,,1.019,5.66,0.046
+1,A,fire,1.75,Autoswing,stat,Sable,7.612,1.106,,1.019,5.66,0.046

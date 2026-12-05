@@ -1,0 +1,1401 @@
+level,party,set,mult,test,effect,carrier,value,se,applied,per_pc,base_rounds,base_losses
+1,S,standard,1.0,"crippled 1, first hit",crippled,Enith,1.787,0.291,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, first hit",crippled,Felix,0.712,0.362,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, first hit",crippled,Jackal,0.828,0.293,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, first hit",crippled,Hanforth,1.136,0.297,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 2, first hit",crippled,Enith,2.56,0.415,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 2, first hit",crippled,Felix,0.808,0.56,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 2, first hit",crippled,Jackal,1.719,0.444,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 2, first hit",crippled,Hanforth,1.903,0.45,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 3, first hit",crippled,Enith,2.907,0.418,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 3, first hit",crippled,Felix,0.557,0.572,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 3, first hit",crippled,Jackal,1.962,0.451,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 3, first hit",crippled,Hanforth,2.51,0.452,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4, first hit",crippled,Enith,3.512,0.44,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4, first hit",crippled,Felix,1.477,0.578,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4, first hit",crippled,Jackal,2.206,0.475,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4, first hit",crippled,Hanforth,3.327,0.458,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 6, first hit",crippled,Enith,4.338,0.456,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 6, first hit",crippled,Felix,2.18,0.588,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 6, first hit",crippled,Jackal,2.256,0.485,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 6, first hit",crippled,Hanforth,3.729,0.467,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, every hit",crippled,Enith,2.805,0.339,2.203,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, every hit",crippled,Felix,4.432,0.563,4.962,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, every hit",crippled,Jackal,4.882,0.497,4.79,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1, every hit",crippled,Hanforth,2.536,0.348,2.586,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Enith,3.027,0.593,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Felix,3.021,0.546,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal,3.311,0.577,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth,3.222,0.57,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Enith,8.777,0.772,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Felix,7.691,0.725,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal,8.549,0.774,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth,8.953,0.746,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, first hit",slowed,Enith,1.136,0.279,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, first hit",slowed,Felix,0.725,0.296,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, first hit",slowed,Jackal,0.45,0.239,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, first hit",slowed,Hanforth,1.199,0.283,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 2, first hit",slowed,Enith,2.518,0.454,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 2, first hit",slowed,Felix,1.553,0.573,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 2, first hit",slowed,Jackal,1.28,0.425,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 2, first hit",slowed,Hanforth,1.913,0.459,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 3, first hit",slowed,Enith,3.014,0.483,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 3, first hit",slowed,Felix,2.119,0.646,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 3, first hit",slowed,Jackal,2.757,0.542,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 3, first hit",slowed,Hanforth,2.682,0.505,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4, first hit",slowed,Enith,4.873,0.495,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4, first hit",slowed,Felix,3.884,0.657,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4, first hit",slowed,Jackal,3.565,0.53,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4, first hit",slowed,Hanforth,4.148,0.495,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 6, first hit",slowed,Enith,5.223,0.517,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 6, first hit",slowed,Felix,4.692,0.649,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 6, first hit",slowed,Jackal,4.511,0.544,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 6, first hit",slowed,Hanforth,5.535,0.528,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, every hit",slowed,Enith,1.848,0.338,2.187,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, every hit",slowed,Felix,3.017,0.537,4.872,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, every hit",slowed,Jackal,3.11,0.483,4.811,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1, every hit",slowed,Hanforth,2.147,0.354,2.601,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Enith,1.461,0.401,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Felix,1.516,0.417,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal,1.437,0.383,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth,1.507,0.395,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Enith,12.654,0.927,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Felix,11.977,0.864,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal,12.686,0.894,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth,12.7,0.928,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, first hit",harried,Enith,0.461,0.267,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, first hit",harried,Felix,0.922,0.317,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, first hit",harried,Jackal,0.341,0.34,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, first hit",harried,Hanforth,0.928,0.351,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"harried 2, first hit",harried,Enith,0.985,0.295,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"harried 2, first hit",harried,Felix,1.134,0.352,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"harried 2, first hit",harried,Jackal,1.223,0.346,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"harried 2, first hit",harried,Hanforth,1.505,0.377,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"harried 3, first hit",harried,Enith,1.686,0.32,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"harried 3, first hit",harried,Felix,1.057,0.363,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"harried 3, first hit",harried,Jackal,1.324,0.394,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"harried 3, first hit",harried,Hanforth,1.763,0.385,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4, first hit",harried,Enith,1.723,0.346,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4, first hit",harried,Felix,1.206,0.368,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4, first hit",harried,Jackal,1.151,0.402,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4, first hit",harried,Hanforth,1.78,0.409,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"harried 6, first hit",harried,Enith,2.44,0.357,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"harried 6, first hit",harried,Felix,1.896,0.403,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"harried 6, first hit",harried,Jackal,1.813,0.452,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"harried 6, first hit",harried,Hanforth,3.019,0.394,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, every hit",harried,Enith,1.046,0.305,2.125,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, every hit",harried,Felix,3.025,0.47,4.831,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, every hit",harried,Jackal,2.54,0.432,4.79,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1, every hit",harried,Hanforth,1.553,0.364,2.541,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Enith,1.485,0.409,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Felix,1.308,0.414,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal,1.45,0.394,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth,1.219,0.369,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Enith,2.508,0.488,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Felix,4.342,0.463,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal,2.995,0.471,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth,3.128,0.447,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Enith,-0.068,0.122,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Felix,0.808,0.302,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Jackal,0.363,0.169,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, first hit",vulnerable,Hanforth,0.352,0.269,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Enith,0.092,0.141,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Felix,0.821,0.354,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Jackal,0.378,0.183,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 2, first hit",vulnerable,Hanforth,0.459,0.285,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Enith,0.146,0.171,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Felix,1.328,0.388,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Jackal,0.365,0.215,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 3, first hit",vulnerable,Hanforth,0.837,0.295,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Enith,0.164,0.17,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Felix,1.343,0.388,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Jackal,0.391,0.215,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4, first hit",vulnerable,Hanforth,0.85,0.296,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Enith,0.194,0.162,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Felix,1.442,0.387,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Jackal,0.387,0.225,0.989,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 6, first hit",vulnerable,Hanforth,0.872,0.314,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Enith,-0.011,0.13,2.15,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Felix,0.78,0.319,4.904,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Jackal,0.461,0.204,4.801,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1, every hit",vulnerable,Hanforth,0.393,0.276,2.559,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Enith,0.299,0.22,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Felix,0.426,0.187,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal,0.109,0.154,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth,0.437,0.197,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Enith,1.311,0.365,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Felix,1.184,0.352,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal,0.952,0.35,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth,0.952,0.343,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1, first hit",taunt,Enith,0.229,0.15,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1, first hit",taunt,Felix,0.994,0.405,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1, first hit",taunt,Jackal,0.472,0.311,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1, first hit",taunt,Hanforth,-0.096,0.288,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4, first hit",taunt,Enith,1.079,0.301,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4, first hit",taunt,Felix,2.414,0.503,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4, first hit",taunt,Jackal,1.077,0.492,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4, first hit",taunt,Hanforth,0.655,0.447,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Enith,2.285,0.546,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Felix,4.015,0.563,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal,1.522,0.634,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth,0.286,0.543,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Enith,4.515,0.775,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Felix,10.059,0.734,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal,5.867,0.885,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth,3.475,0.758,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1, first hit",fright,Enith,1.044,0.289,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1, first hit",fright,Felix,-0.149,0.399,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1, first hit",fright,Jackal,0.334,0.132,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1, first hit",fright,Hanforth,0.413,0.171,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4, first hit",fright,Enith,2.907,0.436,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4, first hit",fright,Felix,-1.162,0.65,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4, first hit",fright,Jackal,0.765,0.269,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4, first hit",fright,Hanforth,0.544,0.248,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Enith,1.533,0.468,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Felix,-0.271,0.412,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal,0.922,0.352,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth,2.18,0.442,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Enith,5.773,0.674,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Felix,-0.306,0.655,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal,2.285,0.46,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth,4.46,0.589,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, first hit",bleeding,Enith,0.688,0.176,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, first hit",bleeding,Felix,0.773,0.226,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, first hit",bleeding,Jackal,0.478,0.193,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, first hit",bleeding,Hanforth,0.612,0.17,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 4, first hit",bleeding,Enith,3.034,0.379,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 4, first hit",bleeding,Felix,3.185,0.495,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 4, first hit",bleeding,Jackal,1.822,0.412,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 4, first hit",bleeding,Hanforth,2.757,0.416,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, every hit",bleeding,Enith,1.306,0.22,2.111,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, every hit",bleeding,Felix,3.453,0.409,4.743,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, every hit",bleeding,Jackal,2.944,0.367,4.655,0.916,8.87,0.1
+1,S,standard,1.0,"bleeding 1, every hit",bleeding,Hanforth,1.193,0.23,2.496,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 1, first hit",necrotic,Enith,0.607,0.188,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 1, first hit",necrotic,Felix,1.177,0.306,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 1, first hit",necrotic,Jackal,0.229,0.271,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 1, first hit",necrotic,Hanforth,0.625,0.205,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 4, first hit",necrotic,Enith,0.948,0.227,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 4, first hit",necrotic,Felix,1.94,0.382,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 4, first hit",necrotic,Jackal,0.463,0.297,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"necrotic 4, first hit",necrotic,Hanforth,0.71,0.233,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Enith,0.262,0.093,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Felix,0.863,0.203,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Jackal,0.408,0.274,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, first hit",weak_fire,Hanforth,0.601,0.181,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Enith,0.31,0.101,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Felix,1.112,0.246,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Jackal,0.596,0.295,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4, first hit",weak_fire,Hanforth,0.767,0.188,0.875,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Enith,0.271,0.094,2.152,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Felix,1.424,0.267,4.868,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Jackal,0.408,0.274,4.803,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1, every hit",weak_fire,Hanforth,0.688,0.187,2.564,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Enith,0.701,0.165,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Felix,0.413,0.169,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal,1.055,0.273,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth,0.505,0.151,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Enith,1.483,0.233,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Felix,1.271,0.224,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal,2.005,0.318,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth,1.324,0.225,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, every hit",badluck,Enith,4.294,0.448,2.25,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, every hit",badluck,Felix,7.682,0.665,5.013,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, every hit",badluck,Jackal,6.459,0.604,4.79,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, every hit",badluck,Hanforth,3.803,0.471,2.605,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Enith,4.436,0.787,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Felix,4.224,0.736,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal,4.631,0.763,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth,4.679,0.759,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, first turn",hasted,Enith,4.993,0.874,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, first turn",hasted,Felix,4.185,0.712,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, first turn",hasted,Jackal,0.743,0.618,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, first turn",hasted,Hanforth,2.94,0.628,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 2, first turn",hasted,Enith,5.415,0.881,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 2, first turn",hasted,Felix,5.328,0.748,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 2, first turn",hasted,Jackal,1.429,0.646,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 2, first turn",hasted,Hanforth,3.504,0.649,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 4, first turn",hasted,Enith,7.555,0.866,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 4, first turn",hasted,Felix,7.02,0.765,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 4, first turn",hasted,Jackal,1.09,0.646,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 4, first turn",hasted,Hanforth,4.733,0.678,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 6, first turn",hasted,Enith,8.097,0.849,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 6, first turn",hasted,Felix,7.842,0.748,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 6, first turn",hasted,Jackal,1.361,0.66,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 6, first turn",hasted,Hanforth,5.275,0.684,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, every turn",hasted,Enith,8.584,0.858,6.31,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, every turn",hasted,Felix,8.879,0.74,6.982,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, every turn",hasted,Jackal,1.387,0.662,7.94,0.916,8.87,0.1
+1,S,standard,1.0,"hasted 1, every turn",hasted,Hanforth,6.013,0.681,6.841,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, first turn",protected,Enith,1.597,0.416,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, first turn",protected,Felix,1.225,0.271,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, first turn",protected,Jackal,0.336,0.239,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, first turn",protected,Hanforth,2.387,0.352,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"protected 4, first turn",protected,Enith,6.461,0.611,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"protected 4, first turn",protected,Felix,5.131,0.392,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"protected 4, first turn",protected,Jackal,2.455,0.369,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"protected 4, first turn",protected,Hanforth,6.223,0.512,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, every turn",protected,Enith,7.363,0.583,7.135,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, every turn",protected,Felix,6.787,0.431,8.1,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, every turn",protected,Jackal,2.093,0.349,8.166,0.916,8.87,0.1
+1,S,standard,1.0,"protected 1, every turn",protected,Hanforth,5.498,0.422,7.878,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Enith,0.996,0.209,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Felix,0.236,0.078,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Jackal,0.098,0.045,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, first turn",ward_fire,Hanforth,0.821,0.148,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Enith,1.977,0.25,1.0,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Felix,0.498,0.1,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Jackal,0.116,0.051,0.999,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 4, first turn",ward_fire,Hanforth,1.254,0.169,0.994,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Enith,1.391,0.213,6.947,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Felix,0.43,0.089,7.882,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Jackal,0.118,0.05,8.053,0.916,8.87,0.1
+1,S,standard,1.0,"ward_fire 1, every turn",ward_fire,Hanforth,1.024,0.16,7.684,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, every turn",goodluck,Enith,6.409,0.573,5.844,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, every turn",goodluck,Felix,10.496,0.659,6.694,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, every turn",goodluck,Jackal,9.971,0.67,6.893,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, every turn",goodluck,Hanforth,5.836,0.501,5.447,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, first attack",goodluck,Enith,1.645,0.497,0.941,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, first attack",goodluck,Felix,3.864,0.634,0.998,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, first attack",goodluck,Jackal,3.565,0.637,0.995,0.916,8.87,0.1
+1,S,standard,1.0,"goodluck 1, first attack",goodluck,Hanforth,1.238,0.397,0.907,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, first hit",badluck,Enith,2.309,0.409,0.863,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, first hit",badluck,Felix,0.684,0.554,0.997,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, first hit",badluck,Jackal,1.396,0.456,0.988,0.916,8.87,0.1
+1,S,standard,1.0,"badluck 1, first hit",badluck,Hanforth,1.667,0.436,0.875,0.916,8.87,0.1
+1,S,standard,1.0,Accuracy +1,stat,Enith,1.787,0.266,,0.916,8.87,0.1
+1,S,standard,1.0,Accuracy +1,stat,Felix,4.082,0.488,,0.916,8.87,0.1
+1,S,standard,1.0,Accuracy +1,stat,Jackal,2.879,0.34,,0.916,8.87,0.1
+1,S,standard,1.0,Accuracy +1,stat,Hanforth,1.68,0.336,,0.916,8.87,0.1
+1,S,standard,1.0,Damage +1,stat,Enith,5.378,0.508,,0.916,8.87,0.1
+1,S,standard,1.0,Damage +1,stat,Felix,9.727,0.749,,0.916,8.87,0.1
+1,S,standard,1.0,Damage +1,stat,Jackal,7.957,0.57,,0.916,8.87,0.1
+1,S,standard,1.0,Damage +1,stat,Hanforth,4.928,0.492,,0.916,8.87,0.1
+1,S,standard,1.0,Parry/Dodge +1,stat,Enith,5.424,0.455,,0.916,8.87,0.1
+1,S,standard,1.0,Parry/Dodge +1,stat,Felix,5.467,0.414,,0.916,8.87,0.1
+1,S,standard,1.0,Parry/Dodge +1,stat,Jackal,1.929,0.275,,0.916,8.87,0.1
+1,S,standard,1.0,Parry/Dodge +1,stat,Hanforth,2.543,0.348,,0.916,8.87,0.1
+1,S,standard,1.0,Autoswing,stat,Enith,2.923,0.593,,0.916,8.87,0.1
+1,S,standard,1.0,Autoswing,stat,Felix,1.396,0.601,,0.916,8.87,0.1
+1,S,standard,1.0,Autoswing,stat,Jackal,8.174,0.788,,0.916,8.87,0.1
+1,S,standard,1.0,Autoswing,stat,Hanforth,1.439,0.517,,0.916,8.87,0.1
+1,S,horde,1.0,"crippled 1, first hit",crippled,Enith,-0.103,0.211,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, first hit",crippled,Felix,0.318,0.246,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, first hit",crippled,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, first hit",crippled,Hanforth,0.084,0.193,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 2, first hit",crippled,Enith,0.103,0.188,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 2, first hit",crippled,Felix,0.159,0.24,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 2, first hit",crippled,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 2, first hit",crippled,Hanforth,0.103,0.194,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 3, first hit",crippled,Enith,0.103,0.181,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 3, first hit",crippled,Felix,0.197,0.244,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 3, first hit",crippled,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 3, first hit",crippled,Hanforth,0.084,0.193,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4, first hit",crippled,Enith,0.094,0.168,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4, first hit",crippled,Felix,0.14,0.237,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4, first hit",crippled,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4, first hit",crippled,Hanforth,0.075,0.193,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 6, first hit",crippled,Enith,0.084,0.166,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 6, first hit",crippled,Felix,0.197,0.244,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 6, first hit",crippled,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 6, first hit",crippled,Hanforth,0.075,0.193,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, every hit",crippled,Enith,0.037,0.329,1.318,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, every hit",crippled,Felix,1.329,0.668,3.638,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, every hit",crippled,Jackal,0.262,0.314,2.948,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1, every hit",crippled,Hanforth,-0.037,0.241,1.418,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Enith,1.255,0.838,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Felix,1.03,0.789,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal,-0.562,0.794,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth,1.872,0.958,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Enith,2.341,0.983,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Felix,2.05,0.899,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal,1.442,0.989,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth,2.949,1.065,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, first hit",slowed,Enith,0.187,0.124,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, first hit",slowed,Felix,-0.084,0.088,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, first hit",slowed,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, first hit",slowed,Hanforth,0.037,0.037,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 2, first hit",slowed,Enith,-0.066,0.184,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 2, first hit",slowed,Felix,0.169,0.152,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 2, first hit",slowed,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 2, first hit",slowed,Hanforth,0.047,0.047,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 3, first hit",slowed,Enith,-0.037,0.15,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 3, first hit",slowed,Felix,0.178,0.179,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 3, first hit",slowed,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 3, first hit",slowed,Hanforth,-0.066,0.098,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4, first hit",slowed,Enith,0.066,0.153,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4, first hit",slowed,Felix,0.103,0.152,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4, first hit",slowed,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4, first hit",slowed,Hanforth,-0.009,0.047,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 6, first hit",slowed,Enith,0.131,0.154,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 6, first hit",slowed,Felix,0.225,0.195,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 6, first hit",slowed,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 6, first hit",slowed,Hanforth,-0.009,0.047,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, every hit",slowed,Enith,0.131,0.134,1.306,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, every hit",slowed,Felix,0.403,0.455,3.586,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, every hit",slowed,Jackal,0.403,0.215,2.946,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1, every hit",slowed,Hanforth,0.206,0.104,1.42,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Enith,2.397,0.844,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Felix,2.2,0.841,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal,1.376,0.736,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth,2.94,0.933,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Enith,7.377,1.633,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Felix,5.814,1.342,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal,3.501,1.508,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth,6.329,1.545,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, first hit",harried,Enith,0.262,0.168,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, first hit",harried,Felix,-0.178,0.276,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, first hit",harried,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, first hit",harried,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"harried 2, first hit",harried,Enith,0.206,0.163,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"harried 2, first hit",harried,Felix,-0.103,0.286,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"harried 2, first hit",harried,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"harried 2, first hit",harried,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"harried 3, first hit",harried,Enith,0.328,0.201,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"harried 3, first hit",harried,Felix,-0.15,0.277,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"harried 3, first hit",harried,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"harried 3, first hit",harried,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4, first hit",harried,Enith,0.281,0.172,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4, first hit",harried,Felix,-0.225,0.264,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4, first hit",harried,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4, first hit",harried,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"harried 6, first hit",harried,Enith,0.421,0.208,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"harried 6, first hit",harried,Felix,0.206,0.173,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"harried 6, first hit",harried,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"harried 6, first hit",harried,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, every hit",harried,Enith,0.515,0.224,1.316,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, every hit",harried,Felix,-0.056,0.569,3.614,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, every hit",harried,Jackal,0.075,0.097,2.966,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1, every hit",harried,Hanforth,-0.037,0.037,1.416,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Enith,-0.346,0.601,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Felix,0.674,0.537,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal,-0.515,0.499,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth,0.543,0.329,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Enith,0.618,0.681,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Felix,1.732,0.575,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal,0.112,0.625,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth,0.917,0.445,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Enith,0.0,0.0,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Felix,0.084,0.075,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, first hit",vulnerable,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Enith,-0.037,0.037,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Felix,0.056,0.085,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 2, first hit",vulnerable,Hanforth,-0.037,0.037,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Enith,-0.019,0.042,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Felix,0.056,0.085,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 3, first hit",vulnerable,Hanforth,-0.037,0.037,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Enith,-0.019,0.042,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Felix,0.056,0.085,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4, first hit",vulnerable,Hanforth,-0.037,0.037,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Enith,-0.019,0.042,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Felix,0.056,0.085,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 6, first hit",vulnerable,Hanforth,-0.037,0.037,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Enith,0.0,0.0,1.308,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Felix,0.094,0.083,3.592,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Jackal,0.178,0.16,2.96,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1, every hit",vulnerable,Hanforth,-0.056,0.089,1.418,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Enith,-0.056,0.466,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Felix,0.047,0.15,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal,-0.178,0.151,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth,-0.122,0.176,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Enith,0.468,0.629,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Felix,0.852,0.544,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal,0.403,0.476,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth,0.262,0.535,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1, first hit",taunt,Enith,-0.094,0.063,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1, first hit",taunt,Felix,-0.019,0.019,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1, first hit",taunt,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1, first hit",taunt,Hanforth,-0.075,0.096,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4, first hit",taunt,Enith,-0.112,0.153,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4, first hit",taunt,Felix,0.234,0.18,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4, first hit",taunt,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4, first hit",taunt,Hanforth,-0.075,0.096,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Enith,-4.559,1.977,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Felix,4.541,1.537,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal,0.075,1.545,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth,-0.328,1.815,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Enith,-4.606,1.917,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Felix,5.636,1.57,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal,0.15,1.526,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth,-0.431,1.762,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1, first hit",fright,Enith,0.206,0.26,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1, first hit",fright,Felix,0.187,0.209,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1, first hit",fright,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1, first hit",fright,Hanforth,0.075,0.166,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4, first hit",fright,Enith,0.122,0.258,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4, first hit",fright,Felix,0.234,0.202,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4, first hit",fright,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4, first hit",fright,Hanforth,0.075,0.166,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Enith,-0.515,1.823,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Felix,-1.348,1.487,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal,-1.704,1.625,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth,1.395,1.579,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Enith,-0.524,1.845,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Felix,-1.451,1.491,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal,-2.312,1.606,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth,3.071,1.628,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, first hit",bleeding,Enith,0.262,0.14,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, first hit",bleeding,Felix,0.084,0.114,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, first hit",bleeding,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, first hit",bleeding,Hanforth,0.197,0.146,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 4, first hit",bleeding,Enith,0.337,0.176,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 4, first hit",bleeding,Felix,0.318,0.19,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 4, first hit",bleeding,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 4, first hit",bleeding,Hanforth,0.197,0.146,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, every hit",bleeding,Enith,0.262,0.16,1.292,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, every hit",bleeding,Felix,1.348,0.569,3.534,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, every hit",bleeding,Jackal,0.58,0.313,2.932,0.855,5.84,0.136
+1,S,horde,1.0,"bleeding 1, every hit",bleeding,Hanforth,0.365,0.182,1.41,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 1, first hit",necrotic,Enith,0.0,0.0,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 1, first hit",necrotic,Felix,0.0,0.0,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 1, first hit",necrotic,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 1, first hit",necrotic,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 4, first hit",necrotic,Enith,0.0,0.0,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 4, first hit",necrotic,Felix,0.0,0.0,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 4, first hit",necrotic,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"necrotic 4, first hit",necrotic,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Enith,0.0,0.0,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Felix,0.0,0.0,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, first hit",weak_fire,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Enith,0.0,0.0,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Felix,0.0,0.0,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4, first hit",weak_fire,Hanforth,0.0,0.0,0.706,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Enith,0.0,0.0,1.308,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Felix,0.0,0.0,3.596,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Jackal,0.0,0.0,2.956,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1, every hit",weak_fire,Hanforth,0.0,0.0,1.418,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Enith,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Felix,0.0,0.0,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth,0.0,0.0,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Enith,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Felix,0.0,0.0,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth,0.0,0.0,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, every hit",badluck,Enith,0.037,0.329,1.318,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, every hit",badluck,Felix,1.301,0.667,3.642,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, every hit",badluck,Jackal,0.262,0.314,2.948,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, every hit",badluck,Hanforth,-0.037,0.241,1.418,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Enith,2.322,0.952,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Felix,1.798,0.855,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal,0.702,0.925,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth,2.65,1.036,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, first turn",hasted,Enith,6.984,2.051,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, first turn",hasted,Felix,2.125,1.553,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, first turn",hasted,Jackal,1.994,1.85,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, first turn",hasted,Hanforth,1.517,1.429,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 2, first turn",hasted,Enith,7.977,1.967,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 2, first turn",hasted,Felix,2.49,1.645,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 2, first turn",hasted,Jackal,1.648,1.854,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 2, first turn",hasted,Hanforth,1.732,1.426,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 4, first turn",hasted,Enith,8.754,1.982,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 4, first turn",hasted,Felix,4.044,1.686,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 4, first turn",hasted,Jackal,1.901,1.853,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 4, first turn",hasted,Hanforth,1.685,1.427,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 6, first turn",hasted,Enith,8.81,1.974,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 6, first turn",hasted,Felix,4.316,1.681,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 6, first turn",hasted,Jackal,1.901,1.866,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 6, first turn",hasted,Hanforth,1.704,1.419,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, every turn",hasted,Enith,8.66,1.975,4.252,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, every turn",hasted,Felix,4.616,1.664,4.856,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, every turn",hasted,Jackal,2.032,1.857,4.454,0.855,5.84,0.136
+1,S,horde,1.0,"hasted 1, every turn",hasted,Hanforth,1.704,1.419,3.684,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, first turn",protected,Enith,1.741,0.676,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, first turn",protected,Felix,0.871,0.581,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, first turn",protected,Jackal,1.741,0.873,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, first turn",protected,Hanforth,1.123,0.792,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"protected 4, first turn",protected,Enith,7.733,1.295,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"protected 4, first turn",protected,Felix,2.771,0.732,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"protected 4, first turn",protected,Jackal,5.589,1.344,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"protected 4, first turn",protected,Hanforth,8.351,1.341,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, every turn",protected,Enith,4.775,0.926,4.696,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, every turn",protected,Felix,4.25,0.722,5.356,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, every turn",protected,Jackal,3.885,0.901,4.724,0.855,5.84,0.136
+1,S,horde,1.0,"protected 1, every turn",protected,Hanforth,3.792,0.902,3.968,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Enith,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Felix,0.0,0.0,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Jackal,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, first turn",ward_fire,Hanforth,0.0,0.0,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Enith,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Felix,0.0,0.0,0.996,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Jackal,0.0,0.0,0.99,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 4, first turn",ward_fire,Hanforth,0.0,0.0,0.94,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Enith,0.0,0.0,4.504,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Felix,0.0,0.0,5.11,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Jackal,0.0,0.0,4.538,0.855,5.84,0.136
+1,S,horde,1.0,"ward_fire 1, every turn",ward_fire,Hanforth,0.0,0.0,3.732,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, every turn",goodluck,Enith,3.548,0.84,3.598,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, every turn",goodluck,Felix,7.321,1.211,4.444,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, every turn",goodluck,Jackal,4.241,0.886,3.964,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, every turn",goodluck,Hanforth,1.966,0.658,2.434,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, first attack",goodluck,Enith,0.693,0.763,0.84,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, first attack",goodluck,Felix,3.511,1.167,0.984,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, first attack",goodluck,Jackal,0.431,0.766,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"goodluck 1, first attack",goodluck,Hanforth,1.358,0.584,0.752,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, first hit",badluck,Enith,-0.103,0.211,0.76,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, first hit",badluck,Felix,0.318,0.246,0.98,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, first hit",badluck,Jackal,0.0,0.0,0.962,0.855,5.84,0.136
+1,S,horde,1.0,"badluck 1, first hit",badluck,Hanforth,0.084,0.193,0.706,0.855,5.84,0.136
+1,S,horde,1.0,Accuracy +1,stat,Enith,2.163,0.505,,0.855,5.84,0.136
+1,S,horde,1.0,Accuracy +1,stat,Felix,2.294,0.661,,0.855,5.84,0.136
+1,S,horde,1.0,Accuracy +1,stat,Jackal,1.938,0.516,,0.855,5.84,0.136
+1,S,horde,1.0,Accuracy +1,stat,Hanforth,1.32,0.447,,0.855,5.84,0.136
+1,S,horde,1.0,Damage +1,stat,Enith,2.958,0.721,,0.855,5.84,0.136
+1,S,horde,1.0,Damage +1,stat,Felix,9.465,1.226,,0.855,5.84,0.136
+1,S,horde,1.0,Damage +1,stat,Jackal,4.962,0.834,,0.855,5.84,0.136
+1,S,horde,1.0,Damage +1,stat,Hanforth,2.369,0.56,,0.855,5.84,0.136
+1,S,horde,1.0,Parry/Dodge +1,stat,Enith,3.099,0.69,,0.855,5.84,0.136
+1,S,horde,1.0,Parry/Dodge +1,stat,Felix,1.994,0.819,,0.855,5.84,0.136
+1,S,horde,1.0,Parry/Dodge +1,stat,Jackal,3.567,0.809,,0.855,5.84,0.136
+1,S,horde,1.0,Parry/Dodge +1,stat,Hanforth,3.642,0.953,,0.855,5.84,0.136
+1,S,horde,1.0,Autoswing,stat,Enith,0.028,1.095,,0.855,5.84,0.136
+1,S,horde,1.0,Autoswing,stat,Felix,-1.442,1.274,,0.855,5.84,0.136
+1,S,horde,1.0,Autoswing,stat,Jackal,-1.367,0.88,,0.855,5.84,0.136
+1,S,horde,1.0,Autoswing,stat,Hanforth,-0.468,0.603,,0.855,5.84,0.136
+1,S,elites,1.0,"crippled 1, first hit",crippled,Enith,2.898,1.185,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, first hit",crippled,Felix,0.847,1.717,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, first hit",crippled,Jackal,3.242,1.718,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, first hit",crippled,Hanforth,3.212,1.547,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 2, first hit",crippled,Enith,2.942,1.237,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 2, first hit",crippled,Felix,3.709,1.711,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 2, first hit",crippled,Jackal,3.833,1.773,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 2, first hit",crippled,Hanforth,4.059,1.51,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 3, first hit",crippled,Enith,3.84,1.215,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 3, first hit",crippled,Felix,6.753,1.636,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 3, first hit",crippled,Jackal,4.811,1.616,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 3, first hit",crippled,Hanforth,4.519,1.497,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4, first hit",crippled,Enith,4.344,1.277,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4, first hit",crippled,Felix,6.571,1.714,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4, first hit",crippled,Jackal,6.498,1.72,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4, first hit",crippled,Hanforth,6.228,1.493,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 6, first hit",crippled,Enith,7.206,1.312,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 6, first hit",crippled,Felix,8.739,1.696,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 6, first hit",crippled,Jackal,7.768,1.781,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 6, first hit",crippled,Hanforth,8.418,1.531,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, every hit",crippled,Enith,5.016,1.278,2.916,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, every hit",crippled,Felix,10.791,1.656,6.042,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, every hit",crippled,Jackal,13.288,1.706,6.47,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1, every hit",crippled,Hanforth,7.367,1.574,4.336,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Enith,5.498,1.924,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Felix,4.548,1.895,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Jackal,4.884,1.915,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 1 on the boss, first turn",aim_crippled,Hanforth,3.745,1.853,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Enith,13.66,1.79,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Felix,14.354,1.798,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Jackal,12.908,1.854,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"crippled 4 on the boss, first turn",aim_crippled,Hanforth,12.112,1.834,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, first hit",slowed,Enith,2.38,0.735,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, first hit",slowed,Felix,0.533,1.022,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, first hit",slowed,Jackal,0.891,0.982,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, first hit",slowed,Hanforth,0.898,0.908,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 2, first hit",slowed,Enith,2.84,0.955,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 2, first hit",slowed,Felix,2.512,1.243,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 2, first hit",slowed,Jackal,3.337,1.294,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 2, first hit",slowed,Hanforth,4.205,1.221,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 3, first hit",slowed,Enith,4.278,0.978,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 3, first hit",slowed,Felix,4.089,1.383,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 3, first hit",slowed,Jackal,7.206,1.45,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 3, first hit",slowed,Hanforth,7.264,1.379,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4, first hit",slowed,Enith,6.286,1.127,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4, first hit",slowed,Felix,7.228,1.438,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4, first hit",slowed,Jackal,9.966,1.521,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4, first hit",slowed,Hanforth,8.177,1.359,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 6, first hit",slowed,Enith,9.221,1.182,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 6, first hit",slowed,Felix,9.849,1.473,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 6, first hit",slowed,Jackal,13.478,1.548,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 6, first hit",slowed,Hanforth,11.112,1.391,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, every hit",slowed,Enith,4.651,0.948,2.826,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, every hit",slowed,Felix,6.169,1.323,5.818,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, every hit",slowed,Jackal,7.754,1.3,6.52,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1, every hit",slowed,Hanforth,4.271,1.129,4.402,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Enith,0.475,0.884,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Felix,1.321,0.983,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Jackal,0.942,0.929,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 1 on the boss, first turn",aim_slowed,Hanforth,0.628,0.912,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Enith,15.04,1.828,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Felix,13.835,1.699,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Jackal,14.843,1.741,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"slowed 4 on the boss, first turn",aim_slowed,Hanforth,15.441,1.711,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, first hit",harried,Enith,0.935,0.567,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, first hit",harried,Felix,1.92,0.685,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, first hit",harried,Jackal,2.059,0.84,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, first hit",harried,Hanforth,1.234,0.688,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"harried 2, first hit",harried,Enith,2.205,0.539,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"harried 2, first hit",harried,Felix,2.643,0.686,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 2, first hit",harried,Jackal,4.089,0.91,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"harried 2, first hit",harried,Hanforth,2.081,0.745,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"harried 3, first hit",harried,Enith,2.49,0.609,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"harried 3, first hit",harried,Felix,2.38,0.661,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 3, first hit",harried,Jackal,5.352,0.945,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"harried 3, first hit",harried,Hanforth,3.41,0.822,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4, first hit",harried,Enith,3.22,0.675,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4, first hit",harried,Felix,2.964,0.749,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4, first hit",harried,Jackal,4.724,0.959,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4, first hit",harried,Hanforth,3.307,0.9,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"harried 6, first hit",harried,Enith,3.504,0.734,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"harried 6, first hit",harried,Felix,2.658,0.871,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 6, first hit",harried,Jackal,5.344,1.091,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"harried 6, first hit",harried,Hanforth,4.68,0.86,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, every hit",harried,Enith,2.059,0.679,2.682,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, every hit",harried,Felix,5.052,0.945,5.742,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, every hit",harried,Jackal,6.512,1.029,6.46,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1, every hit",harried,Hanforth,4.183,0.892,4.132,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Enith,1.124,0.744,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Felix,2.417,0.943,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Jackal,1.803,0.832,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 1 on the boss, first turn",aim_harried,Hanforth,1.497,0.822,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Enith,3.322,0.859,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Felix,4.841,1.151,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Jackal,3.972,0.959,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"harried 4 on the boss, first turn",aim_harried,Hanforth,3.169,1.0,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Enith,0.161,0.218,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Felix,-0.489,0.486,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Jackal,0.131,0.539,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, first hit",vulnerable,Hanforth,-0.029,0.496,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Enith,0.27,0.323,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Felix,0.642,0.847,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Jackal,0.248,0.758,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 2, first hit",vulnerable,Hanforth,0.781,0.612,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Enith,0.124,0.407,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Felix,0.818,0.952,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Jackal,1.365,0.897,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 3, first hit",vulnerable,Hanforth,1.906,0.767,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Enith,0.19,0.41,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Felix,1.044,0.998,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Jackal,1.168,0.927,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4, first hit",vulnerable,Hanforth,1.979,0.79,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Enith,0.19,0.41,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Felix,1.234,1.003,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Jackal,1.57,0.96,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 6, first hit",vulnerable,Hanforth,1.971,0.79,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Enith,0.256,0.228,2.728,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Felix,-0.621,0.642,5.812,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Jackal,0.847,0.733,6.558,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1, every hit",vulnerable,Hanforth,-0.007,0.527,4.25,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Enith,0.131,0.35,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Felix,0.073,0.433,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal,0.38,0.469,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth,-0.088,0.506,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Enith,1.891,0.919,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Felix,1.84,0.949,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal,1.446,0.895,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth,1.738,0.905,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1, first hit",taunt,Enith,-0.883,0.533,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1, first hit",taunt,Felix,3.775,1.178,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1, first hit",taunt,Jackal,4.884,1.684,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1, first hit",taunt,Hanforth,1.409,1.251,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4, first hit",taunt,Enith,1.891,0.966,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4, first hit",taunt,Felix,6.68,1.366,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4, first hit",taunt,Jackal,3.256,1.747,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4, first hit",taunt,Hanforth,3.563,1.382,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Enith,-1.665,1.306,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Felix,6.352,1.351,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Jackal,7.023,1.796,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 1 on the boss, first turn",aim_taunt,Hanforth,1.913,1.648,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Enith,1.621,1.63,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Felix,11.178,1.519,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Jackal,7.184,1.898,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"taunt 4 on the boss, first turn",aim_taunt,Hanforth,6.658,1.848,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1, first hit",fright,Enith,1.519,1.027,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1, first hit",fright,Felix,-1.234,1.244,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1, first hit",fright,Jackal,0.073,0.302,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1, first hit",fright,Hanforth,0.599,0.367,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4, first hit",fright,Enith,3.139,1.052,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4, first hit",fright,Felix,-3.519,1.555,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4, first hit",fright,Jackal,0.365,0.417,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4, first hit",fright,Hanforth,0.555,0.47,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Enith,5.322,1.431,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Felix,-1.285,1.175,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Jackal,0.577,0.38,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 1 on the boss, first turn",aim_fright,Hanforth,3.103,0.826,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Enith,8.608,1.689,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Felix,-2.249,1.498,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Jackal,1.752,0.645,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"fright 4 on the boss, first turn",aim_fright,Hanforth,3.191,0.855,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, first hit",bleeding,Enith,2.453,0.631,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, first hit",bleeding,Felix,3.132,0.785,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, first hit",bleeding,Jackal,3.526,0.837,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, first hit",bleeding,Hanforth,2.351,0.748,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 4, first hit",bleeding,Enith,6.388,0.961,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 4, first hit",bleeding,Felix,6.345,1.209,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 4, first hit",bleeding,Jackal,7.834,1.26,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 4, first hit",bleeding,Hanforth,6.914,1.164,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, every hit",bleeding,Enith,3.848,0.687,2.628,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, every hit",bleeding,Felix,9.214,1.103,5.44,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, every hit",bleeding,Jackal,10.981,1.171,5.928,1.096,9.95,0.14
+1,S,elites,1.0,"bleeding 1, every hit",bleeding,Hanforth,4.819,0.914,4.014,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 1, first hit",necrotic,Enith,0.504,0.232,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 1, first hit",necrotic,Felix,0.715,0.333,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 1, first hit",necrotic,Jackal,0.781,0.313,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 1, first hit",necrotic,Hanforth,0.635,0.266,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 4, first hit",necrotic,Enith,0.737,0.289,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 4, first hit",necrotic,Felix,0.584,0.5,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 4, first hit",necrotic,Jackal,0.986,0.493,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"necrotic 4, first hit",necrotic,Hanforth,1.424,0.438,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Enith,0.526,0.313,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Felix,1.796,0.542,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Jackal,1.54,0.628,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, first hit",weak_fire,Hanforth,1.708,0.577,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Enith,0.905,0.391,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Felix,4.695,0.919,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Jackal,4.475,0.93,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4, first hit",weak_fire,Hanforth,3.161,0.746,0.986,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Enith,0.526,0.313,2.712,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Felix,2.285,0.636,5.746,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Jackal,1.54,0.628,6.506,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1, every hit",weak_fire,Hanforth,2.008,0.625,4.19,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Enith,1.519,0.615,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Felix,1.599,0.531,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal,2.789,0.809,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth,0.569,0.499,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Enith,4.169,0.909,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Felix,4.016,0.814,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal,4.753,0.995,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth,3.869,0.88,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, every hit",badluck,Enith,5.038,1.282,2.912,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, every hit",badluck,Felix,11.214,1.643,6.052,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, every hit",badluck,Jackal,13.813,1.731,6.43,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, every hit",badluck,Hanforth,7.483,1.574,4.334,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Enith,5.658,1.944,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Felix,4.118,1.928,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Jackal,4.76,1.931,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1 on the boss, first turn",aim_badluck,Hanforth,3.439,1.889,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, first turn",hasted,Enith,1.256,1.759,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, first turn",hasted,Felix,4.183,1.238,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, first turn",hasted,Jackal,0.54,0.962,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, first turn",hasted,Hanforth,1.818,1.062,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 2, first turn",hasted,Enith,2.643,1.793,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 2, first turn",hasted,Felix,4.096,1.274,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 2, first turn",hasted,Jackal,-0.183,0.936,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 2, first turn",hasted,Hanforth,2.03,1.201,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 4, first turn",hasted,Enith,3.636,1.765,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 4, first turn",hasted,Felix,6.133,1.297,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 4, first turn",hasted,Jackal,0.803,0.956,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 4, first turn",hasted,Hanforth,3.665,1.249,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 6, first turn",hasted,Enith,5.373,1.783,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 6, first turn",hasted,Felix,6.534,1.331,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 6, first turn",hasted,Jackal,0.051,1.055,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 6, first turn",hasted,Hanforth,6.06,1.248,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, every turn",hasted,Enith,8.089,1.806,7.078,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, every turn",hasted,Felix,8.666,1.282,7.73,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, every turn",hasted,Jackal,1.015,0.999,8.77,1.096,9.95,0.14
+1,S,elites,1.0,"hasted 1, every turn",hasted,Hanforth,8.243,1.322,8.074,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, first turn",protected,Enith,1.066,0.809,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, first turn",protected,Felix,1.716,0.612,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, first turn",protected,Jackal,0.183,0.126,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, first turn",protected,Hanforth,0.438,0.215,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 4, first turn",protected,Enith,6.045,1.364,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 4, first turn",protected,Felix,6.564,0.914,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 4, first turn",protected,Jackal,0.46,0.291,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 4, first turn",protected,Hanforth,1.592,0.649,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, every turn",protected,Enith,6.009,1.101,7.786,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, every turn",protected,Felix,9.834,1.047,8.44,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, every turn",protected,Jackal,1.497,0.443,9.366,1.096,9.95,0.14
+1,S,elites,1.0,"protected 1, every turn",protected,Hanforth,1.38,0.358,9.07,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Enith,0.08,0.07,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Felix,-0.015,0.015,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Jackal,0.0,0.0,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, first turn",ward_fire,Hanforth,0.183,0.142,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Enith,0.935,0.332,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Felix,0.0,0.092,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Jackal,0.0,0.0,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 4, first turn",ward_fire,Hanforth,0.219,0.151,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Enith,0.927,0.333,7.848,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Felix,0.015,0.094,8.396,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Jackal,0.0,0.0,9.07,1.096,9.95,0.14
+1,S,elites,1.0,"ward_fire 1, every turn",ward_fire,Hanforth,0.212,0.143,8.98,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, every turn",goodluck,Enith,7.367,0.978,6.712,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, every turn",goodluck,Felix,10.521,1.143,7.428,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, every turn",goodluck,Jackal,8.579,1.122,7.832,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, every turn",goodluck,Hanforth,8.476,1.032,7.142,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, first attack",goodluck,Enith,1.175,0.768,0.97,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, first attack",goodluck,Felix,2.577,1.043,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, first attack",goodluck,Jackal,2.833,0.893,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"goodluck 1, first attack",goodluck,Hanforth,1.19,0.78,0.992,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, first hit",badluck,Enith,3.183,1.202,0.944,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, first hit",badluck,Felix,1.285,1.844,1.0,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, first hit",badluck,Jackal,3.453,1.804,0.998,1.096,9.95,0.14
+1,S,elites,1.0,"badluck 1, first hit",badluck,Hanforth,3.212,1.55,0.986,1.096,9.95,0.14
+1,S,elites,1.0,Accuracy +1,stat,Enith,1.373,0.626,,1.096,9.95,0.14
+1,S,elites,1.0,Accuracy +1,stat,Felix,2.935,0.766,,1.096,9.95,0.14
+1,S,elites,1.0,Accuracy +1,stat,Jackal,6.374,0.968,,1.096,9.95,0.14
+1,S,elites,1.0,Accuracy +1,stat,Hanforth,2.497,0.582,,1.096,9.95,0.14
+1,S,elites,1.0,Damage +1,stat,Enith,4.067,1.133,,1.096,9.95,0.14
+1,S,elites,1.0,Damage +1,stat,Felix,6.096,1.113,,1.096,9.95,0.14
+1,S,elites,1.0,Damage +1,stat,Jackal,9.374,1.083,,1.096,9.95,0.14
+1,S,elites,1.0,Damage +1,stat,Hanforth,8.111,1.136,,1.096,9.95,0.14
+1,S,elites,1.0,Parry/Dodge +1,stat,Enith,6.242,1.133,,1.096,9.95,0.14
+1,S,elites,1.0,Parry/Dodge +1,stat,Felix,5.242,1.012,,1.096,9.95,0.14
+1,S,elites,1.0,Parry/Dodge +1,stat,Jackal,1.387,0.499,,1.096,9.95,0.14
+1,S,elites,1.0,Parry/Dodge +1,stat,Hanforth,0.898,0.37,,1.096,9.95,0.14
+1,S,elites,1.0,Autoswing,stat,Enith,2.811,0.999,,1.096,9.95,0.14
+1,S,elites,1.0,Autoswing,stat,Felix,2.811,1.194,,1.096,9.95,0.14
+1,S,elites,1.0,Autoswing,stat,Jackal,14.383,1.474,,1.096,9.95,0.14
+1,S,elites,1.0,Autoswing,stat,Hanforth,2.679,1.071,,1.096,9.95,0.14
+1,S,boss,0.8,"crippled 1, first hit",crippled,Enith,4.007,1.667,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, first hit",crippled,Felix,4.166,1.766,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, first hit",crippled,Jackal,3.791,1.804,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, first hit",crippled,Hanforth,3.564,1.557,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 2, first hit",crippled,Enith,7.254,1.659,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 2, first hit",crippled,Felix,4.314,1.868,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 2, first hit",crippled,Jackal,6.084,1.692,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 2, first hit",crippled,Hanforth,9.274,1.625,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 3, first hit",crippled,Enith,11.896,1.73,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 3, first hit",crippled,Felix,10.739,2.011,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 3, first hit",crippled,Jackal,11.828,1.87,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 3, first hit",crippled,Hanforth,12.294,1.79,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4, first hit",crippled,Enith,16.868,1.964,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4, first hit",crippled,Felix,11.737,2.175,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4, first hit",crippled,Jackal,15.325,2.092,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4, first hit",crippled,Hanforth,14.961,1.867,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 6, first hit",crippled,Enith,20.353,2.082,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 6, first hit",crippled,Felix,17.572,2.236,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 6, first hit",crippled,Jackal,19.309,2.25,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 6, first hit",crippled,Hanforth,16.21,1.833,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, every hit",crippled,Enith,9.921,1.643,1.848,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, every hit",crippled,Felix,17.413,2.074,4.006,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, every hit",crippled,Jackal,18.73,2.043,4.558,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1, every hit",crippled,Hanforth,6.425,1.59,1.896,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Enith,8.309,2.303,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Felix,6.118,2.111,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Jackal,6.482,2.246,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 1 on the boss, first turn",aim_crippled,Hanforth,7.901,2.181,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Enith,21.318,2.362,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Felix,18.753,2.416,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Jackal,18.696,2.401,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"crippled 4 on the boss, first turn",aim_crippled,Hanforth,20.728,2.448,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, first hit",slowed,Enith,1.816,1.297,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, first hit",slowed,Felix,-2.656,1.55,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, first hit",slowed,Jackal,-0.443,1.37,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, first hit",slowed,Hanforth,1.01,1.007,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 2, first hit",slowed,Enith,-1.249,1.7,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 2, first hit",slowed,Felix,-3.178,2.191,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 2, first hit",slowed,Jackal,-2.906,2.189,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 2, first hit",slowed,Hanforth,-3.303,1.527,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 3, first hit",slowed,Enith,0.136,2.045,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 3, first hit",slowed,Felix,-7.197,2.12,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 3, first hit",slowed,Jackal,-2.804,2.356,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 3, first hit",slowed,Hanforth,-4.177,1.715,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4, first hit",slowed,Enith,2.338,1.866,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4, first hit",slowed,Felix,0.84,2.064,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4, first hit",slowed,Jackal,0.772,2.048,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4, first hit",slowed,Hanforth,3.042,1.527,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 6, first hit",slowed,Enith,8.684,1.851,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 6, first hit",slowed,Felix,5.165,2.063,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 6, first hit",slowed,Jackal,7.174,2.153,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 6, first hit",slowed,Hanforth,6.016,1.537,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, every hit",slowed,Enith,2.679,1.43,1.852,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, every hit",slowed,Felix,3.383,2.113,3.812,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, every hit",slowed,Jackal,0.726,2.203,4.802,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1, every hit",slowed,Hanforth,1.725,1.308,1.904,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Enith,1.271,1.554,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Felix,-2.043,1.649,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Jackal,1.521,1.761,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 1 on the boss, first turn",aim_slowed,Hanforth,-1.532,1.691,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Enith,6.788,2.577,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Felix,5.926,2.428,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Jackal,8.366,2.587,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"slowed 4 on the boss, first turn",aim_slowed,Hanforth,9.785,2.536,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, first hit",harried,Enith,1.646,0.575,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, first hit",harried,Felix,0.976,0.579,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, first hit",harried,Jackal,0.897,0.574,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, first hit",harried,Hanforth,0.499,0.637,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"harried 2, first hit",harried,Enith,3.36,0.843,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"harried 2, first hit",harried,Felix,1.646,0.722,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 2, first hit",harried,Jackal,1.487,0.51,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"harried 2, first hit",harried,Hanforth,2.191,0.748,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"harried 3, first hit",harried,Enith,3.95,0.823,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"harried 3, first hit",harried,Felix,1.85,0.814,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 3, first hit",harried,Jackal,3.462,0.818,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"harried 3, first hit",harried,Hanforth,3.156,0.632,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4, first hit",harried,Enith,4.189,0.912,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4, first hit",harried,Felix,2.52,0.783,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4, first hit",harried,Jackal,4.473,0.898,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4, first hit",harried,Hanforth,4.245,0.832,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"harried 6, first hit",harried,Enith,6.822,1.128,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"harried 6, first hit",harried,Felix,3.916,0.862,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 6, first hit",harried,Jackal,5.244,1.038,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"harried 6, first hit",harried,Hanforth,5.494,0.953,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, every hit",harried,Enith,2.293,0.654,1.798,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, every hit",harried,Felix,5.528,0.944,3.754,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, every hit",harried,Jackal,6.084,1.063,4.532,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1, every hit",harried,Hanforth,2.009,0.637,1.858,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Enith,-0.068,0.793,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Felix,0.897,0.958,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Jackal,2.293,0.817,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 1 on the boss, first turn",aim_harried,Hanforth,0.499,0.637,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Enith,4.053,0.931,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Felix,7.503,1.296,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Jackal,6.311,1.211,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"harried 4 on the boss, first turn",aim_harried,Hanforth,3.031,0.831,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Enith,0.193,0.299,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Felix,0.216,0.243,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Jackal,0.295,0.481,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, first hit",vulnerable,Hanforth,0.102,0.251,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Enith,0.488,0.342,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Felix,0.17,0.273,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Jackal,0.261,0.52,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 2, first hit",vulnerable,Hanforth,0.295,0.286,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Enith,0.84,0.472,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Felix,0.783,0.584,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Jackal,1.09,0.595,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 3, first hit",vulnerable,Hanforth,0.908,0.469,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Enith,0.692,0.487,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Felix,0.783,0.584,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Jackal,1.01,0.642,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4, first hit",vulnerable,Hanforth,0.908,0.469,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Enith,0.386,0.621,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Felix,1.816,0.724,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Jackal,0.874,0.816,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 6, first hit",vulnerable,Hanforth,1.26,0.544,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Enith,0.295,0.273,1.788,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Felix,0.454,0.312,3.796,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Jackal,1.181,0.589,4.578,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1, every hit",vulnerable,Hanforth,0.148,0.332,1.86,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Enith,0.023,0.305,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Felix,-0.079,0.317,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal,0.068,0.201,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth,-0.102,0.23,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Enith,2.089,0.773,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Felix,1.771,0.766,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal,1.759,0.805,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth,1.669,0.762,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1, first hit",taunt,Enith,2.259,1.301,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1, first hit",taunt,Felix,0.976,0.969,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1, first hit",taunt,Jackal,-13.281,2.275,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1, first hit",taunt,Hanforth,0.125,1.426,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4, first hit",taunt,Enith,6.811,1.733,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4, first hit",taunt,Felix,11.329,1.936,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4, first hit",taunt,Jackal,-15.699,2.969,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4, first hit",taunt,Hanforth,-2.043,1.642,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Enith,-3.235,2.017,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Felix,3.235,1.388,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Jackal,-20.07,2.927,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 1 on the boss, first turn",aim_taunt,Hanforth,-10.727,2.355,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Enith,2.134,2.547,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Felix,15.075,2.25,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Jackal,-21.636,3.137,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"taunt 4 on the boss, first turn",aim_taunt,Hanforth,-13.395,2.733,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1, first hit",fright,Enith,4.189,1.42,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1, first hit",fright,Felix,-6.516,2.026,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1, first hit",fright,Jackal,0.534,0.459,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1, first hit",fright,Hanforth,-0.704,0.797,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4, first hit",fright,Enith,6.663,1.594,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4, first hit",fright,Felix,-3.61,2.262,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4, first hit",fright,Jackal,0.522,0.568,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4, first hit",fright,Hanforth,2.236,1.017,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Enith,1.271,1.737,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Felix,-11.431,2.403,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Jackal,1.544,0.821,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 1 on the boss, first turn",aim_fright,Hanforth,4.62,1.571,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Enith,7.537,2.121,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Felix,-8.979,2.624,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Jackal,2.917,0.913,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"fright 4 on the boss, first turn",aim_fright,Hanforth,6.538,1.616,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, first hit",bleeding,Enith,1.85,0.468,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, first hit",bleeding,Felix,1.612,0.454,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, first hit",bleeding,Jackal,1.555,0.453,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, first hit",bleeding,Hanforth,1.816,0.475,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 4, first hit",bleeding,Enith,10.171,1.331,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 4, first hit",bleeding,Felix,10.126,1.354,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 4, first hit",bleeding,Jackal,9.603,1.344,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 4, first hit",bleeding,Hanforth,7.276,1.173,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, every hit",bleeding,Enith,3.757,0.774,1.71,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, every hit",bleeding,Felix,9.603,1.278,3.624,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, every hit",bleeding,Jackal,11.896,1.391,4.23,0.705,7.77,0.252
+1,S,boss,0.8,"bleeding 1, every hit",bleeding,Hanforth,3.814,0.79,1.798,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 1, first hit",necrotic,Enith,0.0,0.0,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 1, first hit",necrotic,Felix,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 1, first hit",necrotic,Jackal,0.0,0.0,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 1, first hit",necrotic,Hanforth,0.0,0.0,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 4, first hit",necrotic,Enith,0.0,0.0,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 4, first hit",necrotic,Felix,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 4, first hit",necrotic,Jackal,0.0,0.0,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"necrotic 4, first hit",necrotic,Hanforth,0.0,0.0,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Enith,1.464,0.463,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Felix,1.033,0.321,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Jackal,0.976,0.512,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, first hit",weak_fire,Hanforth,1.328,0.384,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Enith,2.951,0.624,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Felix,5.142,0.858,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Jackal,3.871,0.802,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4, first hit",weak_fire,Hanforth,2.6,0.578,0.812,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Enith,1.612,0.486,1.776,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Felix,2.679,0.616,3.762,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Jackal,0.976,0.512,4.568,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1, every hit",weak_fire,Hanforth,1.419,0.394,1.854,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Enith,1.26,0.437,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Felix,0.965,0.298,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal,2.679,0.609,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth,0.931,0.31,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Enith,5.585,0.942,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Felix,6.016,0.895,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal,7.662,1.108,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth,5.505,0.871,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, every hit",badluck,Enith,6.743,1.571,1.846,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, every hit",badluck,Felix,11.249,2.083,3.944,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, every hit",badluck,Jackal,14.405,2.026,4.568,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, every hit",badluck,Hanforth,5.392,1.606,1.874,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Enith,6.788,2.255,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Felix,5.801,2.081,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Jackal,6.709,2.141,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1 on the boss, first turn",aim_badluck,Hanforth,6.357,2.232,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, first turn",hasted,Enith,4.756,2.151,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, first turn",hasted,Felix,2.372,1.621,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, first turn",hasted,Jackal,-2.895,1.347,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, first turn",hasted,Hanforth,-1.567,1.216,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 2, first turn",hasted,Enith,6.198,2.219,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 2, first turn",hasted,Felix,2.395,1.769,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 2, first turn",hasted,Jackal,-2.872,1.347,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 2, first turn",hasted,Hanforth,-0.602,1.351,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 4, first turn",hasted,Enith,8.956,2.242,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 4, first turn",hasted,Felix,5.29,1.892,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 4, first turn",hasted,Jackal,-1.476,1.576,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 4, first turn",hasted,Hanforth,3.042,1.578,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 6, first turn",hasted,Enith,9.592,2.276,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 6, first turn",hasted,Felix,6.947,1.993,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 6, first turn",hasted,Jackal,-1.873,1.503,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 6, first turn",hasted,Hanforth,4.257,1.652,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, every turn",hasted,Enith,10.273,2.24,5.328,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, every turn",hasted,Felix,8.332,1.997,6.21,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, every turn",hasted,Jackal,-1.759,1.437,7.08,0.705,7.77,0.252
+1,S,boss,0.8,"hasted 1, every turn",hasted,Hanforth,4.972,1.687,5.71,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, first turn",protected,Enith,-1.476,1.011,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, first turn",protected,Felix,1.339,1.069,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, first turn",protected,Jackal,1.022,0.603,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, first turn",protected,Hanforth,2.509,1.059,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 4, first turn",protected,Enith,3.542,1.707,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 4, first turn",protected,Felix,6.232,1.425,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 4, first turn",protected,Jackal,2.191,1.029,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 4, first turn",protected,Hanforth,2.509,1.358,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, every turn",protected,Enith,3.474,1.549,6.36,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, every turn",protected,Felix,8.673,1.396,6.718,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, every turn",protected,Jackal,2.395,0.841,7.244,0.705,7.77,0.252
+1,S,boss,0.8,"protected 1, every turn",protected,Hanforth,4.654,1.252,6.526,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Enith,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Felix,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Jackal,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, first turn",ward_fire,Hanforth,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Enith,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Felix,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Jackal,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 4, first turn",ward_fire,Hanforth,0.0,0.0,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Enith,0.0,0.0,6.258,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Felix,0.0,0.0,6.534,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Jackal,0.0,0.0,7.17,0.705,7.77,0.252
+1,S,boss,0.8,"ward_fire 1, every turn",ward_fire,Hanforth,0.0,0.0,6.272,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, every turn",goodluck,Enith,7.503,1.277,5.372,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, every turn",goodluck,Felix,12.282,1.478,5.914,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, every turn",goodluck,Jackal,10.216,1.383,6.404,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, every turn",goodluck,Hanforth,8.434,1.186,4.89,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, first attack",goodluck,Enith,1.896,1.077,0.966,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, first attack",goodluck,Felix,3.224,1.148,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, first attack",goodluck,Jackal,2.316,0.983,0.992,0.705,7.77,0.252
+1,S,boss,0.8,"goodluck 1, first attack",goodluck,Hanforth,2.35,0.693,0.904,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, first hit",badluck,Enith,4.291,1.552,0.88,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, first hit",badluck,Felix,3.485,1.707,1.0,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, first hit",badluck,Jackal,3.928,1.625,0.988,0.705,7.77,0.252
+1,S,boss,0.8,"badluck 1, first hit",badluck,Hanforth,1.408,1.465,0.812,0.705,7.77,0.252
+1,S,boss,0.8,Accuracy +1,stat,Enith,2.531,0.738,,0.705,7.77,0.252
+1,S,boss,0.8,Accuracy +1,stat,Felix,4.359,0.941,,0.705,7.77,0.252
+1,S,boss,0.8,Accuracy +1,stat,Jackal,4.972,0.981,,0.705,7.77,0.252
+1,S,boss,0.8,Accuracy +1,stat,Hanforth,1.532,0.708,,0.705,7.77,0.252
+1,S,boss,0.8,Damage +1,stat,Enith,4.28,1.078,,0.705,7.77,0.252
+1,S,boss,0.8,Damage +1,stat,Felix,8.934,1.427,,0.705,7.77,0.252
+1,S,boss,0.8,Damage +1,stat,Jackal,10.341,1.236,,0.705,7.77,0.252
+1,S,boss,0.8,Damage +1,stat,Hanforth,5.392,0.971,,0.705,7.77,0.252
+1,S,boss,0.8,Parry/Dodge +1,stat,Enith,4.166,1.198,,0.705,7.77,0.252
+1,S,boss,0.8,Parry/Dodge +1,stat,Felix,6.89,1.277,,0.705,7.77,0.252
+1,S,boss,0.8,Parry/Dodge +1,stat,Jackal,1.351,0.507,,0.705,7.77,0.252
+1,S,boss,0.8,Parry/Dodge +1,stat,Hanforth,4.416,0.997,,0.705,7.77,0.252
+1,S,boss,0.8,Autoswing,stat,Enith,3.598,1.232,,0.705,7.77,0.252
+1,S,boss,0.8,Autoswing,stat,Felix,1.964,1.318,,0.705,7.77,0.252
+1,S,boss,0.8,Autoswing,stat,Jackal,16.38,1.851,,0.705,7.77,0.252
+1,S,boss,0.8,Autoswing,stat,Hanforth,2.35,0.948,,0.705,7.77,0.252
+1,S,fire,1.25,"crippled 1, first hit",crippled,Enith,1.187,0.465,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, first hit",crippled,Felix,1.872,0.866,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, first hit",crippled,Jackal,2.247,0.861,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, first hit",crippled,Hanforth,0.539,0.459,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 2, first hit",crippled,Enith,1.242,0.447,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 2, first hit",crippled,Felix,2.612,0.846,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 2, first hit",crippled,Jackal,2.932,0.93,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 2, first hit",crippled,Hanforth,1.096,0.561,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 3, first hit",crippled,Enith,1.352,0.449,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 3, first hit",crippled,Felix,2.493,0.866,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 3, first hit",crippled,Jackal,2.721,0.897,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 3, first hit",crippled,Hanforth,1.187,0.609,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4, first hit",crippled,Enith,1.37,0.447,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4, first hit",crippled,Felix,2.393,0.866,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4, first hit",crippled,Jackal,3.105,0.943,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4, first hit",crippled,Hanforth,1.699,0.596,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 6, first hit",crippled,Enith,1.525,0.447,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 6, first hit",crippled,Felix,2.539,0.856,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 6, first hit",crippled,Jackal,3.37,0.931,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 6, first hit",crippled,Hanforth,2.192,0.626,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, every hit",crippled,Enith,1.671,0.532,2.032,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, every hit",crippled,Felix,4.822,1.083,4.4,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, every hit",crippled,Jackal,6.018,0.991,5.03,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1, every hit",crippled,Hanforth,0.968,0.546,1.998,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Enith,2.658,1.2,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Felix,3.142,0.993,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Jackal,3.26,1.114,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 1 on the boss, first turn",aim_crippled,Hanforth,2.804,1.063,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Enith,6.064,1.274,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Felix,6.137,1.137,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Jackal,6.438,1.205,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"crippled 4 on the boss, first turn",aim_crippled,Hanforth,6.21,1.158,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, first hit",slowed,Enith,-0.155,0.129,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, first hit",slowed,Felix,0.183,0.297,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, first hit",slowed,Jackal,-0.046,0.373,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, first hit",slowed,Hanforth,-0.858,0.338,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 2, first hit",slowed,Enith,-0.548,0.28,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 2, first hit",slowed,Felix,0.274,0.19,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 2, first hit",slowed,Jackal,-0.164,0.376,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 2, first hit",slowed,Hanforth,-0.128,0.418,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 3, first hit",slowed,Enith,-0.228,0.22,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 3, first hit",slowed,Felix,-0.174,0.264,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 3, first hit",slowed,Jackal,0.932,0.462,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 3, first hit",slowed,Hanforth,-0.795,0.545,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4, first hit",slowed,Enith,-0.311,0.206,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4, first hit",slowed,Felix,0.082,0.27,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4, first hit",slowed,Jackal,1.388,0.562,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4, first hit",slowed,Hanforth,0.311,0.533,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 6, first hit",slowed,Enith,-0.429,0.299,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 6, first hit",slowed,Felix,0.073,0.426,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 6, first hit",slowed,Jackal,1.9,0.727,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 6, first hit",slowed,Hanforth,-0.219,0.637,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, every hit",slowed,Enith,-0.064,0.185,2.024,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, every hit",slowed,Felix,0.493,0.531,4.376,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, every hit",slowed,Jackal,0.192,0.532,5.086,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1, every hit",slowed,Hanforth,-0.63,0.399,2.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Enith,0.018,0.018,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Felix,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Jackal,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 1 on the boss, first turn",aim_slowed,Hanforth,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Enith,4.84,1.209,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Felix,2.795,0.935,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Jackal,3.881,1.122,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"slowed 4 on the boss, first turn",aim_slowed,Hanforth,4.192,1.164,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, first hit",harried,Enith,0.84,0.564,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, first hit",harried,Felix,1.05,0.52,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, first hit",harried,Jackal,0.895,0.761,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, first hit",harried,Hanforth,0.174,0.154,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"harried 2, first hit",harried,Enith,0.475,0.502,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"harried 2, first hit",harried,Felix,1.644,0.608,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"harried 2, first hit",harried,Jackal,1.041,0.729,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"harried 2, first hit",harried,Hanforth,-0.046,0.167,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"harried 3, first hit",harried,Enith,0.986,0.511,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"harried 3, first hit",harried,Felix,1.945,0.593,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"harried 3, first hit",harried,Jackal,1.973,0.726,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"harried 3, first hit",harried,Hanforth,0.411,0.199,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4, first hit",harried,Enith,0.639,0.605,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4, first hit",harried,Felix,2.055,0.693,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4, first hit",harried,Jackal,2.037,0.832,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4, first hit",harried,Hanforth,0.201,0.259,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"harried 6, first hit",harried,Enith,2.219,0.658,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"harried 6, first hit",harried,Felix,2.886,0.698,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"harried 6, first hit",harried,Jackal,2.447,0.872,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"harried 6, first hit",harried,Hanforth,0.667,0.322,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, every hit",harried,Enith,1.224,0.539,2.012,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, every hit",harried,Felix,2.53,0.671,4.406,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, every hit",harried,Jackal,1.626,0.82,5.066,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1, every hit",harried,Hanforth,0.493,0.349,2.002,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Enith,1.836,0.702,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Felix,2.74,0.858,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Jackal,0.95,0.804,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 1 on the boss, first turn",aim_harried,Hanforth,0.785,0.679,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Enith,3.534,0.91,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Felix,5.242,1.039,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Jackal,3.251,0.931,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"harried 4 on the boss, first turn",aim_harried,Hanforth,3.297,0.913,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Enith,0.037,0.029,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Felix,-0.082,0.131,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Jackal,-0.027,0.116,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, first hit",vulnerable,Hanforth,-0.037,0.186,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Enith,0.037,0.039,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Felix,-0.082,0.23,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Jackal,-0.055,0.11,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 2, first hit",vulnerable,Hanforth,-0.082,0.185,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Enith,0.082,0.077,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Felix,-0.091,0.23,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Jackal,-0.055,0.11,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 3, first hit",vulnerable,Hanforth,-0.11,0.204,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Enith,0.146,0.1,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Felix,-0.037,0.233,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Jackal,-0.037,0.112,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4, first hit",vulnerable,Hanforth,0.037,0.216,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Enith,0.183,0.104,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Felix,-0.064,0.283,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Jackal,-0.037,0.142,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 6, first hit",vulnerable,Hanforth,0.192,0.234,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Enith,0.155,0.092,2.008,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Felix,-0.146,0.16,4.42,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Jackal,-0.11,0.296,5.07,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1, every hit",vulnerable,Hanforth,0.018,0.221,1.986,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Enith,-0.274,0.191,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Felix,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Jackal,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 1 on the boss, first turn",aim_vulnerable,Hanforth,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Enith,-0.247,0.196,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Felix,0.0,0.0,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Jackal,0.009,0.065,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"vulnerable 4 on the boss, first turn",aim_vulnerable,Hanforth,-0.009,0.07,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1, first hit",taunt,Enith,0.046,0.124,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1, first hit",taunt,Felix,-0.347,0.588,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1, first hit",taunt,Jackal,0.466,0.98,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1, first hit",taunt,Hanforth,0.192,0.311,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4, first hit",taunt,Enith,-0.046,0.138,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4, first hit",taunt,Felix,-0.192,0.652,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4, first hit",taunt,Jackal,0.676,1.016,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4, first hit",taunt,Hanforth,-0.32,0.521,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Enith,1.288,1.371,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Felix,-0.429,0.847,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Jackal,2.475,1.488,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 1 on the boss, first turn",aim_taunt,Hanforth,-2.393,1.323,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Enith,1.543,1.415,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Felix,0.676,0.976,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Jackal,2.009,1.501,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"taunt 4 on the boss, first turn",aim_taunt,Hanforth,-4.374,1.466,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1, first hit",fright,Enith,0.009,0.57,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1, first hit",fright,Felix,-1.014,1.038,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1, first hit",fright,Jackal,0.301,0.327,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1, first hit",fright,Hanforth,0.146,0.284,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4, first hit",fright,Enith,-0.301,0.607,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4, first hit",fright,Felix,-1.626,1.079,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4, first hit",fright,Jackal,-0.128,0.442,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4, first hit",fright,Hanforth,0.128,0.355,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Enith,0.301,0.795,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Felix,0.384,1.223,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Jackal,-0.055,0.443,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 1 on the boss, first turn",aim_fright,Hanforth,0.429,0.619,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Enith,0.977,1.034,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Felix,-0.566,1.302,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Jackal,-0.082,0.492,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"fright 4 on the boss, first turn",aim_fright,Hanforth,0.356,0.651,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, first hit",bleeding,Enith,0.119,0.134,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, first hit",bleeding,Felix,0.639,0.551,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, first hit",bleeding,Jackal,0.676,0.535,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, first hit",bleeding,Hanforth,0.192,0.216,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 4, first hit",bleeding,Enith,0.32,0.239,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 4, first hit",bleeding,Felix,1.379,0.578,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 4, first hit",bleeding,Jackal,3.507,0.785,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 4, first hit",bleeding,Hanforth,1.224,0.472,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, every hit",bleeding,Enith,0.712,0.298,1.974,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, every hit",bleeding,Felix,2.539,0.656,4.28,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, every hit",bleeding,Jackal,3.178,0.739,4.894,0.876,8.05,0.07
+1,S,fire,1.25,"bleeding 1, every hit",bleeding,Hanforth,0.466,0.262,1.958,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 1, first hit",necrotic,Enith,0.018,0.043,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 1, first hit",necrotic,Felix,0.027,0.057,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 1, first hit",necrotic,Jackal,0.146,0.12,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 1, first hit",necrotic,Hanforth,-0.009,0.263,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 4, first hit",necrotic,Enith,0.009,0.044,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 4, first hit",necrotic,Felix,0.027,0.057,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 4, first hit",necrotic,Jackal,0.082,0.136,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"necrotic 4, first hit",necrotic,Hanforth,-0.037,0.261,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Enith,0.767,0.413,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Felix,0.064,0.08,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Jackal,2.1,0.519,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, first hit",weak_fire,Hanforth,0.018,0.018,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Enith,0.703,0.415,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Felix,0.119,0.109,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Jackal,3.16,0.661,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4, first hit",weak_fire,Hanforth,0.174,0.218,0.882,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Enith,0.795,0.413,2.044,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Felix,0.137,0.111,4.37,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Jackal,2.1,0.519,4.988,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1, every hit",weak_fire,Hanforth,0.009,0.02,2.002,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Enith,1.059,0.434,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Felix,1.233,0.485,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Jackal,1.89,0.657,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 1 on the boss, first turn",aim_weak_fire,Hanforth,1.132,0.474,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Enith,1.169,0.523,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Felix,1.662,0.575,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Jackal,2.091,0.701,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"weak_fire 4 on the boss, first turn",aim_weak_fire,Hanforth,1.653,0.563,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, every hit",badluck,Enith,1.671,0.544,2.056,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, every hit",badluck,Felix,7.553,0.998,4.47,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, every hit",badluck,Jackal,6.968,1.039,5.024,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, every hit",badluck,Hanforth,2.046,0.675,2.024,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Enith,2.584,1.199,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Felix,3.123,0.993,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Jackal,3.397,1.112,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1 on the boss, first turn",aim_badluck,Hanforth,2.712,1.068,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, first turn",hasted,Enith,4.018,1.449,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, first turn",hasted,Felix,8.192,1.482,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, first turn",hasted,Jackal,0.256,1.146,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, first turn",hasted,Hanforth,1.726,0.968,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 2, first turn",hasted,Enith,5.963,1.572,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 2, first turn",hasted,Felix,9.826,1.486,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 2, first turn",hasted,Jackal,0.228,1.181,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 2, first turn",hasted,Hanforth,2.411,1.05,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 4, first turn",hasted,Enith,6.676,1.537,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 4, first turn",hasted,Felix,10.904,1.497,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 4, first turn",hasted,Jackal,-0.457,1.2,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 4, first turn",hasted,Hanforth,3.452,1.104,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 6, first turn",hasted,Enith,7.005,1.524,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 6, first turn",hasted,Felix,11.516,1.493,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 6, first turn",hasted,Jackal,-0.365,1.203,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 6, first turn",hasted,Hanforth,3.315,1.103,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, every turn",hasted,Enith,6.977,1.524,6.106,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, every turn",hasted,Felix,11.918,1.485,5.924,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, every turn",hasted,Jackal,0.009,1.17,7.594,0.876,8.05,0.07
+1,S,fire,1.25,"hasted 1, every turn",hasted,Hanforth,3.425,1.107,6.514,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, first turn",protected,Enith,0.795,0.708,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, first turn",protected,Felix,3.306,0.721,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, first turn",protected,Jackal,0.237,0.138,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, first turn",protected,Hanforth,1.945,0.566,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 4, first turn",protected,Enith,10.046,1.073,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 4, first turn",protected,Felix,9.808,1.038,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 4, first turn",protected,Jackal,1.251,0.324,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 4, first turn",protected,Hanforth,8.0,0.765,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, every turn",protected,Enith,8.877,1.018,6.588,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, every turn",protected,Felix,9.269,0.999,6.878,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, every turn",protected,Jackal,0.694,0.291,7.812,0.876,8.05,0.07
+1,S,fire,1.25,"protected 1, every turn",protected,Hanforth,5.489,0.587,7.172,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Enith,5.233,0.863,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Felix,5.799,0.927,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Jackal,0.11,0.193,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, first turn",ward_fire,Hanforth,4.594,0.723,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Enith,15.982,1.261,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Felix,12.466,1.173,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Jackal,0.84,0.249,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 4, first turn",ward_fire,Hanforth,10.201,0.917,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Enith,16.566,1.238,6.626,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Felix,12.037,1.117,6.892,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Jackal,0.904,0.376,7.828,0.876,8.05,0.07
+1,S,fire,1.25,"ward_fire 1, every turn",ward_fire,Hanforth,7.836,0.844,7.238,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, every turn",goodluck,Enith,3.333,0.962,5.63,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, every turn",goodluck,Felix,9.461,1.221,5.88,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, every turn",goodluck,Jackal,9.105,1.185,6.294,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, every turn",goodluck,Hanforth,4.247,0.892,4.924,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, first attack",goodluck,Enith,0.466,0.86,0.976,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, first attack",goodluck,Felix,3.16,1.18,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, first attack",goodluck,Jackal,2.292,1.205,1.0,0.876,8.05,0.07
+1,S,fire,1.25,"goodluck 1, first attack",goodluck,Hanforth,1.26,0.763,0.954,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, first hit",badluck,Enith,1.005,0.452,0.9,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, first hit",badluck,Felix,2.256,0.84,0.996,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, first hit",badluck,Jackal,2.521,0.873,0.998,0.876,8.05,0.07
+1,S,fire,1.25,"badluck 1, first hit",badluck,Hanforth,1.269,0.644,0.882,0.876,8.05,0.07
+1,S,fire,1.25,Accuracy +1,stat,Enith,1.479,0.591,,0.876,8.05,0.07
+1,S,fire,1.25,Accuracy +1,stat,Felix,3.151,0.986,,0.876,8.05,0.07
+1,S,fire,1.25,Accuracy +1,stat,Jackal,2.831,0.61,,0.876,8.05,0.07
+1,S,fire,1.25,Accuracy +1,stat,Hanforth,2.21,0.622,,0.876,8.05,0.07
+1,S,fire,1.25,Damage +1,stat,Enith,3.005,0.731,,0.876,8.05,0.07
+1,S,fire,1.25,Damage +1,stat,Felix,6.539,0.973,,0.876,8.05,0.07
+1,S,fire,1.25,Damage +1,stat,Jackal,5.799,0.822,,0.876,8.05,0.07
+1,S,fire,1.25,Damage +1,stat,Hanforth,3.699,0.766,,0.876,8.05,0.07
+1,S,fire,1.25,Parry/Dodge +1,stat,Enith,2.237,0.666,,0.876,8.05,0.07
+1,S,fire,1.25,Parry/Dodge +1,stat,Felix,2.338,0.777,,0.876,8.05,0.07
+1,S,fire,1.25,Parry/Dodge +1,stat,Jackal,-0.849,0.609,,0.876,8.05,0.07
+1,S,fire,1.25,Parry/Dodge +1,stat,Hanforth,0.073,0.477,,0.876,8.05,0.07
+1,S,fire,1.25,Autoswing,stat,Enith,4.009,1.123,,0.876,8.05,0.07
+1,S,fire,1.25,Autoswing,stat,Felix,3.489,1.007,,0.876,8.05,0.07
+1,S,fire,1.25,Autoswing,stat,Jackal,6.009,1.275,,0.876,8.05,0.07
+1,S,fire,1.25,Autoswing,stat,Hanforth,-0.393,0.823,,0.876,8.05,0.07
