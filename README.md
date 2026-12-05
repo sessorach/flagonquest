@@ -13,6 +13,14 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-05 — Common Effects become switches
+
+Crippled, Vulnerable, Hasted and Wounded now work by Good and Bad Luck instead of minus numbers, and the simulator measured what every effect is worth.
+
+- Crippled is Bad Luck on attacks, Vulnerable Good Luck against Vital, Mental and Vigilant, and Hasted a free move each turn, as long as any stacks remain.
+- Wounded gives Bad Luck on your flips and Good Luck to attacks against you, and there's a new elemental Weakness to go with Ward.
+- A broad simulator study gave each effect a low, average and high value across parties, Levels and kinds of fight, ready for repricing the cards that use them.
+
 ### 2026-12-03 — Trimming the top-Level Techniques
 
 Went through the biggest Techniques one at a time to fit the new 10 XP ceiling.

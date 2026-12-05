@@ -12051,6 +12051,9 @@ Per application, Value (stacks put on with one hit, or aimed at the biggest enem
 | Crippled, aimed | 1 / 4 | 0.4 / 1.2 | 1.6 / 4.1 | 1.9 / 8.9 |
 | Harried, on a hit | 1 / 2 / 4 / 6 | 0.3 / 0.7 / 0.7 / 1.0 | 1.1 / 1.8 / 2.9 / 4.0 | 2.1 / 4.0 / 6.8 / 8.2 |
 | Harried, aimed | 1 / 4 | 2.0 / 5.2 | 2.0 / 5.2 | 2.5 / 8.9 |
+| Vulnerable, on a hit (party AV) | 1 / 2 / 4 / 6 | 0.3 / 0.3 / 0.4 / 0.5 | 2.0 / 3.4 / 5.7 / 7.1 | 3.4 / 7.1 / 12.8 / 17.1 |
+| Vulnerable, aimed (party AV) | 1 / 4 | 2.7 / 4.7 | 3.8 / 11.2 | 4.2 / 15.6 |
+| Vulnerable, parties that don't attack Vital/Mental/Vigilant | 1 / 4 | 0.0 / 0.2 | 0.3 / 0.6 | 0.2 / 0.9 |
 | Slowed, on a hit | 1 / 2 / 4 / 6 | -0.2 / 0.3 / 1.2 / 1.7 | 0.7 / 1.9 / 4.3 / 5.9 | 0.4 / 2.7 / 6.1 / 10.4 |
 | Slowed, aimed | 1 / 4 | 0.1 / 3.2 | 0.6 / 6.1 | 0.6 / 8.2 |
 | Hasted, from turn 1 | 1 / 2 / 4 / 6 | 0.5 / -0.1 / -0.2 / -0.2 | 2.9 / 3.1 / 4.0 / 4.5 | 1.8 / 2.9 / 4.8 / 5.7 |
@@ -12063,11 +12066,11 @@ Per application, Value (stacks put on with one hit, or aimed at the biggest enem
 | Necrotic, on a hit | 1 / 4 | 0 / 0 | 0.6 / 1.1 | 0.9 / 2.3 |
 | Protected, turn 1 | 1 / 4 | 0.4 / 4.2 | 1.8 / 10.2 | 1.1 / 6.7 (12.1 on the tank) |
 
-A fight's worth, one stack on every hit (or every turn): Crippled 1.2 / 5.6 / 10.7, Harried 0.5 / 2.8 / 7.4, Slowed 0.2 / 2.8 / 4.7, Hasted 2.3 / 5.1 / 7.3 (9.9 on a melee carrier), Bleeding 1.4 / 4.0 / 12.9, Fire Weakness 0.5 / 4.5 / 21.1 (party deals Fire).
+A fight's worth, one stack on every hit (or every turn): Crippled 1.2 / 5.6 / 10.7, Vulnerable (AV) 0.7 / 8.6 / 9.7, Harried 0.5 / 2.8 / 7.4, Slowed 0.2 / 2.8 / 4.7, Hasted 2.3 / 5.1 / 7.3 (9.9 on a melee carrier), Bleeding 1.4 / 4.0 / 12.9, Fire Weakness 0.5 / 4.5 / 21.1 (party deals Fire).
 
 What it says:
 
-- Flattening. One stack to four: THE TABEL had Crippled, Vulnerable and Slowed at ten times (1.5 to 15). Measured in ordinary fights it's now 2.7 times for Crippled, 2.6 for Harried and 1.4 for Hasted; Slowed, whose rule didn't change, is 6 times. Against something that lives (High), Crippled stays linear, about one Bad Luck flip (2.0) a stack, since each stack is another round of Bad Luck. That's the duration doing it, and it's fair: four rounds of Bad Luck on an Ogre are worth four of one. If it should be flatter there too, a decay that halves (1, 2, 4 and 8 stacks lasting 1, 2, 3 and 4 turns) would do it; not tested.
+- Flattening. One stack to four: THE TABEL had Crippled, Vulnerable and Slowed at ten times (1.5 to 15). Measured in ordinary fights it's now 2.7 times for Crippled, 2.6 for Harried, 2.9 for Vulnerable and 1.4 for Hasted; Slowed, whose rule didn't change, is 6 times. Against something that lives (High), Crippled stays linear, about one Bad Luck flip (2.0) a stack, since each stack is another round of Bad Luck. That's the duration doing it, and it's fair: four rounds of Bad Luck on an Ogre are worth four of one. If it should be flatter there too, a decay that halves (1, 2, 4 and 8 stacks lasting 1, 2, 3 and 4 turns) would do it; not tested.
 - Near-useless cases:
   - Vulnerable when the party doesn't attack Vital, Mental or Vigilant: 0.3 for one stack, 0.6 for four (the sample parties mostly swing at Dodge and Parry).
   - Weakness with no one dealing that element: 0. Ward with no enemy dealing it: 0 to 1.6.
@@ -12077,4 +12080,19 @@ What it says:
   - Taunted from anyone but the tank is a loss (down to -9 in the boss fights).
   - Frightened from a melee character is a loss (-1.3 a hit with one stack, -6.5 in the boss fights): the enemy leaves the fighter for the back line. From the back line it's 0.2 to 1.0. THE TABEL has 2.2 a stack.
   - Necrotic against enemies with no healing or Protected: 0.
+- Party AV plays at its own enemy Health (x1.0 for Elites and the boss; at A's settings it lost 36-76% of those) and its Level 1 boss fights still lost 42%, so Vulnerable's High comes from Level 1 Elites and Level 3. On AV's own Good Luck its Autoswing reads 2.9, not 5.5: attacks against Vital miss more, so a Luck flip is worth more there. By the Autoswing scale Vulnerable's numbers would be about 1.9 times these.
 - Levels. Level 3 reads like Level 1 within the noise, except Harried higher (more attacks to use it) and Crippled lower (Level 3 parties kill the target before its turn more often).
+
+Proposed THE TABEL weights from this (pending the designer; they replace the F x (1 + k x (N - 1)) proposal above), as the first stack and then each stack after it, at Mid, with the rate for something that lives (Elites, bosses) where it differs:
+
+| Effect | First stack | Each stack after | Against something that lives | Old THE TABEL (1 / 2 / 4) |
+|---|---|---|---|---|
+| Crippled | 1.3 | 0.55 | 2.0 each | 1.5 / 4.5 / 15 |
+| Harried | 1.1 (aimed 2.0) | 0.6 (aimed 1.1) | 2.1, then 1.2 | 1 / 2 / 4 |
+| Vulnerable, party that uses it | 2.0 | 1.0 | about 3 each | 1 / 3 / 10 |
+| Hasted | 2.9 (back line 1.2, melee that closes 5.5) | 0.3 | | 0.55 / 1.65 / 5.5 |
+| Slowed | 0.7 | 1.0 | | 1.1 / 3.3 / 11 |
+| Fire Weakness, party that deals Fire | 1.7 | 1.0 | | new |
+| Fire Ward, against Fire enemies | 6.3 | 2.6 | | 2.72 / 5.28 / 9.92 |
+
+Vulnerable and Weakness are 0.3 or less, and Ward about 1, when the party or the enemies don't have the matching attacks; a card that grants them should say who it's for or be priced near that. Taunted and Frightened depend on the carrier more than the fight; left for their own cards.
