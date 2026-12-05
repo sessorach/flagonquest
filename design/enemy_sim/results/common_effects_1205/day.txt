@@ -1,2 +1,39 @@
 60 cells, 300 fights per mix each
   0/960 chunks
+  500/960 chunks
+
+== Party A, standard +1 Slots, whole days fights, enemy Health x1.0: base 23.3 expected Health left, 10.54 rounds, losses 9.9%; one PC's +1 Health = 0.896
+| Test | Applied a fight | THE TABEL | TABEL rates x sim counts | Measured | Measured / TABEL | Hilde | Browndog | Carrick | Sable |
+|---|---|---|---|---|---|---|---|---|---|
+| crippled 1, first hit | 1.94 | 2.91 | 0.31 | +0.74 ± 0.16 | 25% | +0.12 | +1.02 | +0.89 | +0.93 |
+| crippled 2, first hit | 1.94 | 8.72 | 0.96 | +1.09 ± 0.22 | 12% | +0.58 | +1.06 | +1.65 | +1.07 |
+| crippled 4, first hit | 1.94 | 29.09 | 2.57 | +1.33 ± 0.22 | 5% | +1.03 | +1.45 | +1.59 | +1.23 |
+| crippled 1, every hit | 7.38 | 11.07 | 1.90 | +2.92 ± 0.24 | 26% | +1.24 | +2.12 | +3.38 | +4.92 |
+| harried 1, first hit | 1.94 | 1.94 | 1.06 | +1.64 ± 0.31 | 84% | +1.81 | +1.61 | +2.16 | +0.98 |
+| harried 2, first hit | 1.94 | 3.88 | 2.10 | +2.11 ± 0.32 | 54% | +2.63 | +1.73 | +2.80 | +1.27 |
+| harried 4, first hit | 1.94 | 7.75 | 4.36 | +2.83 ± 0.32 | 36% | +3.62 | +2.89 | +2.85 | +1.95 |
+| harried 1, every hit | 7.30 | 7.30 | 3.68 | +1.79 ± 0.37 | 25% | +1.85 | +1.19 | +2.03 | +2.10 |
+
+What happened, per carrier (Hilde / Browndog / Carrick / Sable):
+  crippled 1, first hit: 0.26 enemy attack points, 0.24 stack-turns / 0.41 enemy attack points, 0.39 stack-turns / 0.37 enemy attack points, 0.37 stack-turns / 0.22 enemy attack points, 0.25 stack-turns
+  crippled 2, first hit: 0.79 enemy attack points, 0.78 stack-turns / 1.25 enemy attack points, 1.25 stack-turns / 1.13 enemy attack points, 1.16 stack-turns / 0.69 enemy attack points, 0.81 stack-turns
+  crippled 4, first hit: 2.13 enemy attack points, 2.15 stack-turns / 3.46 enemy attack points, 3.52 stack-turns / 3.02 enemy attack points, 3.14 stack-turns / 1.65 enemy attack points, 1.96 stack-turns
+  crippled 1, every hit: 1.37 enemy attack points, 1.36 stack-turns / 1.73 enemy attack points, 1.73 stack-turns / 1.92 enemy attack points, 1.99 stack-turns / 2.56 enemy attack points, 2.74 stack-turns
+  harried 1, first hit: 0.92 party attack points / 1.09 party attack points / 1.55 party attack points / 0.70 party attack points
+  harried 2, first hit: 2.13 party attack points / 2.14 party attack points / 2.89 party attack points / 1.24 party attack points
+  harried 4, first hit: 4.15 party attack points / 4.32 party attack points / 5.56 party attack points / 3.39 party attack points
+  harried 1, every hit: 3.02 party attack points / 3.07 party attack points / 4.28 party attack points / 4.33 party attack points
+
+== Party AV, standard +1 Slots, whole days fights, enemy Health x1.0: base 15.5 expected Health left, 14.90 rounds, losses 32.0%; one PC's +1 Health = 0.742
+| Test | Applied a fight | THE TABEL | TABEL rates x sim counts | Measured | Measured / TABEL | Hilde | Browndog | Carrick | Sable |
+|---|---|---|---|---|---|---|---|---|---|
+| vulnerable 1, first hit | 1.92 | 1.92 | 1.49 | +3.26 ± 0.46 | 170% | +3.88 | +3.82 | +2.12 | +3.24 |
+| vulnerable 2, first hit | 1.92 | 5.75 | 3.48 | +4.28 ± 0.48 | 74% | +4.88 | +5.20 | +3.32 | +3.74 |
+| vulnerable 4, first hit | 1.92 | 19.17 | 9.30 | +6.28 ± 0.51 | 33% | +6.48 | +7.45 | +5.61 | +5.59 |
+| vulnerable 1, every hit | 7.84 | 7.84 | 7.25 | +10.18 ± 0.55 | 130% | +9.53 | +9.02 | +9.68 | +12.49 |
+
+What happened, per carrier (Hilde / Browndog / Carrick / Sable):
+  vulnerable 1, first hit: 1.56 party attack points, 0.26 stack-turns / 1.50 party attack points, 0.40 stack-turns / 1.85 party attack points, 0.41 stack-turns / 1.04 party attack points, 0.22 stack-turns
+  vulnerable 2, first hit: 3.49 party attack points, 0.86 stack-turns / 3.62 party attack points, 1.34 stack-turns / 4.45 party attack points, 1.34 stack-turns / 2.37 party attack points, 0.80 stack-turns
+  vulnerable 4, first hit: 8.73 party attack points, 2.42 stack-turns / 10.26 party attack points, 3.81 stack-turns / 11.90 party attack points, 3.69 stack-turns / 6.33 party attack points, 2.06 stack-turns
+  vulnerable 1, every hit: 5.65 party attack points, 1.67 stack-turns / 5.71 party attack points, 2.14 stack-turns / 7.52 party attack points, 2.45 stack-turns / 10.10 party attack points, 3.89 stack-turns
