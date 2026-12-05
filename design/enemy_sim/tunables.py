@@ -300,9 +300,12 @@ WOUNDED_RULES = True
 # what each costs; the defaults are the rule as written. The designer
 # cut the -2 Speed on 2026-11-23, so WOUNDED_SPEED is 0 (2 reproduces
 # older numbers).
-WOUNDED_DEFENSE = 2
+WOUNDED_DEFENSE = 0  # 2 until 2026-12-05
 WOUNDED_SPEED = 0
 WOUNDED_BAD_LUCK = True
+# Attacks against a Wounded PC have Good Luck (designer, 2026-12-05: Wounded
+# is Luck both ways now, with WOUNDED_DEFENSE 0 in place of -2 to all Defenses).
+WOUNDED_GOOD_LUCK = True
 
 
 # ---- Line of sight (2026-10-08) ----
@@ -528,16 +531,21 @@ DEBUFF_IGNORE_CRIPPLED = 3  # Crippled stacks at which the party leaves an enemy
 # a stack; 'x2' -2 a stack; 'ap' -1 Speed a stack and 1 less AP on a turn
 # that starts Slowed; 'dodge' -1 Speed and -1 Dodge a stack; 'encounter'
 # never decaying.
-CRIPPLED_RULE = 'base'
+CRIPPLED_RULE = 'badluck'
 # Luck in place of numbers (designer, 2026-11-12). CRIPPLED_RULE 'badluck'
 # is above; 'badluck_spend' is Bad Luck on attacks with a stack spent by
 # each attack and none at the end of the turn. Harried and Vulnerable:
 # 'goodluck' gives attackers against those Defenses Good Luck while the
 # target has any stacks, 'goodluck_n' Good Luck once a stack; no penalty
 # either way. Hasted 'move': no Speed, and the turn's first move is free.
-HARRIED_RULE = 'base'
-VULNERABLE_RULE = 'base'
-HASTED_RULE = 'base'
+# The rules since 2026-12-05 (designer: Common Effects are switches, with
+# their stacks as duration): Crippled 'badluck', Harried 'goodluck_n',
+# Vulnerable 'goodluck', Hasted 'move', and Wounded as Luck both ways. The
+# old numbers: SIM_SET="CRIPPLED_RULE='base',HARRIED_RULE='base',
+# VULNERABLE_RULE='base',HASTED_RULE='base',WOUNDED_DEFENSE=2,WOUNDED_GOOD_LUCK=False".
+HARRIED_RULE = 'goodluck_n'
+VULNERABLE_RULE = 'goodluck'
+HASTED_RULE = 'move'
 SLOWED_RULE = 'base'
 # Wing Clip and Hamstring give this many times their stacks (2026-11-11 test of
 # a cheaper price per stack; 1 is the rules).

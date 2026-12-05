@@ -1,0 +1,2 @@
+60 cells, 300 fights per mix each
+  0/960 chunks

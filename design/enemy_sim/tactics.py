@@ -507,9 +507,11 @@ def def_pen(u, opp_def):
 
 
 def def_luck(u, opp_def):
-    """Good Luck an attacker gets from them instead (the luck rules)."""
+    """Good Luck an attacker gets from them instead (the luck rules), plus
+    Wounded's (T.WOUNDED_GOOD_LUCK)."""
     n, rule = _def_stacks(u, opp_def)
-    return 0 if rule == 'base' else n if rule == 'goodluck_n' else int(n > 0)
+    luck = 0 if rule == 'base' else n if rule == 'goodluck_n' else int(n > 0)
+    return luck + (1 if T.WOUNDED_GOOD_LUCK and pc_wounded(u) else 0)
 
 
 def slow(u):
