@@ -428,7 +428,10 @@ def enemy_resist_for_pc_attack(pc, target):
     armor-doesn't-stop-magic tradeoff this is modeling, not a bug."""
     if pc.get('dmg_type') not in (None, 'Physical'):
         # Attunement / Resist (X) enemies keep a per-element adjustment.
-        return target['elemres'] + target.get('resist_by_type', {}).get(pc['dmg_type'], 0)
+        # glossary.md, Weakness: -2 Resist to its type while any stacks
+        # (only the effect check's test rider gives it out, 2026-12-05).
+        weak = 2 if pc['dmg_type'] == 'Fire' and target.get('weak_fire', 0) > 0 else 0
+        return target['elemres'] + target.get('resist_by_type', {}).get(pc['dmg_type'], 0) - weak
     return target['physres']
 
 
@@ -816,13 +819,14 @@ def _test_effects(pc):
 
 
 # The effect check's test effects by when they land (see _test_effects).
-TEST_ON_HIT = ('crippled', 'vulnerable', 'slowed', 'bleeding', 'necrotic', 'harried', 'badluck', 'taunt', 'fright')
+TEST_ON_HIT = ('crippled', 'vulnerable', 'slowed', 'bleeding', 'necrotic', 'harried', 'badluck', 'taunt', 'fright',
+               'weak_fire')
 TEST_ON_SELF = ('protected', 'hasted', 'ward_fire', 'ward_shadow', 'goodluck', 'tauntguard')
 
 
 def _test_rider(pc, target, eff, n):
     """Puts one of the effect check's debuffs (TEST_ON_HIT) on `target`."""
-    if eff in ('crippled', 'vulnerable', 'slowed', 'bleeding', 'necrotic'):
+    if eff in ('crippled', 'vulnerable', 'slowed', 'bleeding', 'necrotic', 'weak_fire'):
         _gain(target, eff, n)
     elif eff == 'harried':
         target['harried'] = target.get('harried', 0) + n
@@ -3094,7 +3098,7 @@ def _take_enemy_turn(e, enemies, pcs, rnd, movement_on, trace, enemy_log, party_
     # stack off per bearer's own turn. Bleeding (from Furious Rage) loses a
     # stack the same way, and that stack deals 1. Vulnerable never decayed
     # on enemies until 2026-10-09.
-    for key in ('crippled', 'slowed', 'vulnerable'):
+    for key in ('crippled', 'slowed', 'vulnerable', 'weak_fire'):
         _decay(e, key)
     for key in ('frightened', 'necrotic'):
         if _decay(e, key) and key == 'frightened' and e['frightened'] == 0:
