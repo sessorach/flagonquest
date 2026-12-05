@@ -25,6 +25,9 @@ and Browndog's weapons.
 
     python3 experiments/common_effects/study.py -n 200 -o results/common_effects_1205/study
     python3 experiments/common_effects/study.py --read results/common_effects_1205/study
+    python3 experiments/common_effects/study.py --luck "crippled 1, first hit" "harried 4, first hit"
+    python3 experiments/common_effects/study.py --luck "hasted 1, first turn" --who Hilde,Browndog,Felix,Enith
+    python3 experiments/common_effects/study.py --also results/common_effects_1205/study_av -p AV --luck "vulnerable 1, first hit"
 
 Each (Level, party) block writes its own CSV and is skipped once it
 exists, so a restart picks up where it stopped."""
@@ -43,11 +46,14 @@ MIX_MULT = []
 # Enemy Health multiplier per (Level, party, set): about the toughest
 # setting where the party still wins 80% or more (study's set_difficulty
 # runs, 60 fights a mix at x1, x1.25, x1.75). Party S is much the weakest.
-# AV plays A's.
+# AV has its own (below): it attacks Vital, and loses more.
 _M = lambda std, horde, elites, boss, fire: dict(standard=std, horde=horde, elites=elites, boss=boss, fire=fire)
 MULTS = {(1, "A"): _M(1.75, 1.25, 1.75, 1.5, 1.75), (1, "S"): _M(1.0, 1.0, 1.0, 0.8, 1.25),
          (1, "U"): _M(1.5, 1.0, 1.5, 1.25, 1.75), (3, "A"): _M(1.75, 1.5, 1.75, 1.75, 1.75),
-         (3, "S"): _M(1.0, 1.0, 1.0, 0.8, 1.25), (3, "U"): _M(1.75, 1.5, 1.75, 1.75, 1.75)}
+         (3, "S"): _M(1.0, 1.0, 1.0, 0.8, 1.25), (3, "U"): _M(1.75, 1.5, 1.75, 1.75, 1.75),
+         # AV hits Vital instead of Dodge/Parry and lost 36-76% of the elite and boss fights at
+         # A's settings, too many for the ladder (the first run, results/.../study); its own:
+         (1, "AV"): _M(1.25, 1.25, 1.0, 1.0, 1.75), (3, "AV"): _M(1.75, 1.5, 1.0, 1.0, 1.75)}
 
 PARTIES = {
     1: {"A": ["Hilde", "Browndog", "Carrick", "Sable"], "S": ["Enith", "Felix", "Jackal", "Hanforth"],
@@ -131,7 +137,7 @@ def block(L, pname, n, out):
     LEVEL[0] = L
     ss = sets(L)
     ec.MIXES[:] = [mix for _, mixes in ss for mix in mixes]  # the Pool's workers fork after this
-    m = MULTS[(L, "A" if pname == "AV" else pname)]
+    m = MULTS[(L, pname)]
     MIX_MULT[:] = [m[sname] for sname, mixes in ss for _ in mixes]
     ec.PARTIES.clear()
     ec.PARTIES[pname] = PARTIES[L][pname]
@@ -205,6 +211,51 @@ def read(out):
                     print(f"| {t} | " + " | ".join(cellz) + " |")
 
 
+OFFENSE = ("harried", "vulnerable", "weak_fire", "bleeding", "necrotic", "hasted", "goodluck", "Accuracy", "Damage",
+           "Autoswing")
+
+
+def luck(folders, parties, tests, who=()):
+    """Low / Mid / High Value per application, read against a Luck yardstick from
+    the same cells (balance_weights_notes.md, "The broad study"): the test over
+    Good Luck on the carrier's first attack (x2.4) for the party's offense, or over
+    Bad Luck on the enemy's next flip (x2.2, the aimed one for aimed tests).
+    Mid is the standard mixes, High the better of Elites and boss, Low the worst
+    set (the horde read against its party's standard yardstick). Cells the base
+    party lost over 20% of are left out. `parties` takes "A" or "3A"; `who`
+    keeps only those carriers."""
+    from collections import defaultdict
+    cell, loss = defaultdict(dict), {}
+    for out in folders:
+        for fn in sorted(os.listdir(out)):
+            for r in csv.DictReader(open(f"{out}/{fn}")) if fn.endswith(".csv") else ():
+                k = (r["level"], r["party"], r["set"])
+                cell[k].setdefault(r["test"], {})[r["carrier"]] = float(r["value"])
+                loss[k] = float(r["base_losses"])
+
+    def ratio(t, s):
+        off = t.split()[0] in OFFENSE
+        y = "goodluck 1, first attack" if off else "badluck 1 on the boss, first turn" if "boss" in t else "badluck 1, first hit"
+        e = d = 0
+        for (L, p, s_), c in cell.items():
+            if s_ != s or loss[(L, p, s_)] > 0.2 or (p not in parties and L + p not in parties):
+                continue
+            cy = cell.get((L, p, "standard"), {}) if s == "horde" else c
+            vals = [v for w, v in c.get(t, {}).items() if not who or w.split(" (")[0] in who]
+            if vals and y in cy:
+                e, d = e + st.mean(vals), d + st.mean(cy[y].values())
+        return e / d * (2.4 if off else 2.2) if d > 0.5 else None
+
+    f = lambda v: "-" if v is None else f"{v:.1f}"
+    print("| Test | Low | Mid | High | horde / elites / boss / fire |\n|---|---|---|---|---|")
+    for t in tests:
+        v = {s: ratio(t, s) for s in ("standard", "horde", "elites", "boss", "fire")}
+        low = min([x for x in v.values() if x is not None], default=None)
+        high = max([x for s, x in v.items() if s in ("elites", "boss") and x is not None], default=None)
+        print(f"| {t} | {f(low)} | {f(v['standard'])} | {f(high)} | "
+              + " / ".join(f(v[s]) for s in ("horde", "elites", "boss", "fire")) + " |")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("-n", type=int, default=200, help="fights per mix")
@@ -212,9 +263,15 @@ if __name__ == "__main__":
     ap.add_argument("-L", type=int, action="append", help="Levels (default 1 and 3)")
     ap.add_argument("-p", action="append", help="parties (default A, AV, S, U)")
     ap.add_argument("--read", help="summarize a results folder")
+    ap.add_argument("--luck", nargs="+", metavar="TEST", help="low/mid/high Value for these tests (reads -o and every"
+                    " folder from --also; -p for parties, --who for carriers)")
+    ap.add_argument("--also", action="append", default=[])
+    ap.add_argument("--who", default="")
     a = ap.parse_args()
     if a.read:
         sys.exit(read(a.read))
+    if a.luck:
+        sys.exit(luck([a.o] + a.also, a.p or ["A", "S", "U"], a.luck, [w for w in a.who.split(",") if w]))
     os.makedirs(a.o, exist_ok=True)
     for L in a.L or [1, 3]:
         for p in a.p or ["A", "AV", "S", "U"]:

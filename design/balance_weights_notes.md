@@ -12026,3 +12026,55 @@ Measured per application, old rules against new on today's sim (`tools/effect_ch
 The first stack is most of the effect now; each further stack adds about 0.3 of the first for Crippled, Harried and Vulnerable (0.47 then 0.17 a stack for Crippled; 0.31 a stack for Vulnerable; 0.28 then 0.21 for Harried), and 0.15 for Hasted. Hasted pays only on the melee carriers (Hilde +2.8, Browndog +1.6, Carrick +0.5, Sable +0.4 at one stack).
 
 Proposed THE TABEL weights (pending the designer), price for one application of N stacks = F x (1 + k x (N - 1)): Crippled F 3 (Bad Luck on about 1.25 enemy attacks at Good Luck's 2.4; old price x the 1-stack ratio gives 3.6), Vulnerable F 2.4, Harried F 2 (old x ratio 2.0), Hasted F 1.5 (the 11-12 proposal), with k 0.3 (Hasted 0.15).
+
+### The broad study: low, mid and high per effect (2026-12-05)
+
+Per the designer: run every effect wide, with different carriers and enemies, at Level 1 and 3, and give a low, mid and high per application (worst realistic, average, best). `experiments/common_effects/study.py -n 250`, results in `results/common_effects_1205/study` (and `study_av` for party AV at its own enemy Health).
+
+- Parties: A (Hilde, Browndog, Carrick, Sable), S (Enith, Felix, Jackal, Hanforth) and U (Browndog, Ashleigh, Sable, Beornhard), at Level 1 and as their Level 3 builds; plus AV, party A with every weapon attack against Vital, for Vulnerable.
+- Enemy sets: the eight standard manual mixes; a horde (Goblin Cutthroats, Shieldbearers, Hunting Hounds); Elites (two Gravel Ogres; Coven Matriarch and an Ogre); a boss (Brute Warlord alone; an Ogre with four Cutthroats); Fire (Ember Caster, Cinder Adept, Blast Mage, Hedge Knight; two Cinders, Ember, Thornhide Brute).
+- Each party and set plays at the enemy Health multiplier where the party still wins 80% or more (`set_difficulty.py`). Cells where the base party lost over 20% are left out, since the Health ladder flattens there.
+
+How it's read. The Health-left score undervalues offense, and it moves with the fight: Bad Luck on an Ogre's swing saves more than on a goblin's. So every test is read against a Luck yardstick from the same cells, and Value = test / yardstick (summed over cells) x THE TABEL's price for that Luck:
+
+- Effects on enemies' attacks (Crippled, Slowed, Taunted, Frightened, Protected, Ward): Bad Luck on the next flip of the creature the carrier first hits (aimed tests: of the biggest enemy), at 2.2.
+- The party's offense (Harried, Vulnerable, Weakness, Bleeding, Necrotic, Hasted): Good Luck on the carrier's first attack, at 2.4.
+- Checks: Autoswing reads 5.3 (THE TABEL 5.5), Damage +1 10.0 a fight (2 a point a hit, about five hits), Protected 4 stacks on turn 1 10.2 (THE TABEL 12).
+
+Mid is the standard mixes, High the better of Elites and the boss, Low the worst set (usually the horde, read against the standard yardstick, since a Luck flip on a minion is itself worth next to nothing). Elite and boss numbers are rougher than standard ones; Level 3 alone is rougher still (these parties win easily, so their yardsticks are small).
+
+Per application, Value (stacks put on with one hit, or aimed at the biggest enemy on the first turn):
+
+| Effect | Stacks | Low | Mid | High |
+|---|---|---|---|---|
+| Crippled, on a hit | 1 / 2 / 4 / 6 | 0.3 / 0.4 / 0.6 / 0.6 | 1.3 / 2.5 / 3.5 / 4.0 | 2.0 / 4.7 / 8.3 / 11.8 |
+| Crippled, aimed | 1 / 4 | 0.4 / 1.2 | 1.6 / 4.1 | 1.9 / 8.9 |
+| Harried, on a hit | 1 / 2 / 4 / 6 | 0.3 / 0.7 / 0.7 / 1.0 | 1.1 / 1.8 / 2.9 / 4.0 | 2.1 / 4.0 / 6.8 / 8.2 |
+| Harried, aimed | 1 / 4 | 2.0 / 5.2 | 2.0 / 5.2 | 2.5 / 8.9 |
+| Slowed, on a hit | 1 / 2 / 4 / 6 | -0.2 / 0.3 / 1.2 / 1.7 | 0.7 / 1.9 / 4.3 / 5.9 | 0.4 / 2.7 / 6.1 / 10.4 |
+| Slowed, aimed | 1 / 4 | 0.1 / 3.2 | 0.6 / 6.1 | 0.6 / 8.2 |
+| Hasted, from turn 1 | 1 / 2 / 4 / 6 | 0.5 / -0.1 / -0.2 / -0.2 | 2.9 / 3.1 / 4.0 / 4.5 | 1.8 / 2.9 / 4.8 / 5.7 |
+| Fire Weakness, on a hit (party deals Fire) | 1 / 4 | 0.3 / 0.5 | 1.7 / 4.7 | 3.7 / 22.7 |
+| Fire Weakness, aimed (party deals Fire) | 1 / 4 | 1.9 / 4.5 | 3.4 / 8.0 | 5.8 / 29.1 |
+| Fire Ward, turn 1 | 1 / 4 | 0 / 0 | 1.0 / 1.6 | 6.3 / 14.0 against Fire enemies |
+| Taunted, from the tank, on a hit | 1 / 4 | 0.0 / 0.1 | 0.9 / 2.4 | 0.9 / 2.9 |
+| Taunted, from the tank, aimed | 1 / 4 | -0.6 / -0.4 | 2.6 / 4.9 | 1.5 / 3.5 |
+| Bleeding, on a hit | 1 / 4 | 0.3 / 1.4 | 1.2 / 3.6 | 3.9 / 10.5 |
+| Necrotic, on a hit | 1 / 4 | 0 / 0 | 0.6 / 1.1 | 0.9 / 2.3 |
+| Protected, turn 1 | 1 / 4 | 0.4 / 4.2 | 1.8 / 10.2 | 1.1 / 6.7 (12.1 on the tank) |
+
+A fight's worth, one stack on every hit (or every turn): Crippled 1.2 / 5.6 / 10.7, Harried 0.5 / 2.8 / 7.4, Slowed 0.2 / 2.8 / 4.7, Hasted 2.3 / 5.1 / 7.3 (9.9 on a melee carrier), Bleeding 1.4 / 4.0 / 12.9, Fire Weakness 0.5 / 4.5 / 21.1 (party deals Fire).
+
+What it says:
+
+- Flattening. One stack to four: THE TABEL had Crippled, Vulnerable and Slowed at ten times (1.5 to 15). Measured in ordinary fights it's now 2.7 times for Crippled, 2.6 for Harried and 1.4 for Hasted; Slowed, whose rule didn't change, is 6 times. Against something that lives (High), Crippled stays linear, about one Bad Luck flip (2.0) a stack, since each stack is another round of Bad Luck. That's the duration doing it, and it's fair: four rounds of Bad Luck on an Ogre are worth four of one. If it should be flatter there too, a decay that halves (1, 2, 4 and 8 stacks lasting 1, 2, 3 and 4 turns) would do it; not tested.
+- Near-useless cases:
+  - Vulnerable when the party doesn't attack Vital, Mental or Vigilant: 0.3 for one stack, 0.6 for four (the sample parties mostly swing at Dodge and Parry).
+  - Weakness with no one dealing that element: 0. Ward with no enemy dealing it: 0 to 1.6.
+  - Hasted on the back line: about 1.2 at any stack count. On a melee character who has to close, one free move on turn 1 is worth about an extra attack (5.5; Hilde's Level 3 build 4.3 raw against her Autoswing's 3.6), and more stacks add little (7.7 at four).
+  - Slowed from a melee carrier (the enemy's already next to them) or against ranged enemies (the Fire set): about 0. The first stack is near worthless anywhere (0.7); it pays toward the point where the enemy can't reach.
+  - Any single-target rider against a horde: 0.3 to 1.0, since the target dies first.
+  - Taunted from anyone but the tank is a loss (down to -9 in the boss fights).
+  - Frightened from a melee character is a loss (-1.3 a hit with one stack, -6.5 in the boss fights): the enemy leaves the fighter for the back line. From the back line it's 0.2 to 1.0. THE TABEL has 2.2 a stack.
+  - Necrotic against enemies with no healing or Protected: 0.
+- Levels. Level 3 reads like Level 1 within the noise, except Harried higher (more attacks to use it) and Crippled lower (Level 3 parties kill the target before its turn more often).
