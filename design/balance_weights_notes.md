@@ -12005,3 +12005,24 @@ Level 3 parties, enemy Health x1.75, 150 fights a mix, the Style added on top, H
 The designer adopted the 11-12 "Luck in place of minus numbers" rules, plus Wounded as Luck both ways: Crippled is Bad Luck on attacks while any stacks, Vulnerable Good Luck on attacks against Vital/Mental/Vigilant while any, Harried Good Luck once a stack (uncapped), Hasted a free move action a turn while any, Wounded Bad Luck on your flips and Good Luck on attacks against you (no Defense penalty). Slowed stays -1 Speed a stack and can reach 0. New: elemental Weakness, -2 Resist while any, cancelling Ward one for one (no sources yet, not in the sim). In the sim these are the defaults now (`tunables.py`; the old rules by SIM_SET, noted there); `WOUNDED_GOOD_LUCK` is new, checked byte-identical off with `tools/fingerprint.sh`.
 
 What the switch does to the game, `tools/calibrate.py -n 100`, old -> new: Level 2 Party A 3.8 -> 3.3 rounds, someone Down 18% -> 23%; Party D 4.2 -> 4.0, 12% -> 17%; Level 3 Party A 3.6 -> 3.2, 15% -> 14%; Party D 2.8 -> 2.7, 7% -> 10%; Health left within a point everywhere. Fights end sooner and both sides go down faster: ganging up pays under Harried's Good Luck.
+
+Measured per application, old rules against new on today's sim (`tools/effect_check.py --day --extra 1 -n 300`, Party A / AV, enemy Health x1.0; Hasted one fight, `-n 300 -m 1.75`; Value units, a day's row divided by its applications; results/common_effects_1205):
+
+| Cell | Old | New | New / old |
+|---|---|---|---|
+| Crippled 1, first hit | 0.16 | 0.38 | 2.4 |
+| Crippled 2 | 0.47 | 0.56 | 1.2 |
+| Crippled 4 | 1.11 | 0.69 | 0.6 |
+| Harried 1 | 0.41 | 0.85 | 2.0 |
+| Harried 2 | 0.61 | 1.09 | 1.8 |
+| Harried 4 | 1.26 | 1.46 | 1.2 |
+| Vulnerable 1 | 0.77 | 1.70 | 2.2 |
+| Vulnerable 2 | 1.37 | 2.23 | 1.6 |
+| Vulnerable 4 | 3.31 | 3.27 | 1.0 |
+| Hasted 1, first turn | -0.17 | 1.30 | |
+| Hasted 2 | -0.05 | 1.52 | |
+| Hasted 4 | 0.63 | 1.80 | 2.9 |
+
+The first stack is most of the effect now; each further stack adds about 0.3 of the first for Crippled, Harried and Vulnerable (0.47 then 0.17 a stack for Crippled; 0.31 a stack for Vulnerable; 0.28 then 0.21 for Harried), and 0.15 for Hasted. Hasted pays only on the melee carriers (Hilde +2.8, Browndog +1.6, Carrick +0.5, Sable +0.4 at one stack).
+
+Proposed THE TABEL weights (pending the designer), price for one application of N stacks = F x (1 + k x (N - 1)): Crippled F 3 (Bad Luck on about 1.25 enemy attacks at Good Luck's 2.4; old price x the 1-stack ratio gives 3.6), Vulnerable F 2.4, Harried F 2 (old x ratio 2.0), Hasted F 1.5 (the 11-12 proposal), with k 0.3 (Hasted 0.15).
