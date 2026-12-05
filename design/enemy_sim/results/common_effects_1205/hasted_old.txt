@@ -1,0 +1,16 @@
+22 cells, 300 fights per mix each
+  0/352 chunks
+
+== Party A, standard fights, enemy Health x1.75: base 25.1 expected Health left, 10.55 rounds, losses 8.1%; one PC's +1 Health = 0.852
+| Test | Applied a fight | THE TABEL | TABEL rates x sim counts | Measured | Measured / TABEL | Hilde | Browndog | Carrick | Sable |
+|---|---|---|---|---|---|---|---|---|---|
+| hasted 1, first turn | 1.00 | 0.55 | - | -0.17 ± 0.13 | -31% | -0.82 | -0.01 | +0.31 | -0.16 |
+| hasted 2, first turn | 1.00 | 1.65 | - | -0.05 ± 0.18 | -3% | -1.16 | +0.49 | +0.83 | -0.38 |
+| hasted 4, first turn | 1.00 | 5.49 | - | +0.63 ± 0.21 | 11% | +0.51 | +0.92 | +1.26 | -0.19 |
+| hasted 1, every turn | 8.64 | 4.75 | - | +1.52 ± 0.19 | 32% | +3.68 | +1.92 | +0.81 | -0.31 |
+
+What happened, per carrier (Hilde / Browndog / Carrick / Sable):
+  hasted 1, first turn: enemy attacks +0.19, carrier attacked -0.00 / enemy attacks -0.01, carrier attacked -0.05 / enemy attacks -0.02, carrier attacked -0.01 / enemy attacks +0.06, carrier attacked +0.01
+  hasted 2, first turn: enemy attacks +0.35, carrier attacked +0.00 / enemy attacks -0.10, carrier attacked -0.06 / enemy attacks -0.06, carrier attacked -0.01 / enemy attacks +0.10, carrier attacked +0.01
+  hasted 4, first turn: enemy attacks -0.08, carrier attacked -0.08 / enemy attacks -0.20, carrier attacked -0.16 / enemy attacks -0.20, carrier attacked -0.04 / enemy attacks +0.08, carrier attacked -0.02
+  hasted 1, every turn: enemy attacks -0.77, carrier attacked -0.28 / enemy attacks -0.39, carrier attacked -0.22 / enemy attacks -0.18, carrier attacked -0.02 / enemy attacks +0.10, carrier attacked -0.03
