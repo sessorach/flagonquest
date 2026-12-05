@@ -170,7 +170,7 @@ When Bleeding decays, remove half your stacks of it, rounded up, instead of 1, a
 
 #### Crippled [Fleeting]
 
-For each stack of this, you suffer a -1 penalty to attacks.
+While you have any stacks of this, you have Bad Luck on attacks.
 
 #### Frightened [Fleeting]
 
@@ -182,11 +182,11 @@ If you are Frightened of a creature who has also Taunted you, remove those stack
 
 #### Harried [Fleeting]
 
-For each stack of this, you suffer a -1 penalty to Dodge and Parry Defense. At the end of your turn, remove all stacks of Harried you have, including any you gained that turn.
+Attacks against your Dodge and Parry Defenses have Good Luck once for each stack of this you have. At the end of your turn, remove all stacks of Harried you have, including any you gained that turn.
 
 #### Hasted [Fleeting]
 
-For each stack of this, you gain a +1 bonus to Speed.
+While you have any stacks of this, once on each of your turns you may make a move action without spending AP.
 
 #### Necrotic [Fleeting]
 
@@ -200,7 +200,7 @@ If you would lose Health to something other than a cost, remove up to that many 
 
 #### Slowed [Fleeting]
 
-For each stack of this, you suffer a -1 penalty to Speed.
+For each stack of this, you suffer a -1 penalty to Speed, which can reduce it to 0. Difficult Terrain can’t stop you moving entirely, but Slowed can.
 
 #### Taunted [Fleeting]
 
@@ -214,11 +214,17 @@ If the creature who Taunted you is incapacitated or otherwise removed from comba
 
 #### Vulnerable [Fleeting]
 
-For each stack of this, you suffer a -1 penalty to Vital, Mental, and Vigilant Defenses.
+While you have any stacks of this, attacks against your Vital, Mental, and Vigilant Defenses have Good Luck.
 
 #### (Fire/Frost/Brilliant/Shadow) Ward [Fleeting]
 
 While you have any stacks of this, you have +2 Resist against the specified type of damage. If you would lose Health to that damage type from something other than a cost, remove up to that many stacks instead.
+
+#### (Fire/Frost/Brilliant/Shadow) Weakness [Fleeting]
+
+While you have any stacks of this, you have -2 Resist against the specified type of damage.
+
+At any time if you have stacks of both Weakness and Ward of the same type, remove 1 stack of each until one effect is gone.
 
 # Type Tags
 
@@ -269,7 +275,7 @@ Bad Luck works the same as Good Luck, except once all cards are flipped you must
 
 #### Wounded
 
-While you are missing all of your Shallow Health, you are Wounded — you suffer Bad Luck to all flips, and -2 to all Defenses.
+While you are missing all of your Shallow Health, you are Wounded — you suffer Bad Luck to all flips, and attacks against you have Good Luck.
 
 #### Downed
 

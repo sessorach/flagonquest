@@ -303,4 +303,15 @@ things off in order.
   Warmage's Reserves at Level 3 for 6 XP (the old Flame Lance no longer
   exists). Designer's decision 2026-12-02. Commit "Techniques cost 2 XP
   a Level".
-
+- **`# Common Effects`** (glossary) — Crippled is Bad Luck on attacks
+  while you have any stacks; Vulnerable is Good Luck on attacks against
+  your Vital, Mental and Vigilant Defenses while you have any; Harried
+  is Good Luck once a stack on attacks against your Dodge and Parry, no
+  cap; Hasted is one move action a turn without spending AP while you
+  have any; Slowed can reduce Speed to 0, which Difficult Terrain can't;
+  new (Fire/Frost/Brilliant/Shadow) Weakness, -2 Resist while you have
+  any, cancelling with Ward of the same type one for one. Designer's
+  decisions 2026-12-04/05. Commit "Common Effects become switches".
+- **`#### Wounded`** (glossary) and the Wounded paragraph under Health
+  (rulebook) — Bad Luck on all flips, and attacks against you have Good
+  Luck (was -2 to all Defenses). Same commit.
