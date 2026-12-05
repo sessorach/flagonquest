@@ -199,7 +199,10 @@ stay a clean decision record.
   13–151.
 - Common Effects keyword definitions (Bleeding, Crippled, Frightened,
   Harried, Hasted, Necrotic, Protected, Slowed, Taunted, Vulnerable,
-  Ward) are in `glossary.md` under "# Common Effects", ~line 121–176.
+  Ward, Weakness) are in `glossary.md` under "# Common Effects", ~line
+  165–225. Since 2026-12-05 they're switches (any stacks turn them on,
+  stacks are the duration), except Bleeding/Protected/Necrotic, which
+  count Health, and Slowed, a Speed penalty.
   The `[Style]` rules tag (renamed from `[Stance]`, then `[Form]`) is
   ~line 129.
 - `parse_markdown_sections` in `convert.py` (~line 596) treats every
