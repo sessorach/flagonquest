@@ -183,6 +183,13 @@ stay a clean decision record.
 
 ## Quick reference
 
+- **The designer's writing-voice repo** (2026-12-07): `sessorach/spark-of-divinity`
+  (private; attach it with add_repo). As we work, anything learned about how they write goes
+  there per its own CLAUDE.md: writing corrections to `corrections/log.md` (quoted, with their
+  reason), long dictated messages to `samples/chat/` with structure notes in `observations.md`,
+  and settled rules-text shapes to `voices/rules.md`. A correction written into this file should
+  get its entry there too. Other sessions push to its `main`, so fetch and merge before pushing.
+
 - **Keep code as simple as it can be** (designer, 2026-11-11). Write the
   shortest clear version: a short file is easier for me and for a person
   to read, check and trust, and usually runs cleaner too. Add lines only
