@@ -10,7 +10,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F002",
@@ -23,7 +24,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "For the attack the chosen weapon's range is increased by [twice X].",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F003",
@@ -36,7 +38,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.",
-    "prereq": "(Academics, Sorcery, or Theurgy) 2"
+    "prereq": "(Academics, Sorcery, or Theurgy) 2",
+    "ap_change": null
   },
   {
     "id": "F004",
@@ -49,7 +52,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits or is Parried, you Taunt the target X + [Hearts] times.",
-    "prereq": "Presence 2"
+    "prereq": "Presence 2",
+    "ap_change": null
   },
   {
     "id": "F005",
@@ -62,7 +66,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.",
-    "prereq": "Might 2"
+    "prereq": "Might 2",
+    "ap_change": null
   },
   {
     "id": "F006",
@@ -75,7 +80,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, the target is Crippled X + [Clubs] times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F007",
@@ -88,7 +94,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F008",
@@ -101,7 +108,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, the target is Slowed X + [Spades] times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F009",
@@ -114,7 +122,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F010",
@@ -127,7 +136,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F011",
@@ -140,7 +150,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, you gain X + [Spades] stacks of Protected.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F012",
@@ -153,7 +164,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Sift X cards, adding each of their suits to the suit pool for all attacks made.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F013",
@@ -166,7 +178,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F014",
@@ -179,7 +192,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.",
-    "prereq": "Sorcery 2"
+    "prereq": "Sorcery 2",
+    "ap_change": null
   },
   {
     "id": "F015",
@@ -192,7 +206,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Technique takes 1 less AP to use. You may only apply one copy of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": -1
   },
   {
     "id": "F016",
@@ -205,7 +220,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "You have Good Luck on the attack.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F017",
@@ -218,7 +234,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "You may have the attack deal its damage as Brilliant damage.",
-    "prereq": "Composure, Meditation, or Theurgy 3"
+    "prereq": "Composure, Meditation, or Theurgy 3",
+    "ap_change": null
   },
   {
     "id": "F018",
@@ -231,7 +248,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If your chosen weapon is a close-range weapon, the attack may target an additional target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F019",
@@ -244,7 +262,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If your chosen weapon is a ranged weapon, the attack may target an additional enemy adjacent to the first.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F020",
@@ -257,7 +276,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "You Repeat the weapon attack against each target, and the Repeat benefits from all features.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F021",
@@ -270,7 +290,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Approach) Make the Statement with Might against the target’s Mental Defense. You may only apply one Approach feature at a time.",
-    "prereq": "Might 2"
+    "prereq": "Might 2",
+    "ap_change": null
   },
   {
     "id": "F022",
@@ -283,7 +304,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Approach) Make the Statement with Streetwise against the target’s Vigilant Defense. You may only apply one Approach feature at a time.",
-    "prereq": "Streetwise 2"
+    "prereq": "Streetwise 2",
+    "ap_change": null
   },
   {
     "id": "F023",
@@ -296,7 +318,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Approach) Make the Statement with Academics against the target’s Vigilant Defense. You may only apply one Approach feature at a time.",
-    "prereq": "Academics 2"
+    "prereq": "Academics 2",
+    "ap_change": null
   },
   {
     "id": "F024",
@@ -309,7 +332,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Approach) Make the Statement with Performance against the target’s Mental Defense. You may only apply one Approach feature at a time.",
-    "prereq": "Performance 2"
+    "prereq": "Performance 2",
+    "ap_change": null
   },
   {
     "id": "F025",
@@ -322,7 +346,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Approach) Make the Statement with Insight against the target’s Mental Defense. You may only apply one Approach feature at a time.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F026",
@@ -335,7 +360,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Statement has Good Luck.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F027",
@@ -348,7 +374,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the Statement succeeds and its suit pool has at least three different suits, it gains 2 extra successes.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F028",
@@ -361,7 +388,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the Statement succeeds, you may give up any number of its successes to remove that much Pressure.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F029",
@@ -374,7 +402,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the Statement succeeds, your party ignores Pressure on its next Statement and the Support checks made toward it.",
-    "prereq": "Rapport 2"
+    "prereq": "Rapport 2",
+    "ap_change": null
   },
   {
     "id": "F030",
@@ -387,7 +416,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the Statement succeeds, its target is Taunted by you twice.",
-    "prereq": "Persuasion 2"
+    "prereq": "Persuasion 2",
+    "ap_change": null
   },
   {
     "id": "F031",
@@ -400,7 +430,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the Statement succeeds, the next check the other side makes against your party has Bad Luck.",
-    "prereq": "Presence 2"
+    "prereq": "Presence 2",
+    "ap_change": null
   },
   {
     "id": "F032",
@@ -413,7 +444,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Allies Supporting the Statement have Good Luck twice on their Support checks.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F034",
@@ -426,7 +458,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Make the Statement twice, applying all features to each. You may only apply one copy of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F035",
@@ -439,7 +472,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Resolution) If the Statement succeeds, choose one member of the other side. If your party wins the social encounter, that person removes themselves from the scene as much as reasonably possible for at least the rest of the day. You may only apply one Resolution feature at a time.",
-    "prereq": "Presence 3"
+    "prereq": "Presence 3",
+    "ap_change": null
   },
   {
     "id": "F036",
@@ -452,7 +486,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Resolution) If the Statement succeeds, note its target. If your party wins the social encounter, that person lets slip a piece of information about the subject they were otherwise trying to keep secret. You may only apply one Resolution feature at a time.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F037",
@@ -465,7 +500,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "(Resolution) If the Statement succeeds, note its target. If your party wins the social encounter and chooses Win Over, the shift in the target’s opinion is permanent - they treat you with a favorable attitude as though you are a friend. You may only apply one Resolution feature at a time.",
-    "prereq": "Rapport 3"
+    "prereq": "Rapport 3",
+    "ap_change": null
   },
   {
     "id": "F038",
@@ -478,7 +514,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Increase the Range of the Spell by [Theurgy Skill Total] meters.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F039",
@@ -491,7 +528,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The target is Hasted X + 1 times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F040",
@@ -504,7 +542,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The target is Protected X + 1 times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F041",
@@ -517,7 +556,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. The target gains X + 1 stacks of [chosen Element] Ward.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F042",
@@ -530,7 +570,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Remove a stack of either Slowed or Crippled from the target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F043",
@@ -543,7 +584,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Remove a stack of either Taunted or Frightened from the target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F044",
@@ -556,7 +598,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The next X times this encounter that a damaging attack hits the target, the attacker gains a stack of Bleeding.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F045",
@@ -569,7 +612,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "For the next X damaging attacks the target hits with this encounter, the creature hit is Pushed back 3 meters.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F046",
@@ -582,7 +626,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "For the next [twice X] flips the target makes this encounter, they Sift a card and add its suit to the pool for that flip.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F047",
@@ -595,7 +640,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Spell only takes 1 AP to cast.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F048",
@@ -608,7 +654,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. The next X damaging attacks the target hits with this encounter may deal their damage as the chosen type.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F049",
@@ -621,7 +668,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Spell may target an additional target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F050",
@@ -634,7 +682,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The target may adjust their position in turn order by up to 2.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F051",
@@ -647,7 +696,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "For the next X weapon attacks the target makes this encounter, if the attack Downs a creature the target may draw a card. They may only draw 1 card per casting of this Spell.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F052",
@@ -660,7 +710,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The target has Good Luck on the next X attacks they make.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F053",
@@ -673,7 +724,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Increase the Range of the Spell by [Theurgy Skill Total] meters.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F054",
@@ -686,7 +738,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Remove 1 stack of Bleeding from the target. Remove 1 stack of each Poison effect affecting the target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F055",
@@ -699,7 +752,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Instead of healing immediately, the target heals 1 Shallow Health at the start of each of their turns for [Spell's healing amount] rounds.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F056",
@@ -712,7 +766,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The next time this scene the target would be Downed, instead they are reduced to X Deep Health.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F057",
@@ -725,7 +780,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Spell's healing is increased by 1.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F058",
@@ -738,7 +794,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Spell's healing for each target is increased by 2 if that target is Wounded.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F059",
@@ -751,7 +808,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Any healing from the Spell may apply to Deep or Shallow Health.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F060",
@@ -764,7 +822,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The Spell may target an additional target.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F061",
@@ -777,7 +836,8 @@
     "bonus_points": 3,
     "description": null,
     "effects": "The spell attack deals no damage. When you learn this Spell, you may choose 3 additional points worth of features. You may only apply one copy of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F062",
@@ -790,7 +850,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The spell attack deals an extra X damage.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F063",
@@ -803,7 +864,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "When you declare the Spell, you may spend any amount of extra AP. For each AP spent, choose 2 points' worth of features from among those the Spell already has, and apply them in addition to the existing ones.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F064",
@@ -816,7 +878,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Increase the Range of the spell attack by [Sorcery Skill Total] meters.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F065",
@@ -829,7 +892,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "After the spell attack is resolved, you gain X + 1 stacks of [attack's damage type] Ward + [Hearts] stacks. X is the number of copies of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F066",
@@ -842,7 +906,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, or if the target Dodges the attack, they are Harried X + [Hearts] stacks.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F067",
@@ -855,7 +920,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The spell attack deals an extra 3 damage. If it would cause the target to lose Health, instead they gain that many stacks of Bleeding + [Clubs] stacks. You may only apply one copy of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F068",
@@ -868,7 +934,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, the target gains [twice X] + [Diamonds] stacks of Vulnerable. You may change the attack's damage type to Shadow.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F069",
@@ -881,7 +948,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, before damage or other effects, the target gains [twice X] + [Diamonds] stacks of Necrotic. You may change the attack's damage type to Shadow.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F070",
@@ -894,7 +962,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the spell attack hits, the target is Pushed up to [four times X] + Spades meters in a direction of your choice.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F071",
@@ -907,7 +976,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, the target is Slowed [twice X] + [Spades] times. You may change the attack's damage type to Frost.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F072",
@@ -920,7 +990,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "After the attack, every space occupied by or adjacent to any targeted creature gains [twice X] + [Spades] levels of Difficult Terrain, lasting for the encounter. You may change the attack's damage type to Frost.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F073",
@@ -933,7 +1004,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the spell attack hits, remove up to [twice X] + [Clubs] stacks of Bleeding from the target, and they lose that much Health.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F074",
@@ -946,7 +1018,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Sift [three times X] cards, adding each of their suits to the suit pool for all attacks made.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F075",
@@ -959,7 +1032,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "You have Good Luck on the spell attack.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F076",
@@ -972,7 +1046,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack Downs the target, they are instantly killed and you draw a card. You may only draw one card per casting. You may change the attack's damage type to Shadow.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F077",
@@ -985,7 +1060,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The spell attack instead targets all creatures in a line [half your Sorcery Skill Total] meters long, from your space. You may only apply one Shape feature to the Spell.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F078",
@@ -998,7 +1074,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The spell attack instead targets all creatures within a 2-meter-long cone. You may only apply one Shape feature to the Spell.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F079",
@@ -1011,7 +1088,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "The spell attack instead targets all adjacent creatures. You may only apply one Shape feature to the Spell.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F080",
@@ -1024,7 +1102,8 @@
     "bonus_points": null,
     "description": null,
     "effects": "Each time the spell attack hits, on your next turn you may spend the AP used to cast the Spell to make a spell attack with all the same features against one of the targets. You may only apply one Shape feature to the Spell.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F081",
@@ -1037,7 +1116,8 @@
     "bonus_points": 2,
     "description": null,
     "effects": "The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   },
   {
     "id": "F082",
@@ -1050,6 +1130,7 @@
     "bonus_points": null,
     "description": null,
     "effects": "If the attack hits, you may Outflank up to [twice X] + [Spades] times.",
-    "prereq": null
+    "prereq": null,
+    "ap_change": null
   }
 ]
