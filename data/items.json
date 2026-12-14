@@ -4518,7 +4518,7 @@
     "tags": "Implement",
     "level": "3 or 4",
     "description": "Often etched with runes of power or augmented with some material to make them more magically conductive, these weapons convert part of each attack made with them into the enchantment's corresponding element. These weapons usually give distinct visual cues that their enchantments are in effect, as a flaming sword might have gouts of flame leap off the blade with each attack and a shadowed axe might have the blade wreathed in darkness.",
-    "effects": "When the weapon is made, Fire is chosen; if the enhancement is Level 4, Frost, Brilliant, or Shadow may be chosen instead.\nAttacks with this weapon deal their damage as that type, instead of their usual type.",
+    "effects": "When the weapon is made, its creator chooses Fire, or at Level 4 they may choose Frost, Brilliant, or Shadow instead. Attacks with this weapon deal damage of the chosen type.",
     "cost": null,
     "value_per_level": 20,
     "school": null,

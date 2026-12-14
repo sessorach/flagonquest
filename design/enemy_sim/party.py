@@ -391,9 +391,9 @@ def load_sheet(row, build=None, strict=False):
         elif iid in game_data.WEAPON_ITEMS:
             sheet.parry_weapons.append(game_data.WEAPON_ITEMS[iid])
         elif iid == game_data.ELEMENTAL_FORGED:
-            # Elemental-Forged Weaponry: "Attacks with this weapon deal their
-            # damage as that type" (Fire; Frost, Brilliant or Shadow at
-            # Level 4, the export's "element"). On the attacking weapon.
+            # Elemental-Forged Weaponry: "Attacks with this weapon deal
+            # damage of the chosen type" (Fire; Frost, Brilliant or Shadow
+            # at Level 4, the export's "element"). On the attacking weapon.
             if T.PC_ELEMENTAL_WEAPON:
                 sheet.weapon_element = it.get("element", "Fire")
         elif iid not in game_data.NOT_MODELED_ITEMS:
