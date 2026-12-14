@@ -120,7 +120,7 @@ the real source of truth for the Feature-builder's level picker.
   scripts/draft_feature_budget.py will attempt to auto-fill this column
   from the existing Effects text, same idea as draft_prereq_check.py.
 
-FEATURE LIMITS — features.csv has two optional columns for Features that
+FEATURE LIMITS — features.csv has three optional columns for Features that
 change how their own Technique gets built, so the Feature-builder can
 enforce them instead of leaving them in the Effects prose:
 
@@ -132,8 +132,13 @@ enforce them instead of leaving them in the Effects prose:
                 "you may choose 3 additional points worth of features"
                 is 3). Blank means none.
 
-  Both go through as plain integers (`max_copies`, `bonus_points`), null
-  when blank.
+  AP Change     How much this Feature changes the Technique's AP cost
+                ("-1" for Viper's Sting's "takes 1 less AP to use"), so the
+                Character Sheet and the card table can show a build's real
+                cost instead of the Technique's base Action. Blank means none.
+
+  All three go through as plain integers (`max_copies`, `bonus_points`,
+  `ap_change`), null when blank.
 
 BUILDER NOTES — techniques.csv can also have an optional "Builder Notes"
 column: free text, just like Effects, but for reference notes about how
@@ -381,6 +386,7 @@ FEATURE_MAP = {
     # See FEATURE LIMITS at the top of this file.
     "Max Copies":           "max_copies",
     "Bonus Points":         "bonus_points",
+    "AP Change":            "ap_change",
     # Flavor/rules split, same as ITEM_MAP/TECHNIQUE_MAP — usually blank
     # in practice, since a Feature is a small modular rule snippet with
     # little room for its own flavor text, but the column exists so one
@@ -1034,6 +1040,9 @@ for csv_file, (json_file, col_map) in TABLES.items():
                 v = r.get(key)
                 if v is not None and (not isinstance(v, int) or isinstance(v, bool) or v < 1):
                     feature_errors.append(f"{r.get('id')}: {label} is {v!r}, expected a whole number of 1 or more, or blank")
+            v = r.get("ap_change")
+            if v is not None and (not isinstance(v, int) or isinstance(v, bool) or v == 0):
+                feature_errors.append(f"{r.get('id')}: AP Change is {v!r}, expected a nonzero whole number, or blank")
         if feature_errors:
             print(f"\n⚠ {len(feature_errors)} issue(s) in {csv_file}:")
             for e in feature_errors:

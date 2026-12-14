@@ -277,7 +277,7 @@
     "tags": null,
     "level": 1,
     "description": "A decent-sized bag with two sturdy straps and some small, outside pockets.",
-    "effects": "Can easily fit many kits and loose items, with room on the outside to strap one or two larger objects.Requires a Might Skill Total of 4 to carry.",
+    "effects": "Can easily fit many kits and loose items, with room on the outside to strap one or two larger objects.\nRequires a Might Skill Total of 4 to carry.",
     "cost": "6 Gold",
     "value_per_level": null,
     "school": null,
@@ -308,7 +308,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       1
@@ -322,7 +322,7 @@
     "tags": null,
     "level": 1,
     "description": "A large bag with multiple sections and pockets, almost resembling multiple smaller packs cobbled together. Due to its size and straps, it occupies your Belt slot.",
-    "effects": "Can fit several smaller containers, some spare armaments, and strap a few items to the outside.Requires a Might Skill Total of 6 to carry.",
+    "effects": "Can fit several smaller containers, some spare armaments, and strap a few items to the outside.\nRequires a Might Skill Total of 6 to carry.",
     "cost": "9 Gold",
     "value_per_level": null,
     "school": null,
@@ -353,7 +353,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       1
@@ -367,7 +367,7 @@
     "tags": null,
     "level": 1,
     "description": "A great pack, larger than a child, with multiple reinforced straps to allow it to be carried. Several hooks and loops on the outside allow almost an entire group's worth of armaments to be strapped to the outside. Due to its size and straps, it occupies your Belt slot.",
-    "effects": "Can fit almost a mule's worth of equipment, including practically anything the prepared traveler would require.Requires a Might Skill Total of 8 to carry.",
+    "effects": "Can fit almost a mule's worth of equipment, including practically anything the prepared traveler would require.\nRequires a Might Skill Total of 8 to carry.",
     "cost": "12 Gold",
     "value_per_level": null,
     "school": null,
@@ -398,7 +398,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       1
@@ -1242,7 +1242,7 @@
     "tags": null,
     "level": 1,
     "description": "The most refined and effective formula for glue, these adhesives are used in many crafts: bookbinding, armorworking, carpentry, tile-laying, and many more possibilities. Only a small amount of adhesive is needed to bind two materials, and excessive use of glue causes the material to rebound off of itself, with a high risk of splattering.",
-    "effects": "Each dose of adhesive can cover a surface up to 3 meters in radius, hardening after 1 minute. Any items placed on the glue during this time and left there will become adhered to the surface, requiring enough force to remove that it would damage both objects in the process.When thrown as a Grenade, instead of making an attack as usual, choose a space within the weapon's Range. Burst 1 of that space gains 2 levels of Difficult Terrain that last for the encounter.",
+    "effects": "Each dose of adhesive can cover a surface up to 3 meters in radius, hardening after 1 minute. Any items placed on the glue during this time and left there will become adhered to the surface, requiring enough force to remove that it would damage both objects in the process.\nWhen thrown as a Grenade, instead of making an attack as usual, choose a space within the weapon's Range. Burst 1 of that space gains 2 levels of Difficult Terrain that last for the encounter.",
     "cost": "2 Gold",
     "value_per_level": null,
     "school": null,
@@ -1273,7 +1273,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       1
@@ -1332,7 +1332,7 @@
     "tags": null,
     "level": 2,
     "description": "A smokejar consists of a stone or clay flask containing a small glass bubble, both of which contain alchemical reagents. When the glass bubble inside is shattered and the materials react with each other - usually accomplished by either shattering the jar on the ground or shaking it violently - a great amount of smoke billows out of the mixture, obscuring vision.",
-    "effects": "When thrown or broken, the jar creates a cloud of smoke in Burst 1 centered on the jar. At the start of your next 2 turns the Burst increases by 1, eventually reaching Burst 3. The smoke hangs in the air for the scene or until dispersed by a strong wind. The smoke acts as Heavy Cover in its area.The jar can also be thrown as a Grenade. If the attack hits, the target is Crippled 3 + [Clubs] times. Then, the smoke cloud is created in the target's space if the attack hits or is Parried, otherwise it is created in the space behind them.",
+    "effects": "When thrown or broken, the jar creates a cloud of smoke in Burst 1 centered on the jar. At the start of your next 2 turns the Burst increases by 1, eventually reaching Burst 3. The smoke hangs in the air for the scene or until dispersed by a strong wind. The smoke acts as Heavy Cover in its area.\nThe jar can also be thrown as a Grenade. If the attack hits, the target is Crippled 3 + [Clubs] times. Then, the smoke cloud is created in the target's space if the attack hits or is Parried, otherwise it is created in the space behind them.",
     "cost": "4 Gold",
     "value_per_level": null,
     "school": null,
@@ -1363,7 +1363,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       2
@@ -2769,7 +2769,7 @@
     "tags": null,
     "level": 1,
     "description": "A favorite of travelers, this large cloak is made from warm quilted fabric and furs, featuring a charming buckle of silver, gold, or similar metal. Inside the cloak are a set of large, useful pockets that seem to hold many useful trinkets.",
-    "effects": "As though using an easily-accessible location, the wearer may reach into the cloak and pull out any of the following:a set of metal utensilsa metal bowla simple yet warm blanketa small utility knifea 20-meter coil of ropea flint and steel seta small glass jara spool of twine (roughly 10 meters' worth)a wooden \"coin\"a pair of crude bone diceOnly one of each item can be produced at a time. At the end of the encounter, any produced items or their remains fade away as though someone set them down and forgot where they put them, unless you specifically wish otherwise for a given item.",
+    "effects": "As though using an easily-accessible location, the wearer may reach into the cloak and pull out any of the following:\n- a set of metal utensils\n- a metal bowl\n- a simple yet warm blanket\n- a small utility knife\n- a 20-meter coil of rope\n- a flint and steel set\n- a small glass jar\n- a spool of twine (roughly 10 meters' worth)\n- a wooden \"coin\"\n- a pair of crude bone dice\nOnly one of each item can be produced at a time. At the end of the encounter, any produced items or their remains fade away as though someone set them down and forgot where they put them, unless you specifically wish otherwise for a given item.",
     "cost": "20 Gold",
     "value_per_level": null,
     "school": null,
@@ -2800,7 +2800,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [
       "I002",
       "I003"
@@ -3416,7 +3416,7 @@
     "tags": null,
     "level": 3,
     "description": null,
-    "effects": "Your hands (the ones wearing these) are as effective at destroying things, causing you to ignore any penalties to Might flips to break things without having a proper tool for smashing, prying, and so on. You also have Good Luck on Might flips to move or destroy things.Once per day, the mitts can grant you a burst of strength. This takes 4AP to use, and allows you to make flips to move or destroy something as though you had spent a minute doing so.",
+    "effects": "Your hands (the ones wearing these) are as effective at destroying things, causing you to ignore any penalties to Might flips to break things without having a proper tool for smashing, prying, and so on. You also have Good Luck on Might flips to move or destroy things.\nOnce per day, the mitts can grant you a burst of strength. This takes 4 AP to use, and allows you to make flips to move or destroy something as though you had spent a minute doing so.",
     "cost": "60 Gold",
     "value_per_level": null,
     "school": null,
@@ -3447,7 +3447,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [
       "I002",
       "I003"
@@ -3511,7 +3511,7 @@
     "tags": null,
     "level": "1-5",
     "description": "Coveted for their usefulness and rarity, these rings hold the skill and knowledge of their crafter. Through careful meditation and focus, the jeweler binds their ability into a small token that can be tapped into when worn, allowing another person - who might be entirely unfamiliar with the art - to replicate it.",
-    "effects": "When this ring is created, the creator chooses a Technique they know, which must be the same Level as this ring. If that Technique has any choices, such as picked Features or a Free Text option, the ring is instead bound to match a specific copy of it the creator knows, determined when the ring is created.The wearer may discard a card at any time in order to “learn” the chosen Technique until they get a full night’s rest or take the ring off. During this time they are treated as though they know the Technique, or an extra copy of it if it’s an Encounter or Duplicate Technique.",
+    "effects": "When this ring is created, the creator chooses a Technique they know, which must be the same Level as this ring. If that Technique has any choices, such as picked Features or a Free Text option, the ring is instead bound to match a specific copy of it the creator knows, determined when the ring is created.\nThe wearer may discard a card at any time in order to “learn” the chosen Technique until they get a full night’s rest or take the ring off. During this time they are treated as though they know the Technique, or an extra copy of it if it’s an Encounter or Duplicate Technique.",
     "cost": null,
     "value_per_level": 20,
     "school": null,
@@ -3542,7 +3542,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [
       "I003"
     ],
@@ -4011,7 +4011,7 @@
     "tags": "Implement",
     "level": "1-5",
     "description": "Grim motifs decorate this weapon that, through magic or craftsmanship, somehow guides its wielder to become more deft as the battle rages on. A series of runes run along the blade, head, or other prominent part of the weapon, glowing with increasing intensity the more the wielder battles.",
-    "effects": "When an attack with this weapon Downs a creature, that creature is instantly killed and the weapon gains charges based on its Level: 1 at Level 1, 3 at Level 2, 5 at Level 3, 6 at Level 4, or 8 at Level 5.The weapon may not have more than 8 charges at any time, and when the wielder gets a full night's rest all charges are lost.At any time, the wielder may spend charges on the following:For 1 charge, the wielder may Sift 2 cardsFor 3 charges, the wielder may draw a card",
+    "effects": "When an attack with this weapon Downs a creature, that creature is instantly killed and the weapon gains charges based on its Level: 1 at Level 1, 3 at Level 2, 5 at Level 3, 6 at Level 4, or 8 at Level 5.\nThe weapon may not have more than 8 charges at any time, and when the wielder gets a full night's rest all charges are lost.\nAt any time, the wielder may spend charges on the following:\n- For 1 charge, the wielder may Sift 2 cards\n- For 3 charges, the wielder may draw a card",
     "cost": null,
     "value_per_level": 20,
     "school": null,
@@ -4042,7 +4042,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [
       "I117",
       "I118",
@@ -4518,7 +4518,7 @@
     "tags": "Implement",
     "level": "3 or 4",
     "description": "Often etched with runes of power or augmented with some material to make them more magically conductive, these weapons convert part of each attack made with them into the enchantment's corresponding element. These weapons usually give distinct visual cues that their enchantments are in effect, as a flaming sword might have gouts of flame leap off the blade with each attack and a shadowed axe might have the blade wreathed in darkness.",
-    "effects": "When the weapon is made, Fire is chosen; if the enhancement is Level 4, Frost, Brilliant, or Shadow may be chosen instead.Attacks with this weapon deal their damage as that type, instead of their usual type.",
+    "effects": "When the weapon is made, Fire is chosen; if the enhancement is Level 4, Frost, Brilliant, or Shadow may be chosen instead.\nAttacks with this weapon deal their damage as that type, instead of their usual type.",
     "cost": null,
     "value_per_level": 20,
     "school": null,
@@ -4549,7 +4549,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [
       "I117",
       "I118",
@@ -5125,7 +5125,7 @@
     "tags": null,
     "level": 1,
     "description": "A detailed metal carafe topped by a jeweled cap, fastened to the bottle by a fine chain. Through glass or jewels on the bottle one can occasionally see a faint haze moving within, as though smoke billowed about inside the bottle. When the cap is removed the bottle produces an endless supply of faintly herbal smoke, as a hookah or other water pipe that is being actively stoked.",
-    "effects": "For 1 AP the holder can remove the cap and cause the bottle to produce a cloud of smoke in Burst 2 centered on the holder. This smoke provides Light Cover to anything in its area, or for the targets of any attacks made by someone in the area. The smoke hangs in the air for the encounter or until dispersed by a strong wind. The bottle can only produce one cloud per encounter.If a creature that ends their turn in the cloud, make an attack with a bonus of +6 against their Vital Defense. If it hits, they gain the following based on the suit of the card flipped for the attack:Spade: 2 stacks of NecroticClub: 1 stack of VulnerableDiamond: 1 stack of SlowedHearts: 1 stack of Crippled",
+    "effects": "For 1 AP the holder can remove the cap and cause the bottle to produce a cloud of smoke in Burst 2 centered on the holder. This smoke provides Light Cover to anything in its area, or for the targets of any attacks made by someone in the area. The smoke hangs in the air for the encounter or until dispersed by a strong wind. The bottle can only produce one cloud per encounter.\nIf a creature ends their turn in the cloud, make an attack with a bonus of +6 against their Vital Defense. If it hits, they gain the following based on the suit of the card flipped for the attack:\n- Spade: 2 stacks of Necrotic\n- Club: 1 stack of Vulnerable\n- Diamond: 1 stack of Slowed\n- Heart: 1 stack of Crippled",
     "cost": "20 Gold",
     "value_per_level": null,
     "school": "Jewelrymaking",
@@ -5156,7 +5156,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       1
@@ -11160,7 +11160,7 @@
     "tags": null,
     "level": 3,
     "description": "A tightly-woven bag lined with waxed cloth and cured leather, radiating a faint chill that never quite fades - whatever's placed inside stays as fresh as the day it was picked.",
-    "effects": "Only Food materials, rations, or other food items can be stored in the bag, although each must fit within the mouth of the larder - a little larger than most people's heads - and the bag can hold 100 cubic meters (the size of a modest closet) worth of food. The bag is always treated as an easily-accessible location. Food stored within never spoils. No items will fall out of the bag if it is upended, although there is a specific method that will cause the bag to empty out all items inside of it in a heap on the ground.",
+    "effects": "Only Food materials, rations, or other food items can be stored in the bag, although each must fit within the mouth of the larder - a little larger than most people's heads - and the bag can hold up to 100 units of food. The bag is always treated as an easily-accessible location. Food stored within never spoils. No items will fall out of the bag if it is upended, although there is a specific method that will cause the bag to empty out all items inside of it in a heap on the ground.",
     "cost": "60 Gold",
     "value_per_level": null,
     "school": null,
@@ -11191,7 +11191,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       3

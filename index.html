@@ -694,6 +694,18 @@ function wordOrDigitToNumber(tok) {
   return MULTIPLIER_WORDS[t] ?? null;
 }
 
+// A built copy's Action with its Features' AP Change applied (Viper's
+// Sting: "takes 1 less AP to use" is ap_change -1 in features.csv), so the
+// Sheet and the card table show what that build costs. Only an Action that
+// starts with "N AP" is adjusted; anything else is shown as written.
+function builtAction(action, picks, features) {
+  const m = /^(\d+) AP\b/.exec(action || "");
+  if (!m || !picks) return action;
+  const change = Object.entries(picks).reduce((sum, [fid, n]) =>
+    sum + n * (features.find(f => f.id === fid)?.ap_change ?? 0), 0);
+  return change ? action.replace(m[0], `${Math.max(0, +m[1] + change)} AP`) : action;
+}
+
 // Substitutes every "X" in a Feature's description with how many copies of
 // that Feature were chosen (per F065 Abjuring: "X is the number of copies
 // of this feature"), collapsing simple arithmetic like "X + 1" or "twice X"
@@ -1186,7 +1198,8 @@ function characterCardTable({
       level_min: cfg ? cfg.level : tech.level_min,
       level_max: cfg ? cfg.level : tech.level_max,
       tags: tech.tags,
-      condition: sk(tech.condition), action: sk(tech.action), cost: sk(tech.cost), target: sk(tech.target),
+      condition: sk(tech.condition), action: sk(builtAction(tech.action, cfg?.picks, techFeaturesById[tech.id] || [])),
+      cost: sk(tech.cost), target: sk(tech.target),
       text: sk(tech.effects),
       choice_effects: sk(choiceLines.join("\n")),
       built_features: sk(features.join("\n")),
@@ -1773,6 +1786,8 @@ function FeaturesSection({
               <span style={{ fontSize: 14, color: TEXT.body }}>
                 {instances.length > 1 ? `Copy ${i + 1} — ` : ""}
                 {cfg ? `Level ${cfg.level}` : "Not configured"}
+                {cfg && builtAction(tech.action, cfg.picks, features) !== tech.action
+                  ? `, ${builtAction(tech.action, cfg.picks, features)}` : ""}
               </span>
               <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                 {repeatable && cfg && (
@@ -2122,7 +2137,7 @@ function TechCard({
       {/* Mechanical fields — condition, action, cost, target — each its own line */}
       {[
         ["Condition", tech.condition],
-        ["Action",    tech.action],
+        ["Action",    builtAction(tech.action, group?.cfg?.picks, techFeatures)],
         ["Cost",      tech.cost],
         ["Target",    tech.target],
       ].filter(([, v]) => v).map(([label, val]) => (
