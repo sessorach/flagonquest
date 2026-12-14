@@ -315,3 +315,16 @@ things off in order.
 - **`#### Wounded`** (glossary) and the Wounded paragraph under Health
   (rulebook) — Bad Luck on all flips, and attacks against you have Good
   Luck (was -2 to all Defenses). Same commit.
+
+## Prose pass with the voice repo (2026-12-14, branch only)
+
+The designer is reading every entry above again, tightened against the
+writing-voice repo (`sessorach/spark-of-divinity`), one section at a
+time. Entries above stay in the queue. Main is left alone for now.
+
+- **`### Supporting`**, **`## Costs and Commitment`**, **`#### Masquerade`**
+  (rulebook) — the three trial rewrites the designer approved in chat:
+  selling lines and doubled rules cut, "just"/"simply" and dash asides
+  gone, the Support example's arithmetic stated right. **`### Gambling`**'s
+  example names the noble the party distracts ("him" read as Carrick).
+  Commit "Prose pass: Supporting, Costs and Commitment, Masquerade".
