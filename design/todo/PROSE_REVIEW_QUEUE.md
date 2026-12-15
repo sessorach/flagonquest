@@ -328,3 +328,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   gone, the Support example's arithmetic stated right. **`### Gambling`**'s
   example names the noble the party distracts ("him" read as Carrick).
   Commit "Prose pass: Supporting, Costs and Commitment, Masquerade".
+- **`# Quick Start Guide`** (rulebook) — rewritten and approved in chat:
+  25 Skills, five under each Stat (it said "five Skills"); AP is for
+  fights only; the suit bullet says a matching suit earns an Extra
+  Success; new Good and Bad Luck bullet; Wounded and Downed spelled out.
+  Commit "Prose pass: Quick Start Guide".

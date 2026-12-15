@@ -1,15 +1,15 @@
 # Quick Start Guide
 
-This is a quick overview of the game, meant to give you the basic idea of how things work before you read through the full rules. If you only have time for one section before you sit down to play, make it this one.
+If you only have time for one section before you sit down to play, make it this one.
 
-- You play a character in a fantasy world, working with the rest of your party while the GM runs everyone and everything else.
-- Five Stats and five Skills each define what your character can do. A Skill’s points plus its Stat’s points make that Skill’s Skill Total.
-- To make a check, flip a card and add your Skill Total to it. Beat the difficulty and you succeed.
-- Cards come in 4 suits, and a Skill’s suit can add to what a flip accomplishes.
-- Some flips call for more than a bare pass. Those earn Extra Successes, mostly for things that take extended effort, like a tough attack or a task you’re pushing hard on.
-- Techniques are the special abilities, spells, and maneuvers your character learns over time.
-- Health has two types, Shallow and Deep, and running out of Shallow first is what makes a fight dangerous.
-- Encounters use Action Points to structure combat and other tense scenes.
+- You play one character in a fantasy world, working with the rest of your party, while the GM runs everyone and everything else.
+- Your character has five Stats, and each Stat has five Skills under it. A Skill’s points plus its Stat’s points make that Skill’s Skill Total.
+- To make a check, flip the top card of your deck and add your Skill Total to its value. If the result equals or beats the difficulty, you succeed.
+- Good Luck lets you flip an extra card and use whichever one you want. Bad Luck makes you flip an extra card and use the lowest.
+- Each Skill is governed by one of the four suits, and a card of that suit in your flip earns an Extra Success. So does each Gamble you make, if the flip still succeeds. Extra Successes count when you want more than a bare pass, like on an attack or a long task.
+- Techniques are the special abilities, spells, and maneuvers your character learns with Experience.
+- You lose Shallow Health before Deep Health. With no Shallow Health left you’re Wounded, which gives you Bad Luck on every flip and gives attacks against you Good Luck. With no Deep Health left you’re Downed.
+- A fight runs in turns. You get 4 Action Points (AP) each turn, and most actions, like an attack, cost 2.
 
 # Character Creation
 
