@@ -408,3 +408,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   Example styling), Hanforth Scouts (Felix has no Survival). Open: how
   much more ground Pushing the Pace covers. Commit "Prose pass:
   Traveling and Exploration".
+- **`## Social Challenges`** and its subsections (rulebook) — four dash
+  asides and a semicolon out, example punctuation fixed, numbers
+  rechecked. Approved in chat. The old `#### Disrespect` entry above no
+  longer applies (that heading went in the social rework). Commit
+  "Prose pass: Social Challenges".

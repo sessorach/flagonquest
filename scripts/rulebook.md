@@ -644,23 +644,23 @@ If the whole party agrees, they can push the pace to cover more ground than a no
 
 ## Social Challenges
 
-Most of the time, convincing, impressing or tricking someone comes down to a single Persuasion, Presence or Rapport check, against a difficulty the GM sets for how hard that person is to sway. Persuasion convinces someone of what you’re saying, Presence moves them by your bearing - whether that’s a threat or an inspiration - and Rapport gets them to like you.
+Most of the time, convincing, impressing or tricking someone comes down to a single Persuasion, Presence or Rapport check, against a difficulty the GM sets for how hard that person is to sway. Persuasion convinces someone of what you’re saying. Presence moves them by your bearing, as a threat or as an inspiration, and Rapport gets them to like you.
 
 ### Social Encounters
 
-Some goals take more than one go - talking down a magistrate who wants you hanged, winning a guild’s backing, keeping a suspicious captain from searching the wagon. The GM can run these as a social encounter. They set a difficulty and a number of successes the party needs, and each time someone in the party speaks up, they make a Persuasion, Presence or Rapport check toward it, with any Extra Successes counting too. Allies can Support these checks the same as any other.
+Some goals take more than one go, like talking down a magistrate who wants you hanged, winning a guild’s backing, or keeping a suspicious captain from searching the wagon. The GM can run these as a social encounter. They set a difficulty and a number of successes the party needs. Each time someone in the party speaks up, they make a Persuasion, Presence or Rapport check toward it, and Extra Successes count too. Allies can Support these checks the same as any other.
 
 ### Pressure
 
-Things can turn against the party as a conversation goes on - a disguise that doesn’t quite fit, a story starting to fray, a rival talking over them, or simply taking too long. The GM tracks this as Pressure, and the party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure. A rival is anyone at the scene, other than the person the party is trying to convince, who speaks up against them. Each time a rival does, the GM can add 1 Pressure.
+A conversation can turn against the party as it goes on: a disguise that doesn’t quite fit, a story starting to fray, a rival talking over them, or taking too long. The GM tracks this as Pressure. For each point of Pressure, the party has Bad Luck on every check in the encounter, Support checks included. A rival is anyone at the scene, other than the person the party is trying to convince, who speaks up against them. Each time a rival does, the GM can add 1 Pressure.
 
-Some effects let you ignore Pressure, and some remove it. Ignoring it means the Bad Luck doesn’t apply to you, but the Pressure is still there; removing it clears it away for the whole party.
+Some effects let you ignore Pressure, and some remove it. If you ignore it, the Bad Luck doesn’t apply to you, but the Pressure is still there. Removing it clears it for the whole party.
 
 ### How It Ends
 
-The party wins when it reaches the successes it needs, and gets what it was after, whether that’s the guild’s backing or the captain waving the wagon through. If Pressure piles up too high, the GM may end it in failure. Either side can also walk away or start a fight, though walking away loses face, and a fight ends the talking.
+The party wins when it reaches the successes it needs, and gets what it was after, whether that’s the guild’s backing or the captain waving the wagon through. If Pressure piles up too high, the GM may end it in failure. Either side can also walk away or start a fight. Walking away loses face, and a fight ends the talking.
 
-Example: A border captain wants to search the party’s wagon, and the GM calls for a social encounter with a difficulty of 12, needing 3 successes. Carrick speaks first with her Persuasion Skill Total of 4 and flips an 8, for 12 - one success. The captain then notices the wagon smells of smoke, and the GM adds 1 Pressure, so every check from here has Bad Luck. Carrick tries again and flips a 4 and a 10, keeping the 4 for an 8, which fails. Ashleigh steps in with her Rapport Skill Total of 6 and Gambles once; she flips a Queen and a King, keeps the Queen’s 12, and gets 12 + 6 - 2 = 16. That succeeds with an Extra Success, bringing the party to 3, and the captain waves them through.
+Example: A border captain wants to search the party’s wagon, and the GM runs a social encounter with a difficulty of 12, needing 3 successes. Carrick speaks first with her Persuasion Skill Total of 4 and flips an 8, for 12 and one success. The captain then notices the wagon smells of smoke, and the GM adds 1 Pressure, so every check from here has Bad Luck. Carrick tries again and flips a 4 and a 10, keeping the 4 for an 8, which fails. Ashleigh steps in with her Rapport Skill Total of 6 and Gambles once. She flips a Queen and a King, keeps the Queen’s 12, and gets 12 + 6 - 2 = 16. That succeeds with an Extra Success, bringing the party to 3, and the captain waves them through.
 
 # Creating Items
 
