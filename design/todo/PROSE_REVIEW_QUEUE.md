@@ -368,3 +368,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   designer's own first sentence ("chosen **before** you flip the card");
   the Carrick example is from the original rules doc and kept. Commit
   "Prose pass: Gambling".
+- **`### The Suit Pool`** (rulebook) — Claude's paragraph and the Hilde
+  example rewritten and approved in chat; "Slowed always scales with
+  Spades" was stale (the designer's own Browndog example below slows per
+  Club). The opening paragraph and Browndog example are the designer's,
+  kept. Commit "Prose pass: The Suit Pool".

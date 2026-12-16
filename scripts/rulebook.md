@@ -170,14 +170,14 @@ Cards may be played without replacing an existing card, and simply added to the 
 
 Each flip also has a suit pool, made up of the suits of cards flipped for that action, which may add extra results to the action. Any cards flipped for Good or Bad Luck (even if later replaced with a card played from hand), any cards played for the flip, and other effects that add suits all combine to determine the total suit pool. Some actions and many special abilities will get bonuses from specific suits - this will be listed as something like ‘if the flip succeeds, you gain [Clubs] bonus’.
 
-Each Skill is governed by one of the four suits, matching the suit’s temperament and talents. That’s the suit that matters for Extra Successes when you flip using that Skill. Some Techniques and items call out a suit directly no matter what Skill you’re using - Slowed always scales with Spades, for instance - but otherwise, matching suit means matching your Skill’s.
+Each Skill is governed by one of the four suits, matching that suit’s temperament and talents. When you flip using a Skill, a card of its suit in your suit pool earns an Extra Success. Some Techniques and items name a suit directly, whatever Skill you’re using, like an attack that Slows its target once for every Club. Otherwise, a matching suit means your Skill’s suit.
 
 - ♥ Hearts: Presence, Rapport, Performance, Survival, Theurgy
 - ♣ Clubs: Brawl, Athletics, Resilience, Might, Meditation, Sorcery
 - ◆ Diamonds: Acrobatics, Craft, Composure, Masquerade, Streetwise, Mixology, Stealth
 - ♠ Spades: Melee, Archery, Awareness, Insight, Persuasion, Academics, Medicine
 
-Example: Hilde swings her axe at a bandit - a Melee attack, so Spades matters here. She flips a 10 of Spades and hits: 2 successes, 1 Extra Success from the match, for +1 damage on top of her axe’s Damage.
+Example: Hilde swings her axe at a bandit. It’s a Melee attack, so Spades matter. She flips a 10 of Spades and hits, and the Spade earns her an Extra Success, so the attack deals 1 more damage than her axe’s Damage.
 
 Example: Browndog is facing a tough foe, so she uses a special attack that Slows a target down extra times for every Club she gets. She also applies a bonus to give it Good Luck twice. She flips a Heart, Club, and a Spade, and also plays a Club from her hand. The attack hits, and Slows the target twice (from the two Clubs). Wow!
 
