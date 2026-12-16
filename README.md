@@ -20,6 +20,7 @@ Went through every rulebook and glossary section written in AI sessions and tigh
 - Plainer sentences throughout, with fewer dashes, semicolons and lines that sell a rule instead of stating it.
 - Examples that didn't fit the rules or the characters were fixed, like an alchemist swinging a spear and a Level 5 item made with Craft 4.
 - Characters can now take any two backgrounds, two General ones included, and the quick-creation guide spends all 75 XP again at 2 XP a Technique Level.
+- Wounded and exhaustion are now one condition, Exhausted, with Bad Luck on every flip and Good Luck on attacks against you.
 
 ### 2026-12-05 — Common Effects become switches
 
