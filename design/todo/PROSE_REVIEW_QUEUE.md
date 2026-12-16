@@ -386,3 +386,6 @@ time. Entries above stay in the queue. Main is left alone for now.
   baseline" paragraph rewritten and approved in chat; "ranks" → "points"
   in the designer's Prerequisites paragraph. Commit "Prose pass:
   Techniques".
+- **`## A Full Night’s Rest`** (rulebook) — the once-per-day paragraph
+  rewritten and approved in chat; Draw Cycle wording matches Calculated
+  Statistics. Commit "Prose pass: A Full Night's Rest".

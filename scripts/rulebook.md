@@ -421,13 +421,13 @@ Example: To insult him further, an enemy warmage decides to take advantage of th
 
 A full night’s rest is a full 8 hours of rest, which may include up to 2 hours spent performing non-strenuous activities such as reading, maintaining equipment, and/or watching over a campsite. You may only get a full night’s rest once in a 24-hour period.
 
-Something that recharges or resets “once per day” follows this same rhythm - it comes back after your next full night’s rest, not simply after 24 hours pass on a clock. A long stretch without one, pushing well past a normal day, doesn’t grant an early refresh - it just risks Exhaustion instead.
+Anything that recharges “once per day” comes back after your next full night’s rest, not after 24 hours on a clock. Going a long time without one doesn’t refresh anything early, and it risks Exhaustion instead.
 
 After you get a full night’s rest, you go through the following Cycles in order. For each Cycle, first do the listed action, then apply anything else from your items or abilities tied to that Cycle.
 
 - **The Discard Cycle**: Discard any cards in your hand.
 - **The Recovery Cycle**: Heal an amount of Health equal to your Body, split as you choose between Shallow and Deep.
-- **The Draw Cycle**: Draw a number of cards equal to twice the total of your Cunning plus Mind.
+- **The Draw Cycle**: Draw a number of cards equal to twice the total of your Cunning and Mind.
 
 ## Food and Exhaustion
 
