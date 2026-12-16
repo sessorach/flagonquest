@@ -1299,8 +1299,8 @@ function emptyCharacterData() {
     // one-off ability granted by the GM that doesn't come from the data
     // file. Just { id, title, text }, no level/tags/prereqs/anything else.
     customTechniques: [],
-    // Backgrounds: at most one General pick, and one Settler-or-Wildfolk
-    // pick depending on backgroundType — just a list of background IDs,
+    // Backgrounds: any two from General and the backgroundType's own
+    // list (see toggleBackground) — just a list of background IDs,
     // in the order chosen (so it can be drag-reordered like techniques).
     selectedBackgrounds: [],
     backgroundType: "Settler",
@@ -4187,18 +4187,12 @@ function SourcesSection({ supplements, enabledSupplements, onToggle }) {
   );
 }
 
-// A background's exclusivity group: General is its own slot, Settler
-// and Wildfolk share one slot (mutually exclusive with each other, not
-// just within themselves — see toggleBackground), and anything else
-// (a Goblin clan background, Category = the clan's own name) gets a
-// slot unique to that one background, i.e. no exclusivity with
-// anything at all, not even its own clan's other bonus — clan
-// membership grants every one of its bonuses at once, not a choice
-// among them.
-function backgroundSlot(bg) {
-  if (bg.category === "Settler" || bg.category === "Wildfolk") return "Type";
-  if (bg.category === "General") return "General";
-  return `free:${bg.id}`;
+// Whether a background counts toward a character's two picks: General,
+// Settler and Wildfolk ones do. Anything else (a Goblin clan background,
+// Category = the clan's own name) doesn't, since clan membership grants
+// every one of its bonuses at once, not a choice among them.
+function countsTowardTwo(bg) {
+  return ["General", "Settler", "Wildfolk"].includes(bg.category);
 }
 // Which backgrounds show up regardless of the Settler/Wildfolk toggle —
 // true General ones, plus anything not on that axis at all (a Goblin
@@ -4225,11 +4219,9 @@ function eligibleBackgrounds(backgrounds, backgroundType, enabledSupplements) {
 // ══════════════════════════════════════════════════════════════════
 // BACKGROUNDS SECTION — a Settler/Wildfolk toggle, the selected
 // background(s) as a drag-reorderable list (same handle as techniques),
-// and a picker grid of everything still eligible to pick. Selecting a
-// background already picked in the same slot (General, whichever of
-// Settler/Wildfolk the toggle is on, or — freely, no exclusivity at
-// all — a Goblin clan background) replaces it, like a radio button —
-// see backgroundSlot. Read-only on the Character Sheet: just the
+// and a picker grid of everything still eligible to pick. Any two from
+// General and the chosen list; a third pick replaces the earliest (see
+// toggleBackground in App()). Read-only on the Character Sheet: just the
 // picks, no toggle/picker.
 // ══════════════════════════════════════════════════════════════════
 function BackgroundsSection({
@@ -7083,24 +7075,25 @@ function App() {
     setEnabledSupplements(list => list.includes(name) ? list.filter(s => s !== name) : [...list, name]);
   };
 
-  // ── Backgrounds — pick at most one General, and one Settler-or-
-  // Wildfolk. Clicking a background swaps it in for whichever one was
-  // picked before in the same *slot* — General is its own slot, but
-  // Settler and Wildfolk share one slot (mutually exclusive with each
-  // other, not just within themselves), since a character is one or the
-  // other regardless of which the toggle happens to be showing. A
-  // Goblin clan background (Category = the clan's own name, not
-  // General/Settler/Wildfolk) has no exclusivity at all — see
-  // backgroundSlot — so both of a clan's tribal bonuses, or bonuses
-  // from different clans, can all be picked together freely. Clicking
-  // the selected one again deselects it. Order is drag-reorderable,
-  // same as techniques.
+  // ── Backgrounds — any two, from General and the character's own
+  // Settler or Wildfolk list (designer, 2026-12-16: two Generals is
+  // fine). Settler and Wildfolk never mix, since a character is one or
+  // the other, so picking one drops any of the other. A third pick
+  // replaces the earliest of the two. A Goblin clan background (Category
+  // = the clan's own name) doesn't count toward the two at all — see
+  // countsTowardTwo — so a clan's tribal bonuses can all be picked
+  // together freely. Clicking the selected one again deselects it.
+  // Order is drag-reorderable, same as techniques.
   const toggleBackground = bg => {
     setSelectedBackgrounds(ids => {
       if (ids.includes(bg.id)) return ids.filter(id => id !== bg.id);
-      const slot = backgroundSlot(bg);
-      const sameSlotIds = new Set(backgrounds.filter(b => backgroundSlot(b) === slot).map(b => b.id));
-      return [...ids.filter(id => !sameSlotIds.has(id)), bg.id];
+      if (!countsTowardTwo(bg)) return [...ids, bg.id];
+      const byId = Object.fromEntries(backgrounds.map(b => [b.id, b]));
+      const otherType = bg.category === "Settler" ? "Wildfolk" : bg.category === "Wildfolk" ? "Settler" : null;
+      let kept = ids.filter(id => byId[id]?.category !== otherType);
+      const counted = kept.filter(id => byId[id] && countsTowardTwo(byId[id]));
+      if (counted.length >= 2) kept = kept.filter(id => id !== counted[0]);
+      return [...kept, bg.id];
     });
   };
   const moveBackground = (draggedId, targetId) => {
@@ -7825,10 +7818,9 @@ function App() {
   );
 
   // Extra backgrounds granted via a technique's own "Background" Free
-  // Text pick (Extensive Background) — not part of the normal General/
-  // Settler-or-Wildfolk slots (see toggleBackground/backgroundSlot), so
-  // they're added on top here rather than fed through that slot-
-  // exclusivity logic. Matched generically by free_text === "Background"
+  // Text pick (Extensive Background) — not one of the normal two picks
+  // (see toggleBackground), so they're added on top here rather than
+  // fed through that limit. Matched generically by free_text === "Background"
   // rather than hardcoding Extensive Background's id, so any future
   // technique with the same shape picks this up for free. Feeds the
   // Character Sheet's background display — the Builder tab's own

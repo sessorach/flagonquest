@@ -37,11 +37,11 @@ You may also learn a Duplicate Technique more than once. Unless it says otherwis
 
 ## Building a Character
 
-The basics of making a character are simple:
+To make a character:
 
-- Choose whether your character is a **Settler** or a **Wildfolk**. Choose two backgrounds from the General list and/or the list you chose.
-- Spend **75 Experience** to buy Stats, Skills, and Techniques for your character. All your Stats and Skills start at 0, and at this point no Stat or Skill can be raised above 3 ranks.
-- You start with a **Camping Kit**, a coil of **Rope**, a **Firestarter**, and **20 Gold**, which may be spent immediately on weapons, armor, adventuring goods, any other purpose, or simply kept for later.
+- Choose whether your character is a **Settler** or a **Wildfolk**, then choose two backgrounds, from the General list, your own list, or one from each.
+- Spend **75 Experience** on Stats, Skills, and Techniques. Every Stat and Skill starts at 0, and while you make your character none can go above 3 points.
+- You start with a **Camping Kit**, a coil of **Rope**, a **Firestarter**, and **20 Gold**. You may spend the Gold right away, on weapons, armor, adventuring goods, or anything else, or keep it for later.
 
 ## Calculated Statistics
 

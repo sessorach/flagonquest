@@ -32,7 +32,7 @@
     "level": 2,
     "title": "Building a Character",
     "supplement": "Base Game",
-    "body": "The basics of making a character are simple:\n\n- Choose whether your character is a **Settler** or a **Wildfolk**. Choose two backgrounds from the General list and/or the list you chose.\n- Spend **75 Experience** to buy Stats, Skills, and Techniques for your character. All your Stats and Skills start at 0, and at this point no Stat or Skill can be raised above 3 ranks.\n- You start with a **Camping Kit**, a coil of **Rope**, a **Firestarter**, and **20 Gold**, which may be spent immediately on weapons, armor, adventuring goods, any other purpose, or simply kept for later."
+    "body": "To make a character:\n\n- Choose whether your character is a **Settler** or a **Wildfolk**, then choose two backgrounds, from the General list, your own list, or one from each.\n- Spend **75 Experience** on Stats, Skills, and Techniques. Every Stat and Skill starts at 0, and while you make your character none can go above 3 points.\n- You start with a **Camping Kit**, a coil of **Rope**, a **Firestarter**, and **20 Gold**. You may spend the Gold right away, on weapons, armor, adventuring goods, or anything else, or keep it for later."
   },
   {
     "id": "calculated-statistics",

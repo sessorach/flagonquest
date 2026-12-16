@@ -341,3 +341,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   chat: one rule a sentence (the Encounter sentence had three joined by
   commas), "you may learn" for "are able to be learned". No rules change.
   Commit "Prose pass: Learning Techniques".
+- **`## Building a Character`** (rulebook) — rewritten and approved in
+  chat: "To make a character:" for "The basics... are simple:", no
+  "and/or" or "simply", "points" for "ranks". The designer confirmed any
+  two backgrounds (two General is fine), and the Builder now allows
+  that. Commit "Prose pass: Building a Character; any two backgrounds".
