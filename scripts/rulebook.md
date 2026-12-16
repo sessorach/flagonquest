@@ -132,7 +132,7 @@ Example: Browndog is trying to win an arm-wrestling contest in her favorite tave
 
 ### Successes
 
-Some flips only need a bare pass to succeed. Others call for more, usually because they represent extended effort, like a tough attack or a task you’re pushing hard on, and for those a flip can earn Extra Successes on top of succeeding at all. Gambling and a matching suit in your suit pool are the two ways to earn them. Adventuring covers exactly how Extra Successes get used once you’re ready for it.
+Some flips only need a bare pass to succeed. On others you want more than that, usually because it’s an extended effort, like a tough attack or a task you’re pushing hard on. Those flips can earn Extra Successes on top of succeeding. You earn them by Gambling and from a matching suit in your suit pool, and the Adventuring chapter explains what they do.
 
 ### Gambling
 

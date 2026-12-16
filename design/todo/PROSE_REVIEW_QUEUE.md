@@ -361,3 +361,6 @@ time. Entries above stay in the queue. Main is left alone for now.
   TTRPG is; Stats and Skills) rewritten and approved in chat; the rest of
   the section is from the designer's original rules doc and was left
   alone. Commit "Prose pass: The Basics".
+- **`### Successes`** (rulebook) — rewritten and approved in chat: you
+  want more than a bare pass, not the flip "calling for" it. Commit
+  "Prose pass: Successes".
