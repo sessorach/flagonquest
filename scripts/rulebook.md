@@ -687,13 +687,13 @@ The standard creation Schools are:
 
 Gather a number of materials equal to the item’s Total Materials. Every material used must be at least the item’s Level.
 
-A recipe lists Main material Types and, if it has any, Optional material Types. At least half your materials (rounded down) must be Main Types; the rest can be Optional Types instead, up to half. If a Type entry lists more than one option (such as “Wood or Bone”), any of those count. If instead a recipe lists several Main Types with no “or” joining them, and each Type ties to a separate part of what the item does - such as an enchantment granting a bonus to several different kinds of Resist all at once - you need at least one material of each of those Types among what you gather, not just enough of any single one. If a School requirement is attached to a Type (“Metal, if using Smithing”), you need that School to use materials of that Type. For a material with more than one Type of its own, choose which Type it counts as when you use it.
+A recipe lists Main material Types and, if it has any, Optional material Types. At least half your materials, rounded down, must be Main Types, and the rest can be Optional Types. If a Type entry lists more than one option, like “Wood or Bone”, any of those count. A recipe can also list several Main Types with no “or” between them, when each one ties to a separate part of what the item does, like an enchantment that raises several kinds of Resist at once. Then you need at least one material of each of those Types. If a School requirement is attached to a Type (“Metal, if using Smithing”), you need that School to use materials of that Type. A material with more than one Type of its own counts as whichever one you choose when you use it.
 
-Example: Carrick wants to forge a set of Robes of the Elemental Lord, which grants a bonus to Fire, Frost, Brilliant, and Shadow Resist all at once, and lists all four as Main Types. Of the 20 materials she gathers, at least 10 must be Main Types - but since the robes work through all four elements together, she can’t just bring 10 Fire-aligned materials and call it done. She needs at least one material of each of the four, spending the rest of her 10 across those Types however she likes.
+Example: Carrick wants to make a pair of Deft Gloves, a Level 2 Masterwork item that gives Good Luck on Craft flips and works as a set of tinker’s tools. Her Craft Skill Total of 6 is just enough for Level 2. The gloves list Metal and Precious as Main Types, since they need both the tools and the fine work. Of the 20 materials she gathers, at least 10 must be Main Types, and 10 Metal won’t do. She needs at least one Precious material and one Metal, and can spread the rest of her 10 across the two however she likes.
 
-Masterwork items are built onto a base item. Rather than listing their own Optional Types, a Masterwork entry lists only its own Main Type - usually just one - and the chosen base item’s own Main Type becomes this item’s Optional Type instead. A Fire-aligned weapon enhancement always lists Fire as its Main Type; built onto a Metal-based sword, Metal becomes its Optional Type, or Wood if it’s built onto a Carving-based bow instead.
+Masterwork items are built onto a base item. Rather than listing their own Optional Types, a Masterwork entry lists only its own Main Type - usually just one - and the chosen base item’s own Main Type becomes this item’s Optional Type instead. A Fire-aligned weapon enhancement always lists Fire as its Main Type. Built onto a Metal-based sword, Metal becomes its Optional Type, and built onto a Carving-based bow, Wood does.
 
-If you already have a suitable item to enhance - bought, found, or crafted earlier - you can use that instead of gathering Optional-Type materials for it. You only need to cover the Main-Type portion yourself, and the item must be at least the enhancement’s own Level.
+If you already have a suitable item to enhance, whether you bought, found or crafted it, you can use it instead of gathering Optional-Type materials. You only need to cover the Main-Type portion yourself, and the item must be at least the enhancement’s own Level.
 
 #### Tools
 
@@ -708,9 +708,9 @@ In order to work the materials into an item you need three things:
 Creating an item takes time. Unless a specific item says otherwise, everything falls into one of two categories:
 
 - Clothing, armor, weapons, and similar equipment take 8 hours of work to prepare.
-- Alchemy and Food items are consumables, and take 1 hour - any number of the same item can be prepared together in that time.
+- Alchemy and Food items are consumables and take 1 hour, and you can prepare any number of the same item together in that time.
 
-These are baseline expectations, not fixed rules - the GM is welcome to adjust them for a specific item if it makes more sense to.
+These are a baseline, and the GM can adjust them for a specific item when that makes more sense.
 
 #### Levels
 

@@ -413,3 +413,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   rechecked. Approved in chat. The old `#### Disrespect` entry above no
   longer applies (that heading went in the social rework). Commit
   "Prose pass: Social Challenges".
+- **`#### Materials`** / **`#### Time`** (rulebook) — rewritten and
+  approved in chat; the several-Main-Types example is Carrick making
+  Deft Gloves (Level 2, Metal and Precious; her Craft 6 is just enough)
+  instead of the Level 5 Robes of the Elemental Lord, which need Craft
+  10. Commit "Prose pass: Materials and Time".
