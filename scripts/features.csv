@@ -39,7 +39,7 @@ F054,T105,Healing Magic,Purify,Basic,1,,,,Remove 1 stack of Bleeding and 1 poiso
 F055,T105,Healing Magic,Rejuvenate,Basic,1,,,,"Instead of healing immediately, the target heals 1 Shallow Health at the start of each of their turns for [Spell's healing amount] rounds.",,
 F056,T105,Healing Magic,Guardian Angel,Basic,1,,,,"The next time this scene the target would be Downed, instead they are reduced to X Deep Health.",,
 F057,T105,Healing Magic,Vitality,Basic,2,,,,The Spell's healing is increased by 1.,,
-F058,T105,Healing Magic,Triage,Basic,3,,,,The Spell's healing for each target is increased by 2 if that target is Wounded.,,
+F058,T105,Healing Magic,Triage,Basic,3,,,,The Spell's healing for each target is increased by 2 if that target is Exhausted.,,
 F059,T105,Healing Magic,Deep Mending,Advanced,2,,,,Any healing from the Spell may apply to Deep or Shallow Health.,,
 F060,T105,Healing Magic,Healing Pact,Advanced,5,,,,The Spell may target an additional target.,,
 F061,T120,War Magic,Tormenting Curse,Basic,0,1,3,,"The spell attack deals no damage. When you learn this Spell, you may choose 3 additional points worth of features. You may only apply one copy of this feature.",,

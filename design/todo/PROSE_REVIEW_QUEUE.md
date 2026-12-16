@@ -441,3 +441,12 @@ time. Entries above stay in the queue. Main is left alone for now.
   understand to play the game"). Commit "Prose pass: Poison, Pressure,
   Trap, Teleport". This finishes the queue's pass; every entry above
   stays for the designer's own read-through.
+- **The open items, settled by the designer (2026-12-16):** the sheet's
+  name **Resting Health** is now the rulebook's too. **Wounded and
+  exhausted are one condition, Exhausted** (glossary, rulebook Health and
+  Food and Exhaustion, Quick Start, the sheet's badge, and every card
+  that named Wounded): Bad Luck on all flips and Good Luck on attacks
+  against you, from running out of Shallow Health or going without rest
+  or food, not worse for having both. **Pushing the Pace** covers half
+  again as much ground, pencilled in until the travel review. Commit
+  "Exhausted replaces Wounded; Resting Health; Pushing the Pace".

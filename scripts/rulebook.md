@@ -8,7 +8,7 @@ If you only have time for one section before you sit down to play, make it this 
 - Good Luck lets you flip an extra card and use whichever one you want. Bad Luck makes you flip an extra card and use the lowest.
 - Each Skill is governed by one of the four suits, and a card of that suit in your flip earns an Extra Success. So does each Gamble you make, if the flip still succeeds. Extra Successes count when you want more than a bare pass, like on an attack or a long task.
 - Techniques are the special abilities, spells, and maneuvers your character learns with Experience.
-- You lose Shallow Health before Deep Health. With no Shallow Health left you’re Wounded, which gives you Bad Luck on every flip and gives attacks against you Good Luck. With no Deep Health left you’re Downed.
+- You lose Shallow Health before Deep Health. With no Shallow Health left you’re Exhausted, which gives you Bad Luck on every flip and gives attacks against you Good Luck. With no Deep Health left you’re Downed.
 - A fight runs in turns. You get 4 Action Points (AP) each turn, and most actions, like an attack, cost 2.
 
 # Character Creation
@@ -51,7 +51,7 @@ These numbers come from your Stats and Skills. Whenever one leaves you with a fr
 - **Speed**: Your Speed is 1 + your Agility.
 - **Reflex**: Your Reflex is your Insight Skill Total.
 - **Cards Per Day**: After a full night’s rest, you draw twice the total of your Cunning and Mind.
-- **Rest Health**: After a full night’s rest, you heal Health equal to your Body.
+- **Resting Health**: After a full night’s rest, you heal Health equal to your Body.
 - **Parry Defense**: Choose a weapon you’re wielding. Your Parry Defense is 8 + the Skill Total that weapon uses + the weapon’s Defense.
 - **Dodge Defense**: Your Dodge Defense is 8 + your Acrobatics or Brawl Skill Total, whichever you choose.
 - **Vital Defense**: Your Vital Defense is 8 + your Resilience Skill Total.
@@ -407,7 +407,7 @@ When an attack or other effect deals damage to you, you reduce that damage by an
 
 You have two types of Health - Shallow Health and Deep Health. Whenever you lose Health, you lose Shallow first and then subtract from your Deep Health. Whenever you heal Health, for each Health restored you may choose which type to recover, unless the effect specifies one type.
 
-While you are missing all of your Shallow Health, you are Wounded. You have Bad Luck on all flips, and attacks against you have Good Luck.
+While you are missing all of your Shallow Health, you are Exhausted. You have Bad Luck on all flips, and attacks against you have Good Luck.
 
 When you run out of Deep Health then you have become Downed. While Downed, you cannot take any actions or do anything. You cannot lose any further Health and are not at risk of dying immediately, but this may change depending on the circumstances. While Downed, if a character would heal Shallow Health, the first point of that healing may instead restore one Deep Health.
 
@@ -433,11 +433,11 @@ After you get a full night’s rest, you go through the following Cycles in orde
 
 Between fights and difficult checks, your character needs food, water, and rest. In town all three are easy to come by. Away from town, they matter.
 
-If you go longer than 24 hours without getting a full night’s rest, you become exhausted. This lasts until you get a full night’s rest.
+If you go longer than 24 hours without getting a full night’s rest, you become Exhausted. This lasts until you get a full night’s rest.
 
-If you go a full day without enough food and water, you become exhausted. This lasts until you eat or drink for the day, plus for each day you missed. A single Food item, either raw material or cooked, counts as enough food, and four liters of water is enough for a day.
+If you go a full day without enough food and water, you become Exhausted. This lasts until you eat or drink for the day, plus for each day you missed. A single Food item, either raw material or cooked, counts as enough food, and four liters of water is enough for a day.
 
-While exhausted, you suffer a -2 penalty to all flips, Speed, and Defenses. If you remain exhausted for a prolonged amount of time - subject to GM approval, and usually over a week’s time - eventually you will die.
+While Exhausted, you have Bad Luck on all flips, and attacks against you have Good Luck, the same as when you run out of Shallow Health. If you remain Exhausted from going without rest or food for a prolonged amount of time - subject to GM approval, and usually over a week’s time - eventually you will die.
 
 Some meals, like a Power Snack or a Hearty Meal, give a bonus effect as well as feeding you. You only get that bonus from the first one you eat each day. A second still counts as food for the day, without the bonus.
 
@@ -640,7 +640,7 @@ If the party wants to avoid drawing attention while exploring, use the group Ste
 
 ### Pushing the Pace
 
-If the whole party agrees, they can push the pace to cover more ground than a normal leg. Nobody takes a Scout, Search, or Stealth action that leg, since everyone is focused on speed, and any complication the GM has building catches up with the party with nothing done to soften it.
+If the whole party agrees, they can push the pace, and the leg covers half again as much ground as normal. Nobody takes a Scout, Search, or Stealth action that leg, since everyone is focused on speed, and any complication the GM has building catches up with the party with nothing done to soften it.
 
 ## Social Challenges
 

@@ -2142,7 +2142,7 @@
     "tags": null,
     "level": 5,
     "description": "While not the most descriptive name for a potion, it is nonetheless fitting as one may very well have to be mentally disturbed to consider voluntarily drinking it. That being said, the benefits of the Insanity Potion are to be considered, for while it does wreak havoc on a person's physical well-being it also bolsters their strength tremendously, and provided you have medical care for the after-effects it is usually survivable.",
-    "effects": "When consumed, for 1 hour you gain the following: A +1 bonus to Speed. Ignore any penalties for being Wounded, Crippled, or Slowed. If your attack hits or is Parried, the target gains a stack of Bleeding. You cannot heal any Health or gain any stacks of Protected.",
+    "effects": "When consumed, for 1 hour you gain the following: A +1 bonus to Speed. Ignore any penalties for being Exhausted, Crippled, or Slowed. If your attack hits or is Parried, the target gains a stack of Bleeding. You cannot heal any Health or gain any stacks of Protected.",
     "cost": "10 Gold",
     "value_per_level": null,
     "school": null,
@@ -2173,7 +2173,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": "1.1",
+    "patch": "1.3",
     "base_item_options": [],
     "levels": [
       5
@@ -4188,7 +4188,7 @@
     "tags": "Implement",
     "level": 2,
     "description": "Adorned with bone and faint inscriptions, traditionally these weapons were carried by certain tribal warriors into battles they believed they would not survive. Why carry them, then? To make sure their enemies died first.",
-    "effects": "When attacking or parrying with this weapon, the wielder ignores any penalties from being Wounded or Crippled.",
+    "effects": "When attacking or parrying with this weapon, the wielder ignores any penalties from being Exhausted or Crippled.",
     "cost": "40 Gold",
     "value_per_level": null,
     "school": null,
@@ -4219,7 +4219,7 @@
     "held_slots": null,
     "supplement": "Base Game",
     "material_types": null,
-    "patch": null,
+    "patch": "1.3",
     "base_item_options": [
       "I117",
       "I118",

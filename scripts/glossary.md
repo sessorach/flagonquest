@@ -269,9 +269,9 @@ For each time you have Good Luck on a flip, you get to flip an extra card and th
 
 Bad Luck works the same as Good Luck, except once all cards are flipped you must use the card with the lowest value (on a tie, the GM picks the card).
 
-#### Wounded
+#### Exhausted
 
-While you are missing all of your Shallow Health, you are Wounded. You have Bad Luck on all flips, and attacks against you have Good Luck.
+You are Exhausted while you are missing all of your Shallow Health, and when you go too long without rest, food, or water. While you are Exhausted, you have Bad Luck on all flips, and attacks against you have Good Luck. Being Exhausted for more than one reason doesn’t make it worse.
 
 #### Downed
 

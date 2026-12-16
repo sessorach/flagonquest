@@ -247,7 +247,7 @@
     "name": "Hardy",
     "category": "Rockbiters",
     "description": null,
-    "effects": "Rockbiter get an additional Deep Health and don't get Bad Luck on flips from being Wounded.",
+    "effects": "Rockbiter get an additional Deep Health and don't get Bad Luck on flips from being Exhausted.",
     "grants_technique": null,
     "supplement": "Goblin Game"
   },
@@ -256,7 +256,7 @@
     "name": "Cruelty",
     "category": "Black-Ear",
     "description": null,
-    "effects": "Black-Ear have Good Luck on flips against enemies that are Wounded.",
+    "effects": "Black-Ear have Good Luck on flips against enemies that are Exhausted.",
     "grants_technique": null,
     "supplement": "Goblin Game"
   },

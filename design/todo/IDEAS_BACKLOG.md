@@ -1242,3 +1242,6 @@ per the designer and a friend's idea. Not drafted yet:
 - **Fawn Left to the Wolves** (T162) adds +1 damage per stack the target
   has without spending any; worth turning into a spend.
 
+## Overland travel and foraging review (designer, 2026-12-16)
+
+Review the travel and foraging rules (Legs of a Journey, Scout, Search, Pushing the Pace) together with the Survival-type Techniques. Pushing the Pace's "half again as much ground" is pencilled in until then.

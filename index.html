@@ -2903,14 +2903,16 @@ function DerivedStats({
   const tooFull  = fullnessValue > fullnessThreshold;
   const starving = fullnessValue <= -10;
 
-  // Wounded — missing all Shallow Health (see the glossary entry below).
+  // Exhausted — missing all Shallow Health (see the glossary entry
+  // below; going without rest or food also does it, which the sheet
+  // can't know). Called Wounded until 2026-12-16.
   // Since 1.3 it's all Luck (Bad Luck on your flips, Good Luck on attacks
   // against you), which a sheet with no card engine can't apply, so the
   // caption under the Shallow Health track spells it out instead. It took
   // -2 off the five Defenses here until 2026-12-05.
   const shallowCurrent = Math.max(0, Math.min(currentHealth.shallow ?? shallowMax, shallowMax));
   const wounded = shallowCurrent <= 0;
-  const woundedDesc = (glossary.find(g => g.term === "Wounded") || {}).description
+  const woundedDesc = (glossary.find(g => g.term === "Exhausted") || {}).description
     || "Missing all Shallow Health — Bad Luck on all flips, and attacks against you have Good Luck.";
 
   // Each row's name is bold with its calculation in italics underneath —
@@ -3007,7 +3009,7 @@ function DerivedStats({
             Health
           </div>
           {/* Always rendered (just hidden, not unmounted) so the Health
-              rows below never shift position when Wounded toggles on or
+              rows below never shift position when Exhausted toggles on or
               off — same idea for the caption underneath. */}
           <span style={{
             visibility: wounded ? "visible" : "hidden",
@@ -3015,14 +3017,14 @@ function DerivedStats({
             border: "0.5px solid #e0645f", borderRadius: 4, padding: "1px 6px",
             textTransform: "uppercase", letterSpacing: "0.04em",
           }}>
-            <GlossaryTerm term="Wounded" description={woundedDesc} />
+            <GlossaryTerm term="Exhausted" description={woundedDesc} />
           </span>
         </div>
         {/* Luck can't be auto-applied (no card engine here), so it's
             called out in plain text, not hidden behind the badge's
             hover tooltip. */}
         <div style={{ visibility: wounded ? "visible" : "hidden", fontSize: 12, color: "#e0645f", lineHeight: 1.4, marginTop: -4 }}>
-          Wounded: Bad Luck on all your flips, and Good Luck on attacks against you.
+          Exhausted: Bad Luck on all your flips, and Good Luck on attacks against you.
         </div>
         <PipTrack
           label="Shallow Health" max={shallowMax}
@@ -3062,7 +3064,7 @@ function DerivedStats({
             </div>
             {/* Always rendered (just hidden, not unmounted) so nothing
                 below shifts position when Too Full/Starving toggle on
-                or off — same visibility trick as Wounded above. Too
+                or off — same visibility trick as Exhausted above. Too
                 Full and Starving can never both be true at once (one
                 needs fullnessValue above a positive threshold, the
                 other needs it at or below -10), so one badge slot is

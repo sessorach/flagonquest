@@ -569,7 +569,7 @@
     "max_copies": null,
     "bonus_points": null,
     "description": null,
-    "effects": "The Spell's healing for each target is increased by 2 if that target is Wounded.",
+    "effects": "The Spell's healing for each target is increased by 2 if that target is Exhausted.",
     "prereq": null,
     "ap_change": null
   },
