@@ -741,9 +741,9 @@ The exception to this is Precious Materials, which are almost always bought and 
 
 Let’s walk through the whole process, start to finish.
 
-Example: Enith wants to forge a blade wreathed in shadow. She settles on Elemental-Forged Weaponry, a Level 3 Masterwork enhancement (Main Type: Shadow, Total Materials 20), built onto a Metal-based sword as her base item, giving Metal as her Optional Type. She has a Craft Skill Total of 4 and is trained in Smithing. She gathers at least 10 Shadow-aligned materials - including a Level 5 one saved from a shade she put down last week - and rounds out the rest with up to 10 Metal, all Level 3 or higher. With her smithing tools, a forge, and the recipe in hand, she spends 8 hours at the workbench, and the enhancement is done - the finished weapon deals Shadow damage instead of Physical with every attack she makes with it.
+Example: Carrick wants a knife she can hide and pull in an instant. She settles on Shadowdraw, a Level 1 Masterwork enhancement (Main Type: Shadow, Total Materials 20), and her Craft Skill Total of 4 is enough for the item. She already carries a throwing knife, so she enhances that and only needs the enhancement’s half: 10 Shadow materials, each Level 1 or higher. With her tools, a table to work at, and the recipe in hand, she spends 8 hours on it. Drawing the knife now takes her 0 AP, and anyone searching her for it has Bad Luck.
 
-Example: If Enith already had a suitable Metal-based sword on hand, she could skip the Metal materials entirely and enhance that sword directly - gathering only the 10 Shadow-aligned materials the enhancement itself needs, as long as the sword is Level 3 or higher.
+Example: If Carrick wanted a new knife instead, she’d need to have the base item’s share of materials, could use up to 10 Metal materials as the Optional materials, and she’d need the School to make the knife itself - Smithing for a Metal blade.
 
 # Goblin Game {Goblin Game}
 

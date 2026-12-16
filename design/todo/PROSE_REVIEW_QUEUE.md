@@ -418,3 +418,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   Deft Gloves (Level 2, Metal and Precious; her Craft 6 is just enough)
   instead of the Level 5 Robes of the Elemental Lord, which need Craft
   10. Commit "Prose pass: Materials and Time".
+- **`## Examples`** (Creating Items) — Enith's Level 3 Shadow
+  Elemental-Forged Weaponry broke two rules (Shadow needs Level 4; Level
+  3 needs Craft 8, she has 4). Now Carrick enhances her throwing knife
+  with Shadowdraw (Level 1, Craft 4), final wording the designer's.
+  Commit "Prose pass: Creating Items examples".
