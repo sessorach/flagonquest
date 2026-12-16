@@ -614,33 +614,33 @@ While grappling, the following apply to both you and your target:
 
 ## Traveling and Exploration
 
-While the party is traveling through settled, familiar territory, this can usually be handwaved — they get where they’re going, and only stop for something worth stopping for. This more detailed approach is for uncharted territory, where the party breaks the journey into legs and actively scouts as they go.
+In settled, familiar territory, travel can usually be skipped over. The party gets where they’re going, and only stops for something worth stopping for. In uncharted territory, the party breaks the journey into legs and scouts as they go, using the rules below.
 
 ### Legs of a Journey
 
-The GM breaks travel into legs. How much ground a leg covers depends on the terrain and how dangerous it is, anywhere from a couple of hours in hostile territory to a full day somewhere calmer. At the start of each leg, every character picks one action below and makes a single check for it. Once that check is made, it’s done for the leg, for better or worse — there’s no retrying until the next one.
+The GM breaks travel into legs. A leg covers anywhere from a couple of hours in hostile territory to a full day somewhere calmer, depending on the terrain and the danger. At the start of each leg, every character picks one of the actions below and makes a single check for it. That check stands for the whole leg, for better or worse, and you can’t retry it until the next one.
 
-On a failed check, the GM decides what that looks like. Most of the time, nothing happens — you just come away without whatever the action was for. Other times, the party fails to avoid a complication that was already brewing: a random encounter, lost time, spent supplies, or something specific to the region.
+When a check fails, the GM decides what that looks like. Usually nothing happens. You come away without whatever the action was for. Sometimes the party fails to avoid a complication that was already brewing, like a random encounter, lost time, spent supplies, or something particular to the region.
 
-*Example: The party pushes into unmapped forest, and the GM calls for a leg covering the next half-day. Felix chooses to Scout, flipping well enough on Survival to beat the difficulty of 11 — the GM warns him about a washed-out ravine on the stretch they’re already crossing, plus a hint of what’s waiting on the leg after it. Beornhard chooses to Search for food and comes up short on his check. The GM decides nothing comes of it this time — just no meal to show for the effort.*
+Example: The party pushes into unmapped forest, and the GM sets a leg covering the next half-day. Hanforth Scouts. His Survival check beats the difficulty of 11. The GM warns him about a washed-out ravine on the stretch they’re crossing and hints at what’s waiting on the next leg. Beornhard chooses to Search for food and comes up short. The GM decides nothing comes of it this time, and he has no meal to show for the effort.
 
-While exploring, each character can:
+While exploring, each character can take one of these actions:
 
 ### Scout
 
-Make a check — Survival outdoors, Streetwise in a settlement — against a flat difficulty of 11. Each success warns the party about anything worth noticing on the stretch they’re currently traveling, plus a clue about what’s coming up next.
+Make a Survival check outdoors, or a Streetwise check in a settlement, against a difficulty of 11. For each success, the GM warns the party about something worth noticing on the stretch they’re traveling and gives a clue about what’s coming next.
 
 ### Search
 
-Choose what you’re looking for: food or water, raw materials, tracks, or a specific object or landmark. Make a check the same way as Scouting, with a difficulty the GM sets based on the circumstances. On success, food or materials yield a single unit, water is generally a source you can drink from and refill containers at, and other results vary with the situation — capped at a Level equal to your successes.
+Choose what you’re looking for: food or water, raw materials, tracks, or a specific object or landmark. Make a check the same way as Scouting, against a difficulty the GM sets for the circumstances. If you succeed, food or materials yield a single unit, and water is usually a source you can drink from and refill containers at. Anything else depends on the situation, up to a Level equal to your successes.
 
 ### Stealth
 
-If the party wants to avoid drawing attention while exploring, this uses the group Stealth check described under Stealth and Being Aware. Anyone who isn’t making an effort to stay quiet automatically counts as a failure in that group check.
+If the party wants to avoid drawing attention while exploring, use the group Stealth check under Stealth and Being Aware. Anyone who isn’t trying to stay quiet automatically fails their part of it.
 
 ### Pushing the Pace
 
-If the whole party agrees, they can push the pace to close more ground than a leg would normally cover. Nobody takes a Scout, Search, or Stealth action that leg — everyone’s focus is on speed, not on reading the terrain — and any complication the GM has building simply catches up to the party, with nothing done to soften it.
+If the whole party agrees, they can push the pace to cover more ground than a normal leg. Nobody takes a Scout, Search, or Stealth action that leg, since everyone is focused on speed, and any complication the GM has building catches up with the party with nothing done to soften it.
 
 ## Social Challenges
 

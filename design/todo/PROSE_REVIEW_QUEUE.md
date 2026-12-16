@@ -402,3 +402,9 @@ time. Entries above stay in the queue. Main is left alone for now.
   and the example moved from Jackal (no Melee points, a thrown weapon)
   to Browndog at her Level 1 Melee Skill Total of 6. Steps unchanged.
   Approved in chat. Commit "Prose pass: Making an Attack".
+- **`## Traveling and Exploration`** and its subsections (rulebook) —
+  rewritten and approved in chat: eight em-dashes gone, the example no
+  longer wrapped in *asterisks* (the page showed them and missed the
+  Example styling), Hanforth Scouts (Felix has no Survival). Open: how
+  much more ground Pushing the Pace covers. Commit "Prose pass:
+  Traveling and Exploration".
