@@ -379,3 +379,6 @@ time. Entries above stay in the queue. Main is left alone for now.
   Defense, per the adversarial-checks rule. Approved in chat. The 25
   "X is governed by [suit]" lines were checked against the Suit Pool
   list and the site: all agree. Commit "Prose pass: Persuasion".
+- **Every `#### <Skill>` entry** (rulebook) — the "X is governed by
+  [suit]" sentence is now its own paragraph, per the designer. Commit
+  "Rulebook: each Skill's suit on its own line".

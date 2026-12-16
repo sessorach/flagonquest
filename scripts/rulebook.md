@@ -203,23 +203,33 @@ Agility determines your Speed, and governs the Skills that determine your Dodge 
 
 #### Acrobatics
 
-Balancing, gymnastics, and other finesse-based exercises. It can be used to determine Dodge Defense and attack with thrown weapons. Acrobatics is governed by Diamonds.
+Balancing, gymnastics, and other finesse-based exercises. It can be used to determine Dodge Defense and attack with thrown weapons.
+
+Acrobatics is governed by Diamonds.
 
 #### Archery
 
-Marksmanship with bows and similar ranged weaponry. It can be used to attack with these weapons. Archery is governed by Spades.
+Marksmanship with bows and similar ranged weaponry. It can be used to attack with these weapons.
+
+Archery is governed by Spades.
 
 #### Brawl
 
-All forms of unarmed combat, including grappling and wrestling, as well as the use of some special weapons. It can be used to determine Dodge and Parry Defense, and to attack with unarmed attacks and some other weapons. Brawl is governed by Clubs.
+All forms of unarmed combat, including grappling and wrestling, as well as the use of some special weapons. It can be used to determine Dodge and Parry Defense, and to attack with unarmed attacks and some other weapons.
+
+Brawl is governed by Clubs.
 
 #### Melee
 
-Close-quarters combat with melee weapons. It can be used to determine Parry Defense, and to attack with melee weapons. Melee is governed by Spades.
+Close-quarters combat with melee weapons. It can be used to determine Parry Defense, and to attack with melee weapons.
+
+Melee is governed by Spades.
 
 #### Stealth
 
-Sneaking, hiding, sleight of hand, and generally avoiding notice. Whenever you are trying to keep silent, stay out of sight, palm a coin or lift a purse, or do something without someone seeing or hearing you, Stealth comes into play. Stealth is governed by Diamonds.
+Sneaking, hiding, sleight of hand, and generally avoiding notice. Whenever you are trying to keep silent, stay out of sight, palm a coin or lift a purse, or do something without someone seeing or hearing you, Stealth comes into play.
+
+Stealth is governed by Diamonds.
 
 ### Body
 
@@ -231,23 +241,33 @@ Body determines your damage with heavier weapons, how fast you heal when resting
 
 #### Athletics
 
-Climbing, jumping, swimming, and other athletic exercises. Whenever you are engaged in a physical feat that relies on your training and conditioning, Athletics is what you use. Athletics is governed by Clubs.
+Climbing, jumping, swimming, and other athletic exercises. Whenever you are engaged in a physical feat that relies on your training and conditioning, Athletics is what you use.
+
+Athletics is governed by Clubs.
 
 #### Awareness
 
-Sensing details and objects that might not be immediately apparent, using vision, hearing, and other senses. Whenever you are trying to spot someone who is hiding from you, you are searching through a room for clues, or otherwise trying to find or notice something physical, Awareness determines how well you do. Awareness is governed by Spades.
+Sensing details and objects that might not be immediately apparent, using vision, hearing, and other senses. Whenever you are trying to spot someone who is hiding from you, you are searching through a room for clues, or otherwise trying to find or notice something physical, Awareness determines how well you do.
+
+Awareness is governed by Spades.
 
 #### Might
 
-Being very strong and carrying a lot of weight. It is required to use certain armaments and determines how much you can carry. Might is governed by Clubs.
+Being very strong and carrying a lot of weight. It is required to use certain armaments and determines how much you can carry.
+
+Might is governed by Clubs.
 
 #### Presence
 
-Impressing others with your bearing, stature, and conviction, for both intimidating them and commanding them. It can be used in both polite and impolite situations, social and otherwise, making it rather flexible. Presence is governed by Hearts.
+Impressing others with your bearing, stature, and conviction, for both intimidating them and commanding them. It can be used in both polite and impolite situations, social and otherwise, making it rather flexible.
+
+Presence is governed by Hearts.
 
 #### Resilience
 
-Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense. Resilience is governed by Clubs.
+Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense.
+
+Resilience is governed by Clubs.
 
 ### Cunning
 
@@ -259,11 +279,15 @@ Cunning determines how many cards you draw each morning, the damage of lighter w
 
 #### Insight
 
-Sensing the motives of others, looming danger, and other things that are insubstantial or not directly perceivable. It represents a sort of “sixth sense”, and also determines your Reflex bonus and Vigilant Defense. Insight is governed by Spades.
+Sensing the motives of others, looming danger, and other things that are insubstantial or not directly perceivable. It represents a sort of “sixth sense”, and also determines your Reflex bonus and Vigilant Defense.
+
+Insight is governed by Spades.
 
 #### Masquerade
 
-Disguising yourself and acting in character, no matter who you might be impersonating. Whenever you are trying to specifically change your behavior or appearance to seem to be a different person, blend in with a crowd, or change your mannerisms in any way, you adopt a Masquerade. Masquerade is governed by Diamonds.
+Disguising yourself and acting in character, no matter who you might be impersonating. Whenever you are trying to specifically change your behavior or appearance to seem to be a different person, blend in with a crowd, or change your mannerisms in any way, you adopt a Masquerade.
+
+Masquerade is governed by Diamonds.
 
 A Masquerade needs something to sell it. If you have nothing to back up the part, such as fitting clothes, a signet ring or papers to wave around, you have Bad Luck on the check, the same as picking a lock with a hairpin instead of proper tools. A Disguise Kit’s cosmetics and generic accessories usually clear that for an everyday disguise, like a traveler or a servant nobody looks at twice. They won’t fool someone who already knows exactly who they’re looking for. The real thing does better. A guard’s own uniform or a merchant’s own signet ring gives you Good Luck instead, at the GM’s discretion, for the disguise it suits.
 
@@ -271,15 +295,21 @@ Example: Jackal needs to walk into a garrison unnoticed, so she dresses as a gua
 
 #### Persuasion
 
-Convincing others of what you say, whether you’re telling the truth or not. It’s the main Skill for talking someone round, and when you lie to someone, it’s an attack against their Vigilant Defense. Persuasion is governed by Spades.
+Convincing others of what you say, whether you’re telling the truth or not. It’s the main Skill for talking someone round, and when you lie to someone, it’s an attack against their Vigilant Defense.
+
+Persuasion is governed by Spades.
 
 #### Streetwise
 
-Knowledge of cities and their various social structures as well as your ability to exploit it in any given situation. Whether in a seedy Thieves’ Guild tavern or a high nobility ballroom, your Streetwise allows you to stay on top of the shifting power hierarchies and know who to talk to in order to get things done. Streetwise is governed by Diamonds.
+Knowledge of cities and their various social structures as well as your ability to exploit it in any given situation. Whether in a seedy Thieves’ Guild tavern or a high nobility ballroom, your Streetwise allows you to stay on top of the shifting power hierarchies and know who to talk to in order to get things done.
+
+Streetwise is governed by Diamonds.
 
 #### Survival
 
-Knowledge of nature and survival as well as your ability to apply that knowledge in the middle of the wilderness. More than just knowing which plants are edible, it allows you to read the land like a book and learn all about it. Survival is governed by Hearts.
+Knowledge of nature and survival as well as your ability to apply that knowledge in the middle of the wilderness. More than just knowing which plants are edible, it allows you to read the land like a book and learn all about it.
+
+Survival is governed by Hearts.
 
 ### Mind
 
@@ -291,23 +321,33 @@ Mind determines how many cards you draw each morning, the damage and power of ma
 
 #### Academics
 
-Knowledge of history, mathematics, literature, and other subjects frequently thought of as “book learning”. Generally, Academics is used to recall most knowledge that is not covered by other Skills. Academics is governed by Spades.
+Knowledge of history, mathematics, literature, and other subjects frequently thought of as “book learning”. Generally, Academics is used to recall most knowledge that is not covered by other Skills.
+
+Academics is governed by Spades.
 
 #### Craft
 
-Understanding of woodworking, metalworking, and other disciplines by which you create armaments and other objects. It is used both to create these items yourself and to better manipulate existing objects, such as disabling a tripwire or picking a lock. Craft is governed by Diamonds.
+Understanding of woodworking, metalworking, and other disciplines by which you create armaments and other objects. It is used both to create these items yourself and to better manipulate existing objects, such as disabling a tripwire or picking a lock.
+
+Craft is governed by Diamonds.
 
 #### Composure
 
-Resist fear, compulsion, and other mental manipulations both mundane and magical. It is used to determine Mental Defense, as well as your staying power in social situations. Composure is governed by Diamonds.
+Resist fear, compulsion, and other mental manipulations both mundane and magical. It is used to determine Mental Defense, as well as your staying power in social situations.
+
+Composure is governed by Diamonds.
 
 #### Medicine
 
-Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison, although there are more mercenary uses for this knowledge as well. Medicine is governed by Spades.
+Understanding of the body and how certain treatments can heal or harm it. It is mostly used to care for others and tend to their injuries and maladies, including poison, although there are more mercenary uses for this knowledge as well.
+
+Medicine is governed by Spades.
 
 #### Mixology
 
-Understanding of chemical and alchemical principles and how to combine reagents to produce a variety of potions, grenades, and other goods. It is used primarily for the creation and identification of alchemical goods. Mixology is governed by Diamonds.
+Understanding of chemical and alchemical principles and how to combine reagents to produce a variety of potions, grenades, and other goods. It is used primarily for the creation and identification of alchemical goods.
+
+Mixology is governed by Diamonds.
 
 ### Essence
 
@@ -319,23 +359,33 @@ Essence determines how well you can ignore damage, and governs Skills used for m
 
 #### Meditation
 
-Tap into your spiritual energies to reinforce your vitality and strike out at your enemies. Many formal martial arts make use of Meditation, in small or large ways, and some dramatic uses of it can allow you to fire bursts of energy to defeat your foes. Meditation is governed by Clubs.
+Tap into your spiritual energies to reinforce your vitality and strike out at your enemies. Many formal martial arts make use of Meditation, in small or large ways, and some dramatic uses of it can allow you to fire bursts of energy to defeat your foes.
+
+Meditation is governed by Clubs.
 
 #### Performance
 
-Put on any sort of entertaining or inspiring performance, both with instruments and spoken words. Whether you are giving an encouraging speech to a crowd or breathing life into a tavern party with your lute music, you are putting on a Performance. Performance is governed by Hearts.
+Put on any sort of entertaining or inspiring performance, both with instruments and spoken words. Whether you are giving an encouraging speech to a crowd or breathing life into a tavern party with your lute music, you are putting on a Performance.
+
+Performance is governed by Hearts.
 
 #### Rapport
 
-Interact with people amicably, endear yourself to others, and generally be likable and friendly. Whether you’re smoothing over a tense negotiation or simply making a good first impression, you’re building Rapport. Rapport is governed by Hearts.
+Interact with people amicably, endear yourself to others, and generally be likable and friendly. Whether you’re smoothing over a tense negotiation or simply making a good first impression, you’re building Rapport.
+
+Rapport is governed by Hearts.
 
 #### Sorcery
 
-Manipulate ambient magical power to cast direct magic, shooting fireballs and teleporting through shadows. It also represents your knowledge of certain magic use and can help you identify those magical effects. Sorcery is governed by Clubs.
+Manipulate ambient magical power to cast direct magic, shooting fireballs and teleporting through shadows. It also represents your knowledge of certain magic use and can help you identify those magical effects.
+
+Sorcery is governed by Clubs.
 
 #### Theurgy
 
-Manipulate spiritual energy to cast indirect magic, bolstering vital energy and communing with natural forces. It also represents your knowledge of certain magic use and can help you identify those magical effects. Theurgy is governed by Hearts.
+Manipulate spiritual energy to cast indirect magic, bolstering vital energy and communing with natural forces. It also represents your knowledge of certain magic use and can help you identify those magical effects.
+
+Theurgy is governed by Hearts.
 
 ## Techniques
 
