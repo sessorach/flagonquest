@@ -1269,6 +1269,7 @@ Old terms are translated: "Bodily Defense" and "Resistance Defense" are Vital De
 
 - If a background has three parts, each should be worth 2 XP or about 8 Gold of specific goods. (manifesto 2k19)
 - 2k19 planned to fold the non-beastfolk races into one catch-all group, maybe renamed so it doesn't draw complaints, alongside a beastfolk group. Each group got small traits, like extra reading skill or a magic trick on one side, and prehensile tails or night vision on the other. By the 2023 guide these had become backgrounds: you get two, from the General list plus either Settler or Wildfolk. (manifesto 2k19; player's guide 2023)
+- Any two backgrounds, from General and your own Settler or Wildfolk list; two General ones are fine. The Builder had allowed only one of each until then. (designer, 2026-12-16)
 
 ### At the table: roleplaying, presentation and style
 
