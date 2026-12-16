@@ -373,3 +373,9 @@ time. Entries above stay in the queue. Main is left alone for now.
   Spades" was stale (the designer's own Browndog example below slows per
   Club). The opening paragraph and Browndog example are the designer's,
   kept. Commit "Prose pass: The Suit Pool".
+- **`#### Persuasion`** (rulebook) — "targets Vigilant Defense in a
+  social encounter" was stale since social encounters became checks
+  against a GM difficulty; now lying is an attack against Vigilant
+  Defense, per the adversarial-checks rule. Approved in chat. The 25
+  "X is governed by [suit]" lines were checked against the Suit Pool
+  list and the site: all agree. Commit "Prose pass: Persuasion".

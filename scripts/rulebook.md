@@ -271,7 +271,7 @@ Example: Jackal needs to walk into a garrison unnoticed, so she dresses as a gua
 
 #### Persuasion
 
-Convincing others of what you say, whether you’re telling the truth or not. It is used in many social situations, and targets Vigilant Defense in a social encounter. Persuasion is governed by Spades.
+Convincing others of what you say, whether you’re telling the truth or not. It’s the main Skill for talking someone round, and when you lie to someone, it’s an attack against their Vigilant Defense. Persuasion is governed by Spades.
 
 #### Streetwise
 
