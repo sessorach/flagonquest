@@ -452,7 +452,7 @@
     "level": 3,
     "title": "Making an Attack",
     "supplement": "Base Game",
-    "body": "An attack is a check, made against a difficulty equal to the target’s Defense, that deals damage or other ill effects if it hits. It works the same as any other check - flip a card, add your Skill Total, and compare the result to the difficulty - and like any other action on your turn it costs AP. Every attack goes through three steps in order: declaring it, making the flip, and resolving its effects."
+    "body": "An attack is a check against a difficulty equal to the target’s Defense, and if it hits, it deals damage or has some other ill effect. You flip a card, add your Skill Total and compare the result to the difficulty, the same as any other check, and it costs AP like any other action on your turn. Every attack goes through three steps in order: declaring it, making the flip, and resolving its effects."
   },
   {
     "id": "declaring-the-attack",
@@ -473,7 +473,7 @@
     "level": 4,
     "title": "Hitting and Missing",
     "supplement": "Base Game",
-    "body": "- **A miss**: If the flip fails, the attack misses. A target who used Parry Defense has Parried the attack, and a target who used Dodge Defense has Dodged it.\n- **A hit**: If the flip succeeds, the attack hits, and earns successes the same way any check does: 1 for succeeding, plus an Extra Success for each time you Gambled and for each card in your suit pool matching the attack’s Skill.\n- **The effects**: Abilities and items state what happens when an attack hits. A normal weapon attack deals Physical damage equal to the weapon’s Damage, and every damaging attack deals +1 damage for each Extra Success.\n\nExample: Jackal is fighting off a pack of wolves. She spends 2 AP to attack one with her spear, a Melee weapon governed by Spades, Gambling once before she flips. Her Skill Total is +8, and she flips a 9, so with the -2 from Gambling her result is 8 + 9 - 2 = 15, clearing the wolf’s Dodge Defense of 12. That’s 1 success for the hit, plus 1 Extra Success from Gambling. The card she flipped wasn’t a Spade, so no suit match this time, but the Gamble alone is enough for +1 damage on top of her spear’s Damage."
+    "body": "- **A miss**: If the flip fails, the attack misses. A target who used Parry Defense has Parried the attack, and a target who used Dodge Defense has Dodged it.\n- **A hit**: If the flip succeeds, the attack hits, and earns successes the same way any check does: 1 for succeeding, plus an Extra Success for each time you Gambled and for each card in your suit pool matching the attack’s Skill.\n- **The effects**: Abilities and items state what happens when an attack hits. A normal weapon attack deals Physical damage equal to the weapon’s Damage, and every damaging attack deals +1 damage for each Extra Success.\n\nExample: Browndog is fighting off a pack of wolves. She spends 2 AP to attack one with her sword, a Melee weapon, so Spades matter. She Gambles once before she flips. Her Melee Skill Total is 6 and she flips a 10, so with the -2 from Gambling her result is 6 + 10 - 2 = 14, clearing the wolf’s Dodge Defense of 12. The hit is 1 success, and the Gamble adds an Extra Success. The card wasn’t a Spade, so there’s no suit match, but the Gamble alone gives her +1 damage on top of her sword’s Damage."
   },
   {
     "id": "retrieving-items",

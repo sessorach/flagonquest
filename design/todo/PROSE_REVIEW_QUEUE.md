@@ -398,3 +398,7 @@ time. Entries above stay in the queue. Main is left alone for now.
   the designer's wording ("In Combat, everyone takes turns acting, and
   measures their actions with Action Points.") and the semicolon split.
   Commit "Prose pass: Adventuring intro".
+- **`### Making an Attack`** (rulebook) — intro without its dash aside,
+  and the example moved from Jackal (no Melee points, a thrown weapon)
+  to Browndog at her Level 1 Melee Skill Total of 6. Steps unchanged.
+  Approved in chat. Commit "Prose pass: Making an Attack".
