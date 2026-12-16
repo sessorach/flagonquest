@@ -382,3 +382,7 @@ time. Entries above stay in the queue. Main is left alone for now.
 - **Every `#### <Skill>` entry** (rulebook) — the "X is governed by
   [suit]" sentence is now its own paragraph, per the designer. Commit
   "Rulebook: each Skill's suit on its own line".
+- **`## Techniques`** (rulebook) — the "Techniques can override the
+  baseline" paragraph rewritten and approved in chat; "ranks" → "points"
+  in the designer's Prerequisites paragraph. Commit "Prose pass:
+  Techniques".
