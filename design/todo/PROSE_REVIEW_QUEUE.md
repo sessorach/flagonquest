@@ -364,3 +364,7 @@ time. Entries above stay in the queue. Main is left alone for now.
 - **`### Successes`** (rulebook) — rewritten and approved in chat: you
   want more than a bare pass, not the flip "calling for" it. Commit
   "Prose pass: Successes".
+- **`### Gambling`** (rulebook) — rule paragraph rewritten, with the
+  designer's own first sentence ("chosen **before** you flip the card");
+  the Carrick example is from the original rules doc and kept. Commit
+  "Prose pass: Gambling".
