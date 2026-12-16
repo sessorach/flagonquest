@@ -337,3 +337,7 @@ time. Entries above stay in the queue. Main is left alone for now.
   chat: the cost rules in one paragraph, no parenthetical asides, "points"
   throughout (was "ranks" once), examples without the "2 x 2" sums. No
   rules change. Commit "Prose pass: Spending Experience".
+- **`### Learning Techniques`** (rulebook) — rewritten and approved in
+  chat: one rule a sentence (the Encounter sentence had three joined by
+  commas), "you may learn" for "are able to be learned". No rules change.
+  Commit "Prose pass: Learning Techniques".

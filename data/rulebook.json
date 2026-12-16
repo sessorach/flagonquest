@@ -25,7 +25,7 @@
     "level": 3,
     "title": "Learning Techniques",
     "supplement": "Base Game",
-    "body": "You can only learn a Technique once, unless it is an Encounter or Duplicate Technique.\n\nEncounter Techniques can only be used once per encounter, you can learn them as many times as you want, and you effectively have as many uses of that Technique as the number of times you know it, expending each independently.\n\nDuplicate Techniques are able to be learned multiple times. Unless otherwise stated, each copy applies its effects again, although many of these will instead include a special note that describes what benefits you get from each extra time you learn it."
+    "body": "You may learn each Technique only once, unless it’s an Encounter or Duplicate Technique.\n\nYou may learn an Encounter Technique any number of times. Each copy gives you one use per encounter, and you expend each copy separately.\n\nYou may also learn a Duplicate Technique more than once. Unless it says otherwise, each copy applies its effects again. Many of them say instead what each extra copy gives you."
   },
   {
     "id": "building-a-character",

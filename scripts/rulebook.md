@@ -29,11 +29,11 @@ Example: Beornhard wants to learn Warmage’s Reserves to keep his favorite spel
 
 ### Learning Techniques
 
-You can only learn a Technique once, unless it is an Encounter or Duplicate Technique.
+You may learn each Technique only once, unless it’s an Encounter or Duplicate Technique.
 
-Encounter Techniques can only be used once per encounter, you can learn them as many times as you want, and you effectively have as many uses of that Technique as the number of times you know it, expending each independently.
+You may learn an Encounter Technique any number of times. Each copy gives you one use per encounter, and you expend each copy separately.
 
-Duplicate Techniques are able to be learned multiple times. Unless otherwise stated, each copy applies its effects again, although many of these will instead include a special note that describes what benefits you get from each extra time you learn it.
+You may also learn a Duplicate Technique more than once. Unless it says otherwise, each copy applies its effects again. Many of them say instead what each extra copy gives you.
 
 ## Building a Character
 
