@@ -13,6 +13,14 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-16 — A tighter rulebook
+
+Went through every rulebook and glossary section written in AI sessions and tightened the wording, fixing the rules mistakes that turned up along the way.
+
+- Plainer sentences throughout, with fewer dashes, semicolons and lines that sell a rule instead of stating it.
+- Examples that didn't fit the rules or the characters were fixed, like an alchemist swinging a spear and a Level 5 item made with Craft 4.
+- Characters can now take any two backgrounds, two General ones included, and the quick-creation guide spends all 75 XP again at 2 XP a Technique Level.
+
 ### 2026-12-05 — Common Effects become switches
 
 Crippled, Vulnerable, Hasted and Wounded now work by Good and Bad Luck instead of minus numbers, and the simulator measured what every effect is worth.
