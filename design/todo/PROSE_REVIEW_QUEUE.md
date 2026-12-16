@@ -357,3 +357,7 @@ time. Entries above stay in the queue. Main is left alone for now.
   of Techniques instead of 6, so the guide still spends all 75 XP
   (Skills 29 + Stats 28 + 18); "ranks" made "points". Approved in chat.
   Commit "Quick creation: Techniques at 2 XP a Level, 9 Levels to spend".
+- **`# The Basics`** (rulebook) — the two paragraphs Claude wrote (what a
+  TTRPG is; Stats and Skills) rewritten and approved in chat; the rest of
+  the section is from the designer's original rules doc and was left
+  alone. Commit "Prose pass: The Basics".

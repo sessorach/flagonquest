@@ -98,9 +98,9 @@ Yes! Just follow this handy guide:
 
 This is how the core of the system works.
 
-A tabletop roleplaying game (TTRPG) is a story a group tells together out loud, with each player controlling a character while one player, the GM, runs the world and everyone else in it. The rules exist for the moments where what happens next isn’t obvious - they’re how you find out.
+A tabletop roleplaying game (TTRPG) is a story a group tells together out loud. Each player controls a character, and one player, the GM, runs the world and everyone else in it. When what happens next isn’t obvious, you use the rules to find out.
 
-Characters are built around five Stats and the Skills tied to them. Stats are broad natural traits, and Skills are specific trained abilities. A Skill’s points combine with its Stat’s points to make that Skill’s Skill Total, the number used for almost every check you make. The “Your Character” section, later in this book, covers Stats and Skills in full detail - this is just enough to make sense of the checks below.
+Each character has five Stats, with five Skills under each. Stats are broad natural traits, and Skills are specific trained abilities. A Skill’s points plus its Stat’s points make that Skill’s Skill Total, the number you use for almost every check. You’ll find the full rules for Stats and Skills under “Your Character”, later in this book.
 
 You use a deck of cards, a standard 52-card deck of playing cards split evenly across 4 suits: Hearts, Clubs, Diamonds, and Spades. How the deck is used to make a flip is covered in detail below.
 
