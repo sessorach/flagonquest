@@ -6,7 +6,7 @@ Take the top card of your deck, put it into your hand.
 
 #### Play
 
-Discard a card from your hand onto a flip you’re aware of, after its cards are flipped but before the result is decided. Either it replaces one of the flipped cards, adding its suit to the pool as well, or it just adds its suit to the pool. Specific to the default use of cards from hand.
+Discard a card from your hand onto a flip you’re aware of, after its cards are flipped but before the result is decided. Either it replaces one of the flipped cards, adding its suit to the pool as well, or it only adds its suit to the pool. This is the usual way to use a card from your hand.
 
 #### Sift (X cards)
 
@@ -34,7 +34,7 @@ A Technique, attack, or other ability that is Negated is still expended as norma
 
 #### Opportunity Attack
 
-When something lets you make an Opportunity Attack against a creature, you may make a weapon attack against it, or use a Technique that makes a weapon attack against only that creature. Either way, its AP cost can’t be more than 2 - any extra AP another effect lets you spend on top of that cost doesn’t count toward it.
+When something lets you make an Opportunity Attack against a creature, you may make a weapon attack against it, or use a Technique that makes a weapon attack against only that creature. Either way, its AP cost can’t be more than 2. Extra AP another effect lets you spend on top of that cost doesn’t count toward the limit.
 
 #### Outflank
 
@@ -46,15 +46,15 @@ When you are pushed you are forcibly moved a certain distance, although this doe
 
 #### Range
 
-If something increases an effect’s Range by X, you may choose any point within X meters to be your location for the purposes of determining area of effects and targets; you must still be able to see or otherwise target the new location. For most (non-area) effects, this simply lets you target creatures that are X meters farther away than usual. This includes effects that target something adjacent to you - they can target something adjacent to your chosen point instead, up to X meters farther away than usual.
+If something increases an effect’s Range by X, you may choose any point within X meters to count as your location for working out the effect’s area and targets. You must still be able to see or otherwise target that point. For an effect without an area, this lets you target creatures X meters farther away than usual. That includes effects that target something adjacent to you, which can target something adjacent to your chosen point instead.
 
-If something decreases an effect’s Range by X, it reduces the distance the effect could target something by X meters, to a minimum of 1 meter / close range.
+If something decreases an effect’s Range by X, it reduces the distance the effect can reach by X meters, to a minimum of 1 meter, or close range.
 
 If the same effect has its Range both increased and decreased, 1 meter of each effect cancels out until only one remains.
 
 #### Repeat
 
-When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well - extra damage, stacks of an effect, anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
+When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well, such as extra damage, stacks of an effect, and anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
 
 #### Shift
 
@@ -104,7 +104,7 @@ Encounter abilities are expended when you use them, and you regain their use whe
 
 #### [Fleeting]
 
-At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal — it starts losing stacks normally from your next turn.
+At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal. It starts losing stacks from your next turn.
 
 #### [Food]
 
@@ -132,11 +132,11 @@ Anyone can try to treat a Poison. Spend ten minutes and use up a Medicinal Suppl
 
 #### [Potion]
 
-A Potion can be consumed to provide the imbiber with an effect. It takes 1 AP to use a Potion, and it must be in your hand to use. Instead of drinking it yourself, you may feed it to a willing or Downed creature adjacent to you - it gets the Potion’s effect instead of you.
+A Potion can be consumed to provide the imbiber with an effect. It takes 1 AP to use a Potion, and it must be in your hand to use. Instead of drinking it yourself, you may feed it to a willing or Downed creature adjacent to you, and it gets the Potion’s effect.
 
 #### [Mutagen]
 
-A Mutagen is a Potion that only a creature who knows Mutagenesis can make, and only the creature who made it can drink. Its effects last for 1 hour, and you can only be under one Mutagen at a time - drinking another ends the first.
+A Mutagen is a Potion that only a creature who knows Mutagenesis can make, and only the creature who made it can drink. Its effects last for 1 hour. You can only be under one Mutagen at a time, and drinking another ends the first.
 
 #### [Duplicate]
 
@@ -176,8 +176,6 @@ While you have any stacks of this, you have Bad Luck on attacks.
 
 While you have any stacks of this, you have Bad Luck on any actions targeting the creature who Frightened you.
 
-In a social encounter, this includes the checks one side makes to add Pressure to the other, so you have Bad Luck on them when they target the creature who Frightened you.
-
 If you are Frightened of a creature who has also Taunted you, remove those stacks of Taunted.
 
 #### Harried [Fleeting]
@@ -196,7 +194,7 @@ At any time if you have stacks of both Necrotic and Protected, remove 1 stack of
 
 #### Protected [Fleeting]
 
-If you would lose Health to something other than a cost, remove up to that many stacks of Protected instead.
+If you would lose Health to something other than a cost, remove a stack of Protected for each point you would lose instead, as many as you have, and lose only the rest.
 
 #### Slowed [Fleeting]
 
@@ -205,8 +203,6 @@ For each stack of this, you suffer a -1 penalty to Speed, which can reduce it to
 #### Taunted [Fleeting]
 
 While you have any stacks of this, you have Bad Luck on any non-friendly actions which do not target the creature who Taunted you.
-
-In a social encounter, this includes the checks one side makes to add Pressure to the other, so you have Bad Luck on them unless they target the creature who Taunted you.
 
 If you are already Taunted by another creature, remove those stacks of Taunted. If you are already Frightened of the creature who Taunted you, remove those stacks of Frightened.
 
@@ -218,13 +214,13 @@ While you have any stacks of this, attacks against your Vital, Mental, and Vigil
 
 #### (Fire/Frost/Brilliant/Shadow) Ward [Fleeting]
 
-While you have any stacks of this, you have +2 Resist against the specified type of damage. If you would lose Health to that damage type from something other than a cost, remove up to that many stacks instead.
+While you have any stacks of this, you have +2 Resist against the specified type of damage. If you would lose Health to that type of damage from something other than a cost, remove a stack for each point you would lose instead, as many as you have, and lose only the rest.
 
 #### (Fire/Frost/Brilliant/Shadow) Weakness [Fleeting]
 
 While you have any stacks of this, you have -2 Resist against the specified type of damage.
 
-At any time if you have stacks of both Weakness and Ward of the same type, remove 1 stack of each until one effect is gone.
+Whenever you have stacks of both Weakness and Ward of the same type, remove 1 stack of each until one of them is gone.
 
 # Type Tags
 
@@ -275,7 +271,7 @@ Bad Luck works the same as Good Luck, except once all cards are flipped you must
 
 #### Wounded
 
-While you are missing all of your Shallow Health, you are Wounded — you suffer Bad Luck to all flips, and attacks against you have Good Luck.
+While you are missing all of your Shallow Health, you are Wounded. You have Bad Luck on all flips, and attacks against you have Good Luck.
 
 #### Downed
 
@@ -291,7 +287,7 @@ Short for Action Points — the time and effort you have to take actions on your
 
 #### Interrupt
 
-Some abilities let you act on other turns, interrupting their actions with your own. These are listed as Interrupts, and will list a triggering action — when that action is declared, but before any of its effects happen, you may use the Interrupt ability, which resolves before the triggering action. Each triggering action gives you one chance to use a given Interrupt.
+Some abilities let you act on other turns, interrupting their actions with your own. These are listed as Interrupts, with a triggering action. When that action is declared, before any of its effects happen, you may use the Interrupt, and it resolves before the triggering action. Each triggering action gives you one chance to use a given Interrupt.
 
 #### Gambling
 

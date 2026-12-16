@@ -423,3 +423,13 @@ time. Entries above stay in the queue. Main is left alone for now.
   3 needs Craft 8, she has 4). Now Carrick enhances her throwing knife
   with Shadowdraw (Level 1, Craft 4), final wording the designer's.
   Commit "Prose pass: Creating Items examples".
+- **Bulk pass, Claude's own text** (designer, 2026-12-16: rewrite
+  anything Claude wrote without their input). Glossary: Play, Opportunity
+  Attack, Range, Repeat, [Fleeting], [Potion], [Mutagen], Protected,
+  Ward, Weakness, Wounded, Interrupt; the social-encounter paragraphs in
+  Frightened and Taunted removed (they described sides adding Pressure to
+  each other, gone since the social rework). Rulebook: Moving (and its
+  examples' numbers: Hilde's Athletics 8 both times, and Felix's
+  impossible Athletics 12 replaced by a Slowed Hilde), Wounded, the Food
+  harvest line, the one-use-per-trigger Interrupt sentence. Commit "Prose
+  pass: bulk rewrite of Claude-only glossary and rulebook text".

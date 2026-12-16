@@ -407,7 +407,7 @@ When an attack or other effect deals damage to you, you reduce that damage by an
 
 You have two types of Health - Shallow Health and Deep Health. Whenever you lose Health, you lose Shallow first and then subtract from your Deep Health. Whenever you heal Health, for each Health restored you may choose which type to recover, unless the effect specifies one type.
 
-While you are missing all of your Shallow Health, you are Wounded - you suffer Bad Luck to all flips, and attacks against you have Good Luck.
+While you are missing all of your Shallow Health, you are Wounded. You have Bad Luck on all flips, and attacks against you have Good Luck.
 
 When you run out of Deep Health then you have become Downed. While Downed, you cannot take any actions or do anything. You cannot lose any further Health and are not at risk of dying immediately, but this may change depending on the circumstances. While Downed, if a character would heal Shallow Health, the first point of that healing may instead restore one Deep Health.
 
@@ -493,7 +493,7 @@ During your turn, you get a certain amount of time and effort to take actions, r
 
 Most normal actions that involve a bit of effort, like making an attack, take 2 AP to do. Quick actions that only take a little effort, like dashing a quick distance or drawing a weapon, only take 1 AP.
 
-Some abilities let you act on other turns, and interrupt their actions with your own. These are listed as Interrupts, and will list a triggering action - when such an action is declared, but before any if its effects happen, you may use the Interrupt ability. The entirety of the ability is then resolved before the triggering action, which may alter the outcome of the triggering action. Each triggering action gives you one chance to use a given Interrupt - you can’t use the same Interrupt more than once in response to it.
+Some abilities let you act on other turns, and interrupt their actions with your own. These are listed as Interrupts, and will list a triggering action - when such an action is declared, but before any if its effects happen, you may use the Interrupt ability. The entirety of the ability is then resolved before the triggering action, which may alter the outcome of the triggering action. Each triggering action gives you one chance to use a given Interrupt, so you can’t use the same one twice in response to it.
 
 As a shorthand, some effects are usable “at any time” - this may be treated as an Interrupt with no condition on its use, so it isn’t limited to once per trigger.
 
@@ -507,23 +507,23 @@ Example: Enith is being attacked by a wolf, and needs to defend herself. Her Sou
 
 A move action takes 1 AP to make, representing a small but notable movement. In combat or other fast-paced encounters, this moves you up to your Speed in meters. You can always end a move action early.
 
-A standing character occupies two vertical spaces, roughly their own height, and can reach into whatever’s in the space right next to their head without any special effort — pulling a lever, grabbing something off a shelf, or catching a hold to start a climb. Actually climbing up to stand somewhere, even somewhere already within reach, still takes movement.
+A standing character occupies two vertical spaces, roughly their own height, and can reach into whatever’s in the space right next to their head without any special effort, like pulling a lever, grabbing something off a shelf, or catching a hold to start a climb. Climbing up to stand somewhere still takes movement, even somewhere already within reach.
 
 Climbing, jumping, and swimming all draw from the same budget: half your Athletics Skill Total. This is the most you can spend on climbing, jumping, or swimming in a single move action. Moving one space horizontally, such as swimming or jumping across a gap, costs 1 from that budget. Moving one space vertically, such as climbing or jumping upward, costs 2. A jump that combines both directions, like leaping up and across a gap, spends from the same budget for every space it covers, horizontal and vertical alike.
 
-This budget only applies against spaces that would otherwise be uncrossable, not your whole move - the rest of your movement still comes out of your Speed as normal. A climb, jump, or swim can’t cover more ground in a single move action than your Speed allows, the same as any other movement - if the distance you need is more than that, the budget alone won’t get you there in one action.
+The budget only pays for spaces you couldn’t otherwise cross, and the rest of your movement comes out of your Speed as normal. A climb, jump, or swim can’t cover more ground in one move action than your Speed allows, the same as any other movement, however much budget you have left.
 
 In cases where a surface is not easy to move across, an Acrobatics or Athletics check may be required to avoid wasting the movement.
 
 If you fall from a height, reduce the distance by either your Essence or half your Acrobatics Skill Total, then lose Health equal to the rest.
 
-Example: Hilde wants to run across a wooden floor then jump across a hole that’s been broken into it. She needs to get 5 spaces over to go where she wants, and the hole is 3 spaces wide. Her Speed is 5, and her Athletics Skill Total is 7, giving her a budget of 3. Since the hole only costs 3 from that budget, and her Speed of 5 covers the whole distance, she crosses it in a single move action.
+Example: Hilde wants to run across a wooden floor then jump across a hole that’s been broken into it. She needs to get 5 spaces over to go where she wants, and the hole is 3 spaces wide. Her Speed is 5, and her Athletics Skill Total is 8, giving her a budget of 4. The hole costs 3 from that budget, and her Speed of 5 covers the whole distance, so she crosses it in a single move action.
 
-Example: Hilde needs to climb up the side of a building to chase a bandit. The building is short, just 2 spaces tall. Her Athletics Skill Total is 8, giving her a budget of 4 - plenty, since each space costs 2. She scrambles up and over the edge in a single move action, and continues the chase across the rooftops.
+Example: Hilde needs to climb up the side of a building to chase a bandit. The building is short, just 2 spaces tall. Her Athletics Skill Total of 8 gives her a budget of 4, enough for 2 spaces at 2 each. She scrambles up and over the edge in a single move action, and continues the chase across the rooftops.
 
 Example: Hilde is running after the bandit across city rooftops, but he throws a bottle of grease behind him. The GM says she needs to make an Acrobatics check to avoid slipping if she wants to jump across buildings after him. Hilde could easily make the jump with her Athletics, but unfortunately has bad Acrobatics and fails the skill flip for it. Instead of easily jumping across, she tumbles over the side and the bandit runs away. Better luck next time!
 
-Example: Felix needs to leap across a wide chasm, six spaces across. His Athletics Skill Total is 12, giving him a budget of 6 - just enough - but his Speed is only 3, so a single move action can’t cover that much ground, no matter how much budget he has to spare. He’ll need to find another way across - a narrower crossing point, a rope, going around - rather than trying to clear it in one leap.
+Example: Hilde needs to leap a chasm four spaces across, but she’s been Slowed twice, so her Speed is down to 3. Her Athletics budget of 4 would pay for the jump, but a single move action can’t cover more ground than her Speed. She’ll need another way across, like a narrower spot, a rope, or going around.
 
 ### Making an Attack
 
@@ -725,7 +725,7 @@ A material has a Level as well as one or more Types, which represent its makeup 
 - Leather: Fur, hide, skin, and similar materials harvested from creatures.
 - Metal: Iron, steel, copper, etc. Can include some kinds of stone, if they can be properly worked into a new form.
 - Wood: Maple, oak, cedar, pine, and other material harvested from trees and similar plants.
-- Food: Meat, fruit, grains, and similar raw foods. Food materials spoil one week after being gathered, and cannot be used. A rodent, fish, bird, or fistful of insects is good for a single Food; a person-sized kill yields about five, and a larger beast - a boar, elk, or bear, say - can yield ten or more, scaling up further for anything truly massive.
+- Food: Meat, fruit, grains, and similar raw foods. Food materials spoil one week after being gathered, and cannot be used. A rodent, fish, bird, or fistful of insects is good for a single Food; a person-sized kill yields about five, and a larger beast like a boar, elk, or bear can yield ten or more, with more still from anything truly massive.
 - Medicinal: Herbs, venom, fungus, and other natural materials harvested from plants and animals. Used in medicines, poisons, and everything in between.
 - Precious: Gold, silver, silk, and any other material primarily known for being valuable. Precious materials can usually be sold for full value to merchants and others.
 - Brilliant: Material aligned in a spiritually positive way.
