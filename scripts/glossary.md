@@ -72,9 +72,9 @@ A Summoned creature may only make a normal attack once during its turn.
 
 #### Teleport
 
-When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to - not the ground under it, just the space itself - but you don’t need a clear path there. If that space is in the air, you fall from it as normal.
+When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to, though not the ground under it, and you don’t need a clear path there. If that space is in the air, you fall from it as normal.
 
-Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place - a grapple, a Snare - is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
+Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place, like a grapple or a Snare, is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
 
 #### Vigor
 
@@ -124,11 +124,11 @@ To use a weapon or other item as an Implement, you must be holding or wearing it
 
 A Poison has to get into a creature’s body to work. A creature is exposed to it when a poisoned weapon or piece of ammunition makes it lose Health, when it eats or drinks it, or when something else says so. The Poison then makes an attack against the creature’s Vital Defense, with an Accuracy of 3 + its Level. If it hits, the creature suffers the Poison’s effects. A creature already suffering a Poison’s effects can’t be exposed to that Poison again.
 
-Preparing a weapon or piece of ammunition with a Poison takes a minute. It holds until the end of the first fight it’s used in, or until you get a full night’s rest. A weapon can only hold one Poison at a time.
+Preparing a weapon or piece of ammunition with a Poison takes a minute. It holds until the end of the first fight it’s used in, or until you get a full night’s rest. You can only prepare a weapon with one Poison at a time.
 
 A Poison’s effects also carry the Poison tag, and instead of decaying normally 1 stack of each comes off every hour. Only an effect that specifically removes poison stacks can take them off.
 
-Anyone can try to treat a Poison. Spend ten minutes and use up a Medicinal Supply to make a Medicine check against 8 + twice the Poison’s Level. On a success, remove 1 of its poison stacks from the creature, plus 1 more for each extra success.
+Anyone can try to treat a Poison. Spend ten minutes and use up a Medicinal Supply to make a Medicine check against 8 + twice the Poison’s Level. On a success, remove 1 of its poison stacks from the creature, plus 1 more for each Extra Success.
 
 #### [Potion]
 
@@ -152,7 +152,7 @@ Others cannot tell when this ability is being used, discern its effects, or take
 
 #### [Trap]
 
-A Trap is rigged to catch someone flat-footed - a creature that sees it coming can usually get out of the way, so a Trap’s attacks are against Vigilant Defense. A Trap triggers when a creature disturbs it. Unless the Trap says otherwise:
+A Trap is rigged to catch someone flat-footed. A creature that sees it coming can usually get out of the way, so a Trap’s attacks are made against the target’s Vigilant Defense. A Trap triggers when a creature disturbs it. Unless the Trap says otherwise:
 
 - Spotting: the difficulty of the Awareness check to notice a Trap is 8 + the Stealth Skill Total of whoever set it.
 - Attacking: if the Trap makes an attack, its Accuracy is 3 + its Level, against the target’s Vigilant Defense.
@@ -299,7 +299,7 @@ A bonus success gained from Gambling or other sources, on top of the 1 success a
 
 #### Pressure
 
-Circumstances piling up against the party during a social encounter. The party has Bad Luck on every check in the encounter, Support checks included, once for each point of Pressure. Some effects let a character ignore Pressure (the Bad Luck doesn’t apply, but the Pressure is still there) or remove it (it’s cleared away); removing is rarer and stronger. If it climbs high enough, the GM may end the encounter in failure.
+Circumstances piling up against the party during a social encounter. For each point of Pressure, the party has Bad Luck on every check in the encounter, Support checks included. Some effects let a character ignore Pressure, so the Bad Luck doesn’t apply to them but the Pressure stays. If Pressure climbs high enough, the GM may end the encounter in failure.
 
 #### Bingus
 

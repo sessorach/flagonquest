@@ -433,3 +433,11 @@ time. Entries above stay in the queue. Main is left alone for now.
   impossible Athletics 12 replaced by a Slowed Hilde), Wounded, the Food
   harvest line, the one-use-per-trigger Interrupt sentence. Commit "Prose
   pass: bulk rewrite of Claude-only glossary and rulebook text".
+- **`#### [Poison]`, `#### Pressure`, `#### [Trap]`, `#### Teleport`**
+  (glossary) — the entries the designer had shaped, reviewed together and
+  approved with their edits: the Trap's attacks "are made against the
+  target's Vigilant Defense", and Pressure drops the remove-versus-ignore
+  sentence ("the Rulebook I try to write for... what a player needs to
+  understand to play the game"). Commit "Prose pass: Poison, Pressure,
+  Trap, Teleport". This finishes the queue's pass; every entry above
+  stays for the designer's own read-through.
