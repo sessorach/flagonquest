@@ -351,3 +351,9 @@ time. Entries above stay in the queue. Main is left alone for now.
   site computes it), every bullet a full sentence, no "five (5)". Still
   open: the rulebook says Rest Health, the sheet says Resting Health.
   Commit "Prose pass: Calculated Statistics".
+- **`### Quick Creation References`** and both quick-creation guides
+  (rulebook) — mostly the designer's own text, so wording kept; updated
+  for 2 XP a Technique Level (the table said 3/6/9/12/15) and 9 Levels
+  of Techniques instead of 6, so the guide still spends all 75 XP
+  (Skills 29 + Stats 28 + 18); "ranks" made "points". Approved in chat.
+  Commit "Quick creation: Techniques at 2 XP a Level, 9 Levels to spend".

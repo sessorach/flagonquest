@@ -61,9 +61,9 @@ These numbers come from your Stats and Skills. Whenever one leaves you with a fr
 
 ### Quick Creation References
 
-Each point separately — **Skill**: 1/2/3/4/5 (rank 1-5); **Stat**: 2/4/6/8/10; **Technique**: 3/6/9/12/15 (× Level).
+Each point separately — **Skill**: 1/2/3/4/5 (1st-5th point); **Stat**: 2/4/6/8/10; **Technique**: 2 per Level.
 
-Total cost, from 0 — **Skill**: 1/3/6/10/15 (to reach rank 1-5); **Stat**: 2/6/12/20/30 (to reach rank 1-5).
+Total cost, from 0 — **Skill**: 1/3/6/10/15 (to reach 1-5 points); **Stat**: 2/6/12/20/30 (to reach 1-5 points).
 
 ### “Okay, is there a quick way to make a character for now?”
 
@@ -72,22 +72,22 @@ Yes! Just follow this handy guide:
 - Take a minute to think about your character idea, if you haven’t already. What kind of cool abilities would be fun for them to use? What kind of equipment and tools?
 - Skim through the Adventuring Gear and Techniques sections, noting what Stats and Skills those use, both for how effective they are and for any prerequisites to use them in the first place.
 - **Skills**: Time to pick out the Skills that your character will rely on
-  - Choose 2 Skills to have 3 ranks each; these should be your character’s primary focus
-  - Choose 5 Skills to have 2 ranks each; other useful things you want to be able to do, perhaps including Skills that determine your various Defenses
-  - Choose 2 Skills to have 1 rank each; anything you may have considered before, but didn’t make the cut yet
+  - Choose 2 Skills to have 3 points each; these should be your character’s primary focus
+  - Choose 5 Skills to have 2 points each; other useful things you want to be able to do, perhaps including Skills that determine your various Defenses
+  - Choose 2 Skills to have 1 point each; anything you may have considered before, but didn’t make the cut yet
 - **Stats**: Choose how to arrange your Stats
-  - Choose 1 Stat to have 3 ranks; this is pretty important, pick one that boosts your damage, most of your Skills, or otherwise ties into your Favorite Thing to Do
-  - Choose 2 Stats to have 2 ranks each; pick ones to round out your character, peek back at Calculated Statistics for ideas
-  - Put 1 rank in each of the last 2 Stats; on the plus side, they’re easy to buy up higher with Experience in the future
-- **Techniques**: choose 6 total Levels’ worth of Techniques, making sure that you meet the prerequisites for them.
+  - Choose 1 Stat to have 3 points; this is pretty important, pick one that boosts your damage, most of your Skills, or otherwise ties into your Favorite Thing to Do
+  - Choose 2 Stats to have 2 points each; pick ones to round out your character, peek back at Calculated Statistics for ideas
+  - Put 1 point in each of the last 2 Stats; on the plus side, they’re easy to buy up higher with Experience in the future
+- **Techniques**: choose 9 total Levels’ worth of Techniques, making sure that you meet the prerequisites for them.
 - **Equipment**: You get a Camping Kit, a coil of Rope, and a Firestarter to cover the basics, and then 20 Gold to buy what you want. A bag of some kind is important - a Knapsack if you’re not very strong - plus some weapons, armor, and anything else that looks fun.
 - Verify that everything looks good, you can use all of your Techniques and equipment, and that you didn’t accidentally leave a Defense lower than you meant to.
 
 ### “Okay that was helpful, but I’m having trouble making sure I did it right…”
 
-- 2 Skills at 3 ranks each, 5 Skills at 2 ranks, 2 Skills at 1 rank
-- 1 Stat at 3 ranks, 2 Stats at 2 ranks, the last 2 Stats at 1 rank each
-- Pick 6 total Levels’ worth of Techniques; make sure you meet the prereqs
+- 2 Skills at 3 points each, 5 Skills at 2 points, 2 Skills at 1 point
+- 1 Stat at 3 points, 2 Stats at 2 points, the last 2 Stats at 1 point each
+- Pick 9 total Levels’ worth of Techniques; make sure you meet the prereqs
 - Pick the two Backgrounds that fit best and/or look the funniest; anyone can have General ones, but you have to pick ONLY Settler OR Wildfolk options to choose from, on top of that.
 - You have a Camping Kit, a coil of Rope, and a Firestarter, plus 20 Gold to buy some kind of bag, weapon and armor, and anything else you want. Keep the rest to buy drinks with.
 - Make sure you can actually use all of your stuff, and that you didn’t pick the wrong Stats or Skills for anything
