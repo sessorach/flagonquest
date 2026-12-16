@@ -469,7 +469,7 @@ Rather than listing money in specific amounts for prices and other purposes, ins
 
 # Adventuring
 
-Adventures are more or less divided up into separate encounters, which can involve all kinds of different challenges and situations - combat, exploration, and social intrigue among them. Combat runs on turns and Action Points, covered first since it’s the most detailed; Exploration and Social Challenges each have their own pacing, explained where they come up.
+Adventures are more or less divided up into separate encounters, which can involve all kinds of different challenges and situations - combat, exploration, and social intrigue among them. In Combat, everyone takes turns acting, and measures their actions with Action Points. Exploration and Social Challenges each have their own pacing, explained in their own sections.
 
 ## Encounter Basics
 

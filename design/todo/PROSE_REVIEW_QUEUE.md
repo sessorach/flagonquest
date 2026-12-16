@@ -394,3 +394,7 @@ time. Entries above stay in the queue. Main is left alone for now.
   flat -2 to flips, Speed and Defenses, unlike Wounded's Luck since the
   Common Effects pass; left for the designer. Commit "Prose pass: Food
   and Exhaustion".
+- **`# Adventuring`** (rulebook) — Claude's second sentence replaced with
+  the designer's wording ("In Combat, everyone takes turns acting, and
+  measures their actions with Action Points.") and the semicolon split.
+  Commit "Prose pass: Adventuring intro".
