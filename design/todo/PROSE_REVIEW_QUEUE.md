@@ -333,3 +333,7 @@ time. Entries above stay in the queue. Main is left alone for now.
   fights only; the suit bullet says a matching suit earns an Extra
   Success; new Good and Bad Luck bullet; Wounded and Downed spelled out.
   Commit "Prose pass: Quick Start Guide".
+- **`## Spending Experience`** (rulebook) — rewritten and approved in
+  chat: the cost rules in one paragraph, no parenthetical asides, "points"
+  throughout (was "ranks" once), examples without the "2 x 2" sums. No
+  rules change. Commit "Prose pass: Spending Experience".

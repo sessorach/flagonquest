@@ -17,21 +17,15 @@ This section comes first so it’s easy to find right away. Build a character no
 
 ## Spending Experience
 
-As you reach goals and milestones, you will gain Experience which lets you grow stronger. You can spend Experience to improve your Skills and Stats, as well as learn new Techniques.
+As you reach goals and milestones, you gain Experience, which you spend to improve your Stats and Skills and to learn new Techniques.
 
-A Skill point costs Experience equal to the new point total (you buy each point one at a time, though).
+You buy Stat and Skill points one at a time. A Skill point costs Experience equal to the new point total, and a Stat point costs twice the new total. Neither can go above 5 points. Learning a Technique costs twice its Level.
 
-A Stat point costs Experience equal to twice the new point total (same).
+Example: Beornhard decides 1 Body is too low and buys a second point, which costs 4 Experience, twice the new total.
 
-Learning a Technique costs Experience equal to twice the Level of the Technique.
+Example: Beornhard has 2 points in Academics and wants 4. The third point costs 3 Experience and the fourth costs 4, for 7 in all.
 
-Stats and Skills each cap at 5 ranks.
-
-Example: Beornhard just got some Experience, and wants to round out his stats. He decided that 1 Body is too low, so he buys a second point in that Stat. It costs 2 Experience times the new point total, so 2 x 2 = 4 Experience for that point.
-
-Example: Beornhard has two points in Academics, and wants to buy two more points with Experience. The first point he buys brings him to 3 Academics, so it costs 3 Experience. He then buys a fourth point, which costs 4 Experience, for a total of 7 Experience to go from 2 to 4 Academics.
-
-Example: Beornhard wants to learn Warmage’s Reserves, so he can keep his favorite spells coming. It’s a Level 3 Technique, so it costs 3 x 2 = 6 Experience.
+Example: Beornhard wants to learn Warmage’s Reserves to keep his favorite spells coming. It’s a Level 3 Technique, so it costs 6 Experience.
 
 ### Learning Techniques
 
