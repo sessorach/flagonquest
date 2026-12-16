@@ -431,7 +431,7 @@ After you get a full night’s rest, you go through the following Cycles in orde
 
 ## Food and Exhaustion
 
-Between fights and difficult checks, your character also needs food, water, and rest to keep going. This rarely comes up in town, where all three are easy to come by, but it matters anywhere they’re not.
+Between fights and difficult checks, your character needs food, water, and rest. In town all three are easy to come by. Away from town, they matter.
 
 If you go longer than 24 hours without getting a full night’s rest, you become exhausted. This lasts until you get a full night’s rest.
 
@@ -439,7 +439,7 @@ If you go a full day without enough food and water, you become exhausted. This l
 
 While exhausted, you suffer a -2 penalty to all flips, Speed, and Defenses. If you remain exhausted for a prolonged amount of time - subject to GM approval, and usually over a week’s time - eventually you will die.
 
-A few meals - Power Snack, Hearty Meal, and others like them - grant a bonus effect on top of the food itself. Only the first of these you eat in a day actually grants that bonus; eating a second still counts as your food for the day, but doesn’t grant its own extra effect on top.
+Some meals, like a Power Snack or a Hearty Meal, give a bonus effect as well as feeding you. You only get that bonus from the first one you eat each day. A second still counts as food for the day, without the bonus.
 
 ## Costs and Commitment
 

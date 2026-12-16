@@ -389,3 +389,8 @@ time. Entries above stay in the queue. Main is left alone for now.
 - **`## A Full Night’s Rest`** (rulebook) — the once-per-day paragraph
   rewritten and approved in chat; Draw Cycle wording matches Calculated
   Statistics. Commit "Prose pass: A Full Night's Rest".
+- **`## Food and Exhaustion`** (rulebook) — the opening and bonus-meal
+  paragraphs rewritten and approved in chat. Open: exhausted is still a
+  flat -2 to flips, Speed and Defenses, unlike Wounded's Luck since the
+  Common Effects pass; left for the designer. Commit "Prose pass: Food
+  and Exhaustion".
