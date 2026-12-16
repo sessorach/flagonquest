@@ -346,3 +346,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   "and/or" or "simply", "points" for "ranks". The designer confirmed any
   two backgrounds (two General is fine), and the Builder now allows
   that. Commit "Prose pass: Building a Character; any two backgrounds".
+- **`## Calculated Statistics`** (rulebook) — rewritten and approved in
+  chat: Cards Per Day says twice the total of Cunning and Mind (as the
+  site computes it), every bullet a full sentence, no "five (5)". Still
+  open: the rulebook says Rest Health, the sheet says Resting Health.
+  Commit "Prose pass: Calculated Statistics".

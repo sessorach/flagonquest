@@ -45,19 +45,19 @@ To make a character:
 
 ## Calculated Statistics
 
-Below are the calculations for various statistics that your character has, that are determined from your Stats and Skills. Whenever a calculation leaves you with a fraction, round down.
+These numbers come from your Stats and Skills. Whenever one leaves you with a fraction, round down.
 
-- **Health**: Each character begins with a maximum of five (5) Shallow and Deep Health (10 total).
-- **Speed**: Your Speed is equal to 1 + your Agility.
-- **Reflex**: Your Reflex is equal to your Insight Skill Total.
-- **Cards Per Day**: You draw cards after a full night’s rest equal to twice your total Cunning + Mind.
-- **Rest Health**: You heal Health after a full night’s rest equal to your Body.
-- **Parry Defense**: When you apply your Parry Defense, you pick a weapon you are wielding and then your Defense is equal to 8 + [Weapon’s relevant Skill Total] + Weapon’s Defense.
-- **Dodge Defense**: When you apply your Dodge Defense, you choose Acrobatics or Brawl and then your Defense is equal to 8 + [Acrobatics or Brawl Skill Total].
-- **Vital Defense**: Your Vital Defense is equal to 8 + your Resilience Skill Total.
-- **Mental Defense**: Your Mental Defense is equal to 8 + your Composure Skill Total.
-- **Vigilant Defense**: Your Vigilant Defense is equal to 8 + your Insight Skill Total.
-- **Resists**: Each of the five types of Resist (Physical, Fire, Frost, Brilliant, Shadow) starts equal to your Essence. Bonuses to any of them come from equipment and other effects.
+- **Health**: You start with 5 Shallow Health and 5 Deep Health.
+- **Speed**: Your Speed is 1 + your Agility.
+- **Reflex**: Your Reflex is your Insight Skill Total.
+- **Cards Per Day**: After a full night’s rest, you draw twice the total of your Cunning and Mind.
+- **Rest Health**: After a full night’s rest, you heal Health equal to your Body.
+- **Parry Defense**: Choose a weapon you’re wielding. Your Parry Defense is 8 + the Skill Total that weapon uses + the weapon’s Defense.
+- **Dodge Defense**: Your Dodge Defense is 8 + your Acrobatics or Brawl Skill Total, whichever you choose.
+- **Vital Defense**: Your Vital Defense is 8 + your Resilience Skill Total.
+- **Mental Defense**: Your Mental Defense is 8 + your Composure Skill Total.
+- **Vigilant Defense**: Your Vigilant Defense is 8 + your Insight Skill Total.
+- **Resists**: Each of the five types of Resist (Physical, Fire, Frost, Brilliant, and Shadow) starts equal to your Essence. Equipment and other effects add to them.
 
 ### Quick Creation References
 
