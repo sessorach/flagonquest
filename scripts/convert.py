@@ -1050,7 +1050,7 @@ for csv_file, (json_file, col_map) in TABLES.items():
             print()
 
     if csv_file == "items.csv":
-        known_categories = {"Equipment", "Pack/Gear", "Tool/Kit", "Food", "Grenade", "Potion", "Poison", "Masterwork", "Weapon", "Armor", "Material"}
+        known_categories = {"Equipment", "Pack/Gear", "Tool/Kit", "Food", "Grenade", "Potion", "Poison", "Masterwork", "Weapon", "Armor", "Material", "Trap"}
         known_slots = {"Head", "Neck", "Torso", "Hands", "Ring", "Held", "Belt", "Feet", "Other"}
         slotted_categories = {"Masterwork", "Weapon", "Armor"}
         item_errors = []
@@ -1104,8 +1104,9 @@ for csv_file, (json_file, col_map) in TABLES.items():
                 # level by rule — a material is baseline worth its Level in
                 # Gold — which is why every catalog material's Value Per
                 # Level is a flat 1 rather than something authored per item.
-                if category not in ("Masterwork", "Material"):
-                    item_errors.append(f"{r.get('id')} {r.get('name')!r}: has Value Per Level but Category isn't Masterwork or Material")
+                # Poisons and Traps come in Levels too (2026-11-25, -24).
+                if category not in ("Masterwork", "Material", "Poison", "Trap"):
+                    item_errors.append(f"{r.get('id')} {r.get('name')!r}: has Value Per Level but Category isn't Masterwork, Material, Poison or Trap")
                 elif len(r["levels"]) <= 1:
                     item_errors.append(f"{r.get('id')} {r.get('name')!r}: has Value Per Level but only one valid Level — give it a flat Cost instead")
                 if r.get("cost"):
