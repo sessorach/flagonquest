@@ -118,11 +118,11 @@ CHUNK = 250
 # balance_weights_notes.md's Debuff bucket). Ward's assumes a fight where
 # its damage type matters, per its own derivation.
 TABEL = {
-    "crippled": {1: 1.5, 2: 4.5, 4: 15},
-    "vulnerable": {1: 1, 2: 3, 4: 10},
-    "slowed": {1: 1.1, 2: 3.3, 4: 11},
-    "hasted": {1: 0.55, 2: 1.65, 4: 5.5},
-    "harried": {1: 1, 2: 2, 4: 4},
+    "crippled": {1: 1.3, 2: 1.85, 4: 2.95},  # 2026-12-16: first stack, then each after
+    "vulnerable": {1: 2.0, 2: 3.0, 4: 5.0},
+    "slowed": {1: 0.7, 2: 1.7, 4: 3.7},
+    "hasted": {1: 2.9, 2: 3.2, 4: 3.8},
+    "harried": {1: 1.1, 2: 1.7, 4: 2.9},
     "taunt": {1: 2.2, 2: 4.4, 4: 8.8},
     "tauntguard": {1: 2.2, 2: 4.4, 4: 8.8},
     "fright": {1: 2.2, 2: 4.4, 4: 8.8},
