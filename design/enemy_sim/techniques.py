@@ -201,13 +201,14 @@ _tech_attack("T121", "Force Missiles", lambda st, sk, atk, dmg: dict(
 
 # ---- Hexes: cast at the start of a turn (combat_sim._try_hexes) ----
 
-@technique("T111", "Reckoning")
-def _reckoning(sheet, copies, choices):
-    # T111, Level 2, 2 AP, "A creature within [Theurgy Skill Total]
-    # meters": "Make a Theurgy spell attack against the target's Mental
-    # Defense. If it hits, they are Crippled 5 + [Clubs] times."
-    sheet.hexes.append(dict(via="Reckoning", kind="crippled", amount=5, suit="Clubs", opp_def="Mental",
-                            skill="Theurgy", uses=len(copies), ranged=True, tech="Reckoning",
+@technique("T111", "Admonishment")
+def _admonishment(sheet, copies, choices):
+    # T111 (Reckoning until 2026-12-17), Level 1, 1 AP, "A creature within
+    # [Theurgy Skill Total] meters": "Make a Theurgy spell attack against
+    # the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs]
+    # times."
+    sheet.hexes.append(dict(via="Admonishment", kind="crippled", amount=5, suit="Clubs", opp_def="Mental",
+                            skill="Theurgy", uses=len(copies), ranged=True, tech="Admonishment", ap=1,
                             level=max(c["level"] for c in copies)))
 
 
@@ -652,7 +653,7 @@ def _cast_hex(pc, hx, e, pcs, allies, rnd, trace, log):
     pc.pop('_notes', None)
     if start is not None:
         cs._after_push(e, start, pcs, log, f"Pushed by {hx['via']}")
-    return cs.T.ATTACK_AP_COST
+    return hx.get('ap', cs.T.ATTACK_AP_COST)
 
 
 def _try_hexes(pc, pcs, enemies, rnd, movement_on, trace, log, ap):
@@ -676,7 +677,7 @@ def _try_hexes(pc, pcs, enemies, rnd, movement_on, trace, log, ap):
         return 0
     living = [e for e in enemies if e['health'] > 0]
     allies = [p for p in pcs if p['health'] > 0]
-    # Reckoning (T111, Hanforth's Level 2 build): Crippled 5 + [Clubs] on
+    # Admonishment (T111, Hanforth's Level 2 build): Crippled 5 + [Clubs] on
     # the biggest threat in reach that isn't Crippled yet - any enemy, not
     # just a melee one.
     # A Tormenting Curse with Corrupting, Necrotic or Barraging goes the

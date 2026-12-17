@@ -1245,3 +1245,7 @@ per the designer and a friend's idea. Not drafted yet:
 ## Overland travel and foraging review (designer, 2026-12-16)
 
 Review the travel and foraging rules (Legs of a Journey, Scout, Search, Pushing the Pace) together with the Survival-type Techniques. Pushing the Pace's "half again as much ground" is pencilled in until then.
+
+## Reckoning, a bigger Theurgy damage and debuff spell (designer, 2026-12-17)
+
+The name freed up when T111 became Admonishment (Level 1, 1 AP, Crippled 5 + [Clubs]). Keep it for a higher-Level Theurgy spell that deals real damage and lays on a debuff, the judgment-from-above one; Crippled alone can't carry a Level 3 card since the Common Effects switch.

@@ -693,7 +693,7 @@ In a fight: Health 13, Speed 4, Reflex 5; Parry 16, Dodge 15, Vital 12, Mental 1
 
 Build: `builds/hanforth_l2.json`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -703,7 +703,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -712,7 +712,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -721,7 +721,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l3.json`. XP 175. Tier 3.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
 
 Stats: Agility 3, Body 3, Cunning 3, Mind 4, Essence 3.
 Skills (points, Skill Total): Brawl 4 (7), Stealth 2 (5), Athletics 1 (4), Awareness 2 (5), Might 1 (4), Resilience 3 (6), Insight 4 (7), Survival 1 (4), Academics 2 (6), Composure 2 (6), Rapport 2 (5), Theurgy 5 (8).
@@ -731,7 +731,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
@@ -742,7 +742,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 14, Vigilant 15; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 8, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 3, heals 1 + Hearts + 4, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1341,7 +1341,7 @@ In a fight: Health 10, Speed 4, Reflex 3; Parry 15, Dodge 14, Vital 11, Mental 1
 
 Build: `builds/hanforth_l2_retribution.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1351,7 +1351,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Retribution 2, Shielding
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1360,7 +1360,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1369,7 +1369,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_river_s_might.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1379,7 +1379,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: River's Might 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1388,7 +1388,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1397,7 +1397,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_touch_of_chaos.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1407,7 +1407,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Touch of Chaos 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1416,7 +1416,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1425,7 +1425,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_triage.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1435,7 +1435,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1444,7 +1444,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 0, reach 11
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1453,7 +1453,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_guardian_angel.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1463,7 +1463,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1472,7 +1472,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 1, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1481,7 +1481,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_rejuvenate.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1491,7 +1491,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1500,7 +1500,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 1, reach 11
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1534,7 +1534,7 @@ In a fight: Health 10, Speed 3, Reflex 5; Parry 13, Dodge 12, Vital 10, Mental 1
 
 Build: `builds/hanforth_l2_quickened.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1544,7 +1544,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 2, Quickened
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 
@@ -1553,7 +1553,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1562,7 +1562,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l2_lifeline.json (a variant of hanforth_l2.json)`. XP 125. Tier 2.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported); Lifeline: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported); Lifeline: techniques.csv now says Level 3 (Lv 2 when exported).
 
 Stats: Agility 3, Body 2, Cunning 3, Mind 3, Essence 3.
 Skills (points, Skill Total): Brawl 3 (6), Stealth 2 (5), Athletics 1 (3), Awareness 2 (4), Might 1 (3), Resilience 3 (5), Insight 2 (5), Survival 1 (4), Academics 2 (5), Composure 2 (5), Rapport 1 (4), Theurgy 4 (7).
@@ -1572,7 +1572,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Lifeline (T110), Lv 3
 
 Items: Light Two-Handed Melee Weapon, Light Armor.
@@ -1580,7 +1580,7 @@ Row: Weapon 2H Light Melee; Play Style Back-liner; Battle Tactic Straggler Hunte
 
 In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 13, Vigilant 13; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 7, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 2, heals 1 + Hearts + 2, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing, Lifeline
@@ -1589,7 +1589,7 @@ In a fight: Health 10, Speed 4, Reflex 5; Parry 15, Dodge 14, Vital 13, Mental 1
 
 Build: `builds/hanforth_l3_lifeline.json (a variant of hanforth_l3.json)`. XP 175. Tier 3.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported); Lifeline: techniques.csv now says Level 3 (Lv 2 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported); Lifeline: techniques.csv now says Level 3 (Lv 2 when exported).
 
 Stats: Agility 3, Body 3, Cunning 3, Mind 4, Essence 3.
 Skills (points, Skill Total): Brawl 4 (7), Stealth 2 (5), Athletics 1 (4), Awareness 2 (5), Might 1 (4), Resilience 3 (6), Insight 4 (7), Survival 1 (4), Academics 2 (6), Composure 2 (6), Rapport 2 (5), Theurgy 5 (8).
@@ -1599,7 +1599,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
 - Dominate Mind (T068), Lv 5
 - Lifeline (T110), Lv 3
@@ -1609,7 +1609,7 @@ Row: Weapon 2H Light Melee; Play Style Back-liner; Battle Tactic Straggler Hunte
 
 In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 14, Vigilant 15; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 8, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 3, heals 1 + Hearts + 4, reach 4
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing, Lifeline
@@ -1618,7 +1618,7 @@ In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 1
 
 Build: `builds/hanforth_l3_pact.json (a variant of hanforth_l3.json)`. XP 175. Tier 3.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
 
 Stats: Agility 3, Body 3, Cunning 3, Mind 4, Essence 3.
 Skills (points, Skill Total): Brawl 4 (7), Stealth 2 (5), Athletics 1 (4), Awareness 2 (5), Might 1 (4), Resilience 3 (6), Insight 4 (7), Survival 1 (4), Academics 2 (6), Composure 2 (6), Rapport 2 (5), Theurgy 5 (8).
@@ -1628,7 +1628,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
@@ -1639,7 +1639,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 14, Vigilant 15; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 8, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 3, heals 1 + Hearts + 1, reach 12
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing
@@ -1648,7 +1648,7 @@ In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 1
 
 Build: `builds/hanforth_l3_triage.json (a variant of hanforth_l3.json)`. XP 175. Tier 3.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Reckoning: techniques.csv now says Level 3 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Placeholder's Lengthy Ley-weaving: techniques.csv now says Level 3 (Lv 2 when exported); Admonishment: techniques.csv now says Level 1 (Lv 2 when exported); Dominate Mind: techniques.csv now says Level 5 (Lv 4 when exported).
 
 Stats: Agility 3, Body 3, Cunning 3, Mind 4, Essence 3.
 Skills (points, Skill Total): Brawl 4 (7), Stealth 2 (5), Athletics 1 (4), Awareness 2 (5), Might 1 (4), Resilience 3 (6), Insight 4 (7), Survival 1 (4), Academics 2 (6), Composure 2 (6), Rapport 2 (5), Theurgy 5 (8).
@@ -1658,7 +1658,7 @@ Techniques:
 - Placeholder's Lengthy Ley-weaving (T133), Lv 3
 - Gust of Wind (T107), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
-- Reckoning (T111), Lv 3
+- Admonishment (T111), Lv 1
 - Minor Oracle (T191), Lv 1
 - Profession (T027), Lv 1
 - Spirit Blessing (T104), Lv 1: Shielding 3
@@ -1669,7 +1669,7 @@ Row: Weapon 2H Light Melee; Unmodeled Minor Oracle; Play Style Back-liner; Battl
 
 In a fight: Health 10, Speed 4, Reflex 7; Parry 16, Dodge 15, Vital 14, Mental 14, Vigilant 15; Resist 4 Physical, 3 elemental. Attacks with 2H Light Melee: Brawl 8, 7 Physical damage vs Parry/Dodge, reach 1. Play Style Back-liner, Battle Tactic Straggler Hunter.
 
-- Reckoning x1 (crippled 5 + Clubs)
+- Admonishment x1 (crippled 5 + Clubs)
 - Healing Magic: discards 3, heals 1 + Hearts + 2, reach 12
 - Passives: Placeholder's Lengthy Ley-weaving
 - Encounter Techniques: Gust of Wind, Spirit Blessing

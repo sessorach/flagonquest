@@ -5144,19 +5144,19 @@
   },
   {
     "id": "T111",
-    "name": "Reckoning",
-    "level_min": 3,
-    "level_max": 3,
+    "name": "Admonishment",
+    "level_min": 1,
+    "level_max": 1,
     "tags": "Theurgy Spell, Encounter",
     "description": null,
     "condition": null,
-    "action": "2 AP",
+    "action": "1 AP",
     "cost": null,
     "target": "A creature within [Theurgy Skill Total] meters",
     "effects": "Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.",
     "builder_notes": null,
     "special": null,
-    "prereqs": "Theurgy 3",
+    "prereqs": "Theurgy 1",
     "relevant_skills": "Theurgy",
     "use_cards": null,
     "healing": null,
@@ -5176,7 +5176,7 @@
           "Theurgy"
         ],
         "threshold": {
-          "base": 3
+          "base": 1
         }
       }
     ],
