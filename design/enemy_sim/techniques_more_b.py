@@ -688,7 +688,7 @@ _strike("T165", "Great Old Oak School - Old Growth Digs Deep", lambda st, sk, at
 # [Diamonds] stacks each of Vulnerable and Necrotic"; T162 (Level 4, the
 # same reach) "Vital Defense. If it hits, the target gains 2 + [Clubs]
 # stacks of Bleeding, then it deals 2 + [Mind] Shadow damage plus 1 per
-# stack of Bleeding the target has"; T167 (Level 2, the same reach)
+# stack of Bleeding the target has"; T167 (Level 1 and 1 AP since 2026-12-18, the same reach)
 # "Mental Defense. If it hits, the target is Crippled 3 + [Clubs] times
 # and Frightened of you 2 + [Hearts] times." Ley-weaving's +3 meters isn't
 # added to the reach (a profile doesn't see the passives).
@@ -709,7 +709,7 @@ _strike("T161", "Demon School - Bell Tolls a Dirge", lambda st, sk, atk, dmg: _d
 _strike("T162", "Demon School - Fawn Left to the Wolves", lambda st, sk, atk, dmg: _discipline(
     st, sk, "Vital", 2 + int(st["Mind"])), unarmed=False)
 _strike("T167", "Shugen School - Gaze of Pale Moonlight", lambda st, sk, atk, dmg: _discipline(
-    st, sk, "Mental", 0, dmg_type="Brilliant", effect=("crippled", 3, "Clubs")), unarmed=False)
+    st, sk, "Mental", 0, dmg_type="Brilliant", effect=("crippled", 3, "Clubs"), ap=1), unarmed=False)
 
 
 def _via(c, name):
