@@ -139,8 +139,7 @@ Agility and Cunning up, and Body, Mind and Essence up to 2.
 - Techniques: Hand of Chaos (L2); Perfect Strike (L2); One Eye Behind You (L2); Battle Maneuver (L2: Calculated, Wing Clip 3) **new**; Shadow's Path (L2) **new**
 - In a fight: Health 10, Parry 13, Dodge 15, Vital 12, Mental 12, Vigilant 14, Speed 5, Reflex 6; Light Bow attack 9 for 6 Physical, range 19
 
-Level 3: Suppressing Fire (Style: every bow shot Cripples the target, hit or
-miss), and a second Maneuver with Ricochet Shot (an extra target next to the
+Level 3: Suppressing Fire (Style: every bow hit Cripples the target), and a second Maneuver with Ricochet Shot (an extra target next to the
 first). She'd switch from Hand of Chaos to Suppressing Fire, so the sim plays
 that one. Body and Essence to 3, Survival 3 for tracking and a rank of
 Streetwise; Blinkstep was cut for Resilience and Composure (it fired 0.3

@@ -394,9 +394,9 @@ def _intimidating(pc, c):
 
 @hooks.on('attack_resolved', "Suppressing Fire", order=40)
 def _suppressing_fire(pc, c):
-    # T205: "When you make a ranged weapon attack, the target is Crippled
-    # once, whether it hits or not."
-    if _is_ranged_weapon(pc, c.substitute) and c.target['health'] > 0:
+    # T205: "When one of your ranged weapon attacks hits, the target is
+    # Crippled once."
+    if c.hit and _is_ranged_weapon(pc, c.substitute) and c.target['health'] > 0:
         tq.cs._gain(c.target, 'crippled', 1)
         c.notes.append("Crippled +1 (Suppressing Fire)")
 

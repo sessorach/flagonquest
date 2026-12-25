@@ -320,7 +320,7 @@ A Style tagged with several archetypes counts for each.
 | Guardian | 9 | 1 (Crashing Wave Approach) | Earthen Mantle cut 2026-11-23 |
 | Duelist | 8 | 2 (Storm of Blades, Exploit the Opening) | done for this pass |
 | Rogue | 4 | 2 (Disciple, Doubleshot) | — |
-| Archer | 4 | 2 (Suppressing Fire, Doubleshot) | done for this pass |
+| Archer | 5 | 1 (Doubleshot) | Suppressing Fire went to Level 2 on 2026-12-25 |
 | Barbarian | 3 | 2 (Adrenaline High, Warpath) | — |
 | Sorcerer | 4 | 2 (Pack Leader, Twin Spell) | done for this pass |
 | Theurgist | 3 | 2 (Warding Circle, Wellspring) | done for this pass |

@@ -1874,7 +1874,7 @@ In a fight: Health 10, Speed 5, Reflex 6; Parry 13, Dodge 15, Vital 12, Mental 1
 
 Build: `builds/proposed/sable_l3.json`. XP 175. Tier 3.
 
-Needs a rebuild in the Builder (the sim plays it by the current CSVs): Hand of Chaos: techniques.csv now says Level 3 (Lv 2 when exported); Perfect Strike: techniques.csv now says Level 3 (Lv 2 when exported); One Eye Behind You: techniques.csv now says Level 3 (Lv 2 when exported); Shadow's Path: techniques.csv now says Level 3 (Lv 2 when exported); Suppressing Fire: techniques.csv now says Level 4 (Lv 3 when exported).
+Needs a rebuild in the Builder (the sim plays it by the current CSVs): Hand of Chaos: techniques.csv now says Level 3 (Lv 2 when exported); Perfect Strike: techniques.csv now says Level 3 (Lv 2 when exported); One Eye Behind You: techniques.csv now says Level 3 (Lv 2 when exported); Shadow's Path: techniques.csv now says Level 3 (Lv 2 when exported); Suppressing Fire: techniques.csv now says Level 2 (Lv 3 when exported).
 
 Stats: Agility 4, Body 3, Cunning 3, Mind 2, Essence 3.
 Skills (points, Skill Total): Acrobatics 3 (7), Archery 5 (9), Stealth 3 (7), Athletics 1 (4), Awareness 3 (6), Might 2 (5), Resilience 3 (6), Insight 3 (6), Persuasion 2 (5), Streetwise 1 (4), Survival 3 (6), Composure 3 (5).
@@ -1885,7 +1885,7 @@ Techniques:
 - One Eye Behind You (T011), Lv 3
 - Battle Maneuver (T072), Lv 2: Calculated, Wing Clip 3
 - Shadow's Path (T042), Lv 3
-- Suppressing Fire (T205), Lv 4
+- Suppressing Fire (T205), Lv 2
 - Battle Maneuver (T072), Lv 3: Ricochet Shot, Calculated, Wing Clip
 
 Items: Light Armor, Light Bow.
