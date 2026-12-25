@@ -42,6 +42,7 @@ To make a character:
 - Choose whether your character is a **Settler** or a **Wildfolk**, then choose two backgrounds, from the General list, your own list, or one from each.
 - Spend **75 Experience** on Stats, Skills, and Techniques. Every Stat and Skill starts at 0, and while you make your character none can go above 3 points.
 - You start with a **Camping Kit**, a coil of **Rope**, a **Firestarter**, and **20 Gold**. You may spend the Gold right away, on weapons, armor, adventuring goods, or anything else, or keep it for later.
+- You may use any materials you start with to make items before the game begins, as long as you meet the requirements in Creating Items.
 
 ## Calculated Statistics
 
@@ -460,6 +461,8 @@ You may only wear one item in each slot, except for Ring and Held. You may wear 
 You may also hold one Held item in each hand. If that item is listed as ‘two-handed’, it instead occupies two of your hands (and thus two Held slots), but only while actively making an attack or otherwise using it. A standard character has two hands.
 
 Many items are tools, instruments, or otherwise aid in various Skill checks, if not outright being necessary to perform those checks. In cases where a check requires certain tools, you may be able to substitute a makeshift tool (e.g. picking a lock with a hairpin), but will likely suffer Bad Luck on the check.
+
+You don’t need to keep track of ordinary arrows and other ammunition. If you have the weapon, you have enough for it.
 
 Some items have special properties, such as Masterwork enhancements. These often stand out from others, being more detailed or lavishly-crafted. The effects and statistics of the item might not be immediately obvious, but a character can determine these in full by examining the item for an hour. Before this, any effects of the item that require specific activation will not function, although any that simply give a bonus or happen when the character attacks or takes another specific action will still apply.
 

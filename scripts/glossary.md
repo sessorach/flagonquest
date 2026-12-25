@@ -256,6 +256,8 @@ Social abilities are specific conversational tactics, usually used in social enc
 
 Spells are magical incantations that shoot fire, heal wounds, and do all kinds of things. All Spells also have a more specific type, including Sorcery Spells, Theurgy Spells, and General Spells.
 
+When a Spell tells you to make a spell attack, flip a card and add your Skill Total in the Skill it names. A Theurgy spell attack uses Theurgy, for example.
+
 Spells require you to speak at a slightly loud volume and move your arms in order to cast. This means that others will notice and hear you doing so, and you cannot cast Spells if you are manacled, tied up, or otherwise restrained, although holding/carrying items does not restrict this in any way.
 # Common Terms
 

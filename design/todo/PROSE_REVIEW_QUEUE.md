@@ -450,3 +450,8 @@ time. Entries above stay in the queue. Main is left alone for now.
   or food, not worse for having both. **Pushing the Pace** covers half
   again as much ground, pencilled in until the travel review. Commit
   "Exhausted replaces Wounded; Resting Health; Pushing the Pace".
+- **Building a Character, Equipment** (rulebook) and **`[Spell]`**
+  (glossary), 2026-12-25: one bullet on making items before the game
+  begins, a short paragraph on ammunition, and two sentences on what a
+  spell attack flips. The rulings are the designer's, the wording's mine.
+  Commit "Rules: four answers from the Biscuits' questions".

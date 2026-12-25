@@ -1256,13 +1256,8 @@ Four Biscuits (subagent playtesters, `sessorach/biscuit`, `projects/flagonquest/
 
 The Builder fixes are built (2026-12-25): the creation-cap and 0-cards notes, starting kit and background gear, Buy, stats in the item search, the Equipped hint, Grenade and Skill-attack rows, Feature search, and a note for armor you're not strong enough for.
 
-**The rules**
+The rules questions are settled too (designer, 2026-12-25): Heirloom still offers Heavy Armor, as something to grow into; ordinary ammunition isn't tracked; starting materials can be used before the first session; and the [Spell] entry says what to flip.
 
-- **Heirloom and Heavy Armor:** Heavy Armor being out of reach at creation is on purpose (DESIGNER_NOTES), but Heirloom offers "a suit of armor of a type of your choice", so a new player can pick one they can't wear. Either it's a nice goal to grow into and the text says so, or it says "that you can use".
-- **Arrows:** nothing says whether a bow needs them.
-- **Spell attacks:** the only place that says what to flip is one bullet under Making an Attack. One sentence in the [Spell] entry would do: "A Sorcery or Theurgy spell attack uses that Skill."
-- **Grenades:** the item text doesn't send you to the [Grenade] entry.
-- **Brewing or crafting before the first session:** nothing says whether a new character may use their starting materials.
-- **The only shield Style** (Crashing Wave Approach) is Level 4, so a new shield fighter has none. An early one would fit the Guardian.
+**Still to draft: an early shield Style** (Level 1 or 2, Guardian). The only one, Crashing Wave Approach, is Level 4, so a new shield fighter has none.
 
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
