@@ -96,7 +96,7 @@ Unless otherwise stated, you can choose a feature as many times as you like. For
 
 Some features have their own requirements to choose for a Technique; these work like Technique prereqs do.
 
-This Technique may also be upgraded to a higher-Level version of itself. To do so, pay 3 Experience for each Level you want to increase the Technique by. Then you build the new version as normal, except that it must have all of the features that the previous version had. This new Technique replaces the old one, and you no longer know the old one.
+This Technique may also be upgraded to a higher-Level version of itself. To do so, pay 2 Experience for each Level you want to increase the Technique by. Then you build the new version as normal, except that it must have all of the features that the previous version had. This new Technique replaces the old one, and you no longer know the old one.
 
 #### [Encounter]
 
