@@ -1292,4 +1292,12 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - [ ] **What a failed check costs.** The adventure let them pick 1 Health, a card or an item, and nobody ever picked Health. They gave low cards, and once a Firestarter. That's our adventure's rule and not the book's, but it matters if the GM guide suggests something like it.
 - [ ] **Both fights were over in round 2,** which fits the fight-length note above.
 
+**From The Lennox Family Amazing Circus** (2026-12-25, same repo, `projects/flagonquest/adventures/2026-12-25-lennox-circus`). An investigation with two fights, both won without the party making an attack. That was mostly our adventure's numbers, so only the general questions are here. Noted only, for the designer to review.
+
+- [ ] **What a social success is worth in a fight.** Two evenings running, talking has ended fights early. Against Mental 8, a new character with a Skill Total of 6 fails only on an Ace, and most of the enemies we've used have Mental 8. Suggestion for the GM guide: a rough price for talking somebody down mid-fight, such as one success a round, or successes to match their Slots.
+- [ ] **Work the Crowd's Good Luck in a fight.** Its player couldn't tell whether enemies count as a crowd. Goes with the Work the Crowd items above. The Biscuits have a table ruling now (2 AP against Mental, takes 2 AP off each enemy it beats, and 2 Extra Successes to stop one for good), but it hasn't been properly tested.
+- [ ] **Does one Support cover two checks in a row?** The book says "a check", so probably not. The table wasn't sure.
+- [ ] **Getting out of a grapple** is in the rulebook, but the player who was grabbed didn't know there was a way. The Grappled effect could point to it.
+- [ ] **What Medicinal raw materials do for a hurt friend.** Tansy starts with nine and her player had to ask. Goes with the Reformulate item above.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
