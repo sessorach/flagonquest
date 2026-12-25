@@ -1268,4 +1268,13 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - **From the Brink of Death** next to Healing Magic: both get a Downed ally up, and Healing Magic does it for 1 AP and a card against 2 AP. Look at it when healing comes up.
 - **Stacked Luck and Extra Successes at Level 1:** Eagle Eyes, Calculated and Blade of Four Fates together gave 6-7 Extra Successes, 11 and 12 damage from a 5-damage bow. Check it in the sim before touching anything.
 
+**From three more fights and an adventure** (2026-12-25, same folder, `notes/FEEDBACK.md`). Noted only, per the designer; the Biscuits play by table rulings meanwhile.
+
+- **Harried and Luck stacking.** On-level fights took 2 to 4 rounds against the sim's 5 to 6.5. 36 of the party's 38 attacks hit after cards, and at 5+ Luck a hit averaged 10.8 damage and nearly 5 Extra Successes (8.1 and 1 at Luck 0-1): extra cards bring suits, and a sure hit makes Gambling free. Harried got to 9 on an ogre. First thing to check: whether the sim plays Harrying x3 followed by the whole party, hand cards on misses, and Gambling on near-certain hits. One party, four fights, and two of those had table bugs in the party's favor.
+- **Guardian Angel** comes back with every Healing Magic (1 AP and a card).
+- **Travel legs dragged:** a check each, and not enough riding on them.
+- **Legerdemain** says picking a lock is quick, and its owner still had to flip and wondered what it was for.
+- **The rulebook doesn't say:** whether you can Support in a fight and what it costs, how long you have to play a card, whether standing up costs anything, whether a Push can go less than its full distance, which Techniques take Medicinal Supplies, and whether a Technique can count toward a social encounter.
+- **Monster pages** could say when an enemy gives up.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
