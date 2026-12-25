@@ -1278,4 +1278,9 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - **The rulebook doesn't say:** whether you can Support in a fight and what it costs, how long you have to play a card, whether standing up costs anything, whether a Push can go less than its full distance, which Techniques take Medicinal Supplies, and whether a Technique can count toward a social encounter.
 - **Monster pages** could say when an enemy gives up.
 
+**From School of Chalk** (2026-12-25, same folder). Noted only.
+
+- **Extra Successes on an ordinary check:** three of four players asked what one does outside an attack. The rulebook says when you'd want them; a line for the GM on what to give would answer it.
+- **Work the Crowd** doesn't say how many people make a crowd.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
