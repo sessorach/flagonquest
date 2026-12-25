@@ -1273,6 +1273,6 @@ Four Biscuits (subagent playtesters, `sessorach/biscuit`, `projects/flagonquest/
 - **Spell attacks:** the only place that says what to flip is one bullet under Making an Attack. One sentence in the [Spell] entry would do: "A Sorcery or Theurgy spell attack uses that Skill."
 - **Grenades:** the item text doesn't send you to the [Grenade] entry.
 - **Brewing or crafting before the first session:** nothing says whether a new character may use their starting materials.
-- **Shield Styles** are all Level 4, so a new shield fighter has none. An early one would fit the Guardian.
+- **The only shield Style** (Crashing Wave Approach) is Level 4, so a new shield fighter has none. An early one would fit the Guardian.
 
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
