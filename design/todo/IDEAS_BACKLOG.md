@@ -1283,4 +1283,13 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - **Extra Successes on an ordinary check:** three of four players asked what one does outside an attack. The rulebook says when you'd want them; a line for the GM on what to give would answer it.
 - **Work the Crowd** doesn't say how many people make a crowd.
 
+**From Guard Duty** (2026-12-25, same repo, `projects/flagonquest/adventures/2026-12-25-guard-duty`; the sorted notes are in `notes/FEEDBACK.md`). A whole day with two fights. Checked against the log and the rulebook. Noted only, for the designer to review.
+
+- [ ] **Work the Crowd in a fight.** Two songs took three enemies out of two fights, the captain included. The card gives no AP cost, no Defense to beat and no limit, so the GM made up 2 AP against Mental and called it far too strong. Suggestion: say what it costs in an encounter and what one success gets. This goes with the crowd-size question above.
+- [ ] **A King in hand makes a Gamble safe.** You Gamble before the flip and swap cards after it, so a player holding a King can know they'll pass. Bramble took 3 Gambles against Pepatong that way, and her player said it "feels too safe". Decide whether that's a good use of a King or a hole.
+- [ ] **Reformulate** makes something "which you know how to make", and nothing lists what that is. Its player asked three times. A line on the Mixology Set or the sheet would do.
+- [ ] **Omniguard** can't be seen by players. One spent two cards Harrying an enemy who had it. A line for the GM: say so when somebody goes to Harry them.
+- [ ] **What a failed check costs.** The adventure let them pick 1 Health, a card or an item, and nobody ever picked Health. They gave low cards, and once a Firestarter. That's our adventure's rule and not the book's, but it matters if the GM guide suggests something like it.
+- [ ] **Both fights were over in round 2,** which fits the fight-length note above.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
