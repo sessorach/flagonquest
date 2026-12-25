@@ -1,0 +1,193 @@
+{
+ "charName": "Wren Latchkey",
+ "charConcept": "A lockpick who shoots from the rafters and only takes jobs with good odds",
+ "xpBudget": "75",
+ "statPoints": {
+  "Agility": 3,
+  "Body": 1,
+  "Cunning": 2,
+  "Mind": 2,
+  "Essence": 1
+ },
+ "skillPoints": {
+  "Acrobatics": 2,
+  "Archery": 3,
+  "Brawl": 0,
+  "Melee": 0,
+  "Stealth": 3,
+  "Athletics": 0,
+  "Awareness": 2,
+  "Might": 0,
+  "Presence": 0,
+  "Resilience": 1,
+  "Insight": 2,
+  "Masquerade": 0,
+  "Persuasion": 0,
+  "Streetwise": 2,
+  "Survival": 0,
+  "Academics": 0,
+  "Composure": 1,
+  "Craft": 2,
+  "Medicine": 0,
+  "Mixology": 0,
+  "Meditation": 0,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 0
+ },
+ "charNotes": "",
+ "noteRows": [],
+ "customTechniques": [],
+ "backgroundType": "Settler",
+ "backgrounds": [
+  "B017",
+  "B003"
+ ],
+ "sheetSectionOrder": [
+  "backgrounds",
+  "techniques"
+ ],
+ "enabledSupplements": [
+  "Base Game"
+ ],
+ "gold": "2",
+ "gearTaken": [
+  "B017",
+  "B003"
+ ],
+ "history": [
+  {
+   "id": "my2b4syo-8f8sgf",
+   "at": "2026-12-25T01:24:01.824Z",
+   "spent": 57,
+   "budget": "75",
+   "changes": [
+    {
+     "text": "Agility 0 → 3",
+     "xp": 12
+    },
+    {
+     "text": "Body 0 → 1",
+     "xp": 2
+    },
+    {
+     "text": "Cunning 0 → 2",
+     "xp": 6
+    },
+    {
+     "text": "Mind 0 → 2",
+     "xp": 6
+    },
+    {
+     "text": "Essence 0 → 1",
+     "xp": 2
+    },
+    {
+     "text": "Acrobatics 0 → 2",
+     "xp": 3
+    },
+    {
+     "text": "Archery 0 → 3",
+     "xp": 6
+    },
+    {
+     "text": "Stealth 0 → 3",
+     "xp": 6
+    },
+    {
+     "text": "Awareness 0 → 2",
+     "xp": 3
+    },
+    {
+     "text": "Resilience 0 → 1",
+     "xp": 1
+    },
+    {
+     "text": "Insight 0 → 2",
+     "xp": 3
+    },
+    {
+     "text": "Streetwise 0 → 2",
+     "xp": 3
+    },
+    {
+     "text": "Composure 0 → 1",
+     "xp": 1
+    },
+    {
+     "text": "Craft 0 → 2",
+     "xp": 3
+    },
+    {
+     "text": "Added Light Bow",
+     "xp": null
+    }
+   ]
+  }
+ ],
+ "inventory": [
+  {
+   "id": "I123",
+   "qty": 1
+  }
+ ],
+ "customItems": [],
+ "customMaterials": [],
+ "customAttacks": [],
+ "techniques": [
+  {
+   "id": "T034",
+   "name": "Legerdemain",
+   "xp": 6,
+   "level": "Lv 3"
+  },
+  {
+   "id": "T137",
+   "name": "Eagle Eyes",
+   "xp": 2,
+   "level": "Lv 1"
+  },
+  {
+   "id": "T074",
+   "name": "Feint",
+   "xp": 2,
+   "level": "Lv 1"
+  },
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "xp": 4,
+   "level": 2,
+   "features": [
+    {
+     "name": "Harrying",
+     "count": 3
+    },
+    {
+     "name": "Wing Clip",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "xp": 4,
+   "level": 2,
+   "features": [
+    {
+     "name": "Blade of Four Fates",
+     "count": 3
+    },
+    {
+     "name": "Calculated",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "simNotes": [
+  "Trimmed for the sim: Healing Potion x1, Knapsack x1, Climber's Kit x1, Tinker's Kit x1, Disguise Kit x1, Rope x1, Camping Kit x1, Firestarter x1"
+ ]
+}

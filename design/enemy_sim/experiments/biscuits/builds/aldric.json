@@ -1,0 +1,130 @@
+{
+ "charName": "Sir Aldric Vane",
+ "charConcept": "Veteran sellsword who only took this job for the free drinks",
+ "xpBudget": "75",
+ "statPoints": {
+  "Agility": 3,
+  "Body": 3,
+  "Cunning": 1,
+  "Mind": 1,
+  "Essence": 0
+ },
+ "skillPoints": {
+  "Acrobatics": 0,
+  "Archery": 0,
+  "Brawl": 0,
+  "Melee": 3,
+  "Stealth": 0,
+  "Athletics": 3,
+  "Awareness": 1,
+  "Might": 3,
+  "Presence": 3,
+  "Resilience": 3,
+  "Insight": 1,
+  "Masquerade": 0,
+  "Persuasion": 0,
+  "Streetwise": 0,
+  "Survival": 0,
+  "Academics": 0,
+  "Composure": 2,
+  "Craft": 0,
+  "Medicine": 0,
+  "Mixology": 0,
+  "Meditation": 0,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 0
+ },
+ "charNotes": "",
+ "noteRows": [],
+ "customTechniques": [],
+ "backgroundType": "Settler",
+ "backgrounds": [
+  "B010",
+  "B009"
+ ],
+ "sheetSectionOrder": [
+  "backgrounds",
+  "techniques"
+ ],
+ "enabledSupplements": [
+  "Base Game"
+ ],
+ "gold": "8",
+ "gearTaken": [
+  "B010",
+  "B009"
+ ],
+ "history": [],
+ "inventory": [
+  {
+   "id": "I118",
+   "qty": 1
+  },
+  {
+   "id": "I126",
+   "qty": 1
+  },
+  {
+   "id": "I127",
+   "qty": 1
+  }
+ ],
+ "customItems": [],
+ "customMaterials": [],
+ "customAttacks": [],
+ "techniques": [
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "xp": 4,
+   "level": 2,
+   "features": [
+    {
+     "name": "Calculated",
+     "count": 1
+    },
+    {
+     "name": "Half Guard",
+     "count": 1
+    },
+    {
+     "name": "Distracting",
+     "count": 1
+    },
+    {
+     "name": "Lodestone",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "T001",
+   "name": "Brace",
+   "xp": 2,
+   "level": "Lv 1"
+  },
+  {
+   "id": "T058",
+   "name": "Challenge",
+   "xp": 2,
+   "level": "Lv 1"
+  },
+  {
+   "id": "T001",
+   "name": "Brace",
+   "xp": 2,
+   "level": "Lv 1"
+  },
+  {
+   "id": "T058",
+   "name": "Challenge",
+   "xp": 2,
+   "level": "Lv 1"
+  }
+ ],
+ "simNotes": [
+  "Trimmed for the sim: Backpack x1, Camping Kit x1, Firestarter x1, Rope x1, Healing Potion x2, Alcohol, Simple x2"
+ ]
+}
