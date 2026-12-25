@@ -13,6 +13,16 @@ spreadsheets under `scripts/` and converted to the JSON the site reads via
 One entry per day, newest first — a quick skim of what happened, not a
 full log. See `git log` for the commit-by-commit detail.
 
+### 2026-12-25 — A friendlier Builder
+
+Four AI playtesters made characters on the site, and the Builder now fixes what tripped them up.
+
+- New characters start with 20 Gold, a Rope, a Camping Kit and a Firestarter, and a button adds what your Backgrounds give you.
+- Items show their price and stats in the search, with a Buy button that takes the Gold off.
+- The Builder warns you about going past 3 points as a new character, having 0 Cards Per Day, or wearing armor you're not strong enough for.
+- Grenades and spell attacks are in the Attacks table, which also fits on a phone now.
+- Suppressing Fire is Level 2 and works on a hit, and Smokejar is Level 1.
+
 ### 2026-12-16 — A tighter rulebook
 
 Went through every rulebook and glossary section written in AI sessions and tightened the wording, fixing the rules mistakes that turned up along the way.

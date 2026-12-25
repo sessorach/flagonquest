@@ -152,6 +152,13 @@
        right; adding margin-right: auto too splits the leftover space
        on both sides instead, centering it, same trick as the two
        combined would do on any flex item alone on its line. */
+    @media screen and (max-width: 639px) {
+      /* Attacks table: five columns don't fit a phone, so each row's Notes
+         (the fifth cell) goes on its own line under the numbers. */
+      .attack-row { grid-template-columns: minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr) 20px !important; }
+      .attack-row > :nth-child(5) { grid-column: 1 / -1; order: 1; }
+      .attack-head > :nth-child(5) { display: none; }
+    }
     @media (max-width: 639px) {
       .builder-action-grid { margin-right: auto; }
     }
@@ -1292,6 +1299,9 @@ async function cardBuilderLink(table) {
 function emptyCharacterData() {
   return {
     build: [], notes: {}, configs: {}, renames: {}, expended: {},
+    // Backgrounds whose Starting Gear is already in the inventory, so it's
+    // only ever added once — see addStartingGear.
+    gearTaken: [],
     statPoints:  Object.fromEntries(STATS.map(s => [s, 0])),
     skillPoints: Object.fromEntries(ALL_STAT_SKILLS.map(s => [s, 0])),
     xpBudget: "75", charName: "", charConcept: "", charNotes: "", noteRows: [],
@@ -1377,6 +1387,19 @@ function emptyCharacterData() {
 // times and - once records the net change, and an undo inside the window
 // records nothing.
 const HISTORY_QUIET_MS = 20000;
+
+// What everyone starts with (rulebook, "Building a Character"): 20 Gold, a
+// Rope, a Camping Kit and a Firestarter. Kept out of emptyCharacterData,
+// which also fills in for fields missing from old saves and share links.
+const STARTING_ITEMS = ["I228", "I229", "I230"];
+function newCharacterData() {
+  const d = {
+    ...emptyCharacterData(), gold: "20",
+    inventory: STARTING_ITEMS.map(itemId => ({ uid: makeUid(), itemId, qty: 1, level: 1 })),
+  };
+  // The free kit is where the purchase history starts, not a purchase.
+  return { ...d, historyBase: historySnapshot(d) };
+}
 
 function historySnapshot(d) {
   const techs = {};
@@ -1464,7 +1487,9 @@ function diffHistory(a, b, look) {
 function loadCharacterData(id) {
   try {
     const raw = JSON.parse(localStorage.getItem(`flagonquest-char-${id}`) || "null");
-    return { ...emptyCharacterData(), ...raw };
+    // A save from before gearTaken: its backgrounds' gear was typed in by
+    // hand, so don't offer it a second time.
+    return { ...emptyCharacterData(), gearTaken: raw?.selectedBackgrounds || [], ...raw };
   } catch { return emptyCharacterData(); }
 }
 
@@ -1522,7 +1547,7 @@ function loadActiveCharacterState() {
       activeId = migrated.id;
     } else {
       const id = makeUid();
-      saveCharacterData(id, emptyCharacterData());
+      saveCharacterData(id, newCharacterData());
       characters = [{ id, name: "" }];
       activeId = id;
     }
@@ -2031,7 +2056,7 @@ function TechCard({
           pinned in the far corner. Expended checkboxes (if any) share the
           tags line below instead of stacking under the badges here, so
           there's no gap between the header and the card body. */}
-      <div style={{ display:"flex", alignItems:"flex-start", gap:8 }}>
+      <div style={{ display:"flex", flexWrap:"wrap", alignItems:"flex-start", gap:8 }}>
         <span style={{
           fontFamily: "'MedievalSharp', Georgia, serif",
           fontWeight: "bold",
@@ -2047,7 +2072,7 @@ function TechCard({
             </span>
           )}
         </span>
-        <div style={{ display:"flex", flexDirection:"row", alignItems:"center", gap:4, flexShrink:0 }}>
+        <div style={{ display:"flex", flexDirection:"row", alignItems:"center", gap:4, flexShrink:0, marginLeft:"auto" }}>
           <UpdatedBadge patch={tech.patch} currentPatch={currentPatch} />
           {hasEncounter && (
             <span style={{
@@ -2707,6 +2732,7 @@ function PipTrack({ label, max, current, onChange, fullIcon = "❤️", emptyIco
 // both on the "My build" tab and the Character Sheet so adjusting a
 // stat is never more than one click away from either place.
 // ══════════════════════════════════════════════════════════════════
+const CREATION_XP = 75, CREATION_CAP = 3;
 function StatsPanel({
   statPoints, skillPoints, onStatChange, onSkillChange,
   xpBudget, onBudgetChange, statSkillXP,
@@ -2715,10 +2741,24 @@ function StatsPanel({
   // The Builder's prereq summary panel (see summarizeBuildPrereqs) —
   // only passed on the Builder tab, not the read-only Character Sheet.
   prereqSummary = null,
+  // Equipped gear the character isn't strong enough for (App's gearTooHeavy).
+  gearTooHeavy = [],
 }) {
   const totalSpent = statSkillXP + techniqueXP;
   const budgetNum  = xpBudget !== "" ? parseInt(xpBudget, 10) : null;
   const remaining  = budgetNum != null && !isNaN(budgetNum) ? budgetNum - totalSpent : null;
+
+  // The things a new player can get wrong without noticing. The creation
+  // cap is a note, not a limit: raising Experience Total past 75 is how a
+  // character levels up, and then it no longer applies.
+  const overCap = budgetNum != null && budgetNum <= CREATION_XP
+    ? [...STATS.filter(s => (statPoints[s] || 0) > CREATION_CAP), ...ALL_STAT_SKILLS.filter(s => (skillPoints[s] || 0) > CREATION_CAP)]
+    : [];
+  const warnings = readOnly ? [] : [
+    overCap.length > 0 && `New characters stop at ${CREATION_CAP} points in a Stat or Skill: ${overCap.join(", ")}.`,
+    statSkillXP > 0 && !(statPoints.Cunning || statPoints.Mind) && "You have 0 Cards Per Day. Cunning and Mind each give you 2 a point.",
+    ...gearTooHeavy.map(g => `${g.name} needs a Might Skill Total of ${g.need}, and yours is ${g.have}.`),
+  ].filter(Boolean);
 
   return (
     <div>
@@ -2766,6 +2806,16 @@ function StatsPanel({
           )}
         </div>
       </div>
+
+      {warnings.length > 0 && (
+        <div className="no-print" style={{
+          marginBottom: 14, padding: "10px 14px", background: "#12161f",
+          border: "0.5px solid #e0645f", borderRadius: 8,
+          display: "flex", flexDirection: "column", gap: 4, fontSize: 14, color: "#e0645f",
+        }}>
+          {warnings.map(w => <div key={w}>{w}</div>)}
+        </div>
+      )}
 
       {/* What your current build needs to keep satisfying, collapsed to
           the highest threshold of each Skill/Stat/Technique named more
@@ -2960,7 +3010,7 @@ function DerivedStats({
                 </div>
               )}
             </div>
-            <span className="print-editable" style={{ fontSize: 17, fontWeight: 700, color: TEXT.name, flexShrink: 0 }}>{base + eq + tq}</span>
+            <span className="print-editable" style={{ fontSize: 17, fontWeight: 700, color: label === "Cards Per Day" && base === 0 ? "#e0645f" : TEXT.name, flexShrink: 0 }}>{base + eq + tq}</span>
           </div>
         );
       })}
@@ -3139,7 +3189,7 @@ function formatAccuracyValue(v) {
 }
 
 function AttackWorkspace({
-  weaponRows, customAttacks, onAddCustomAttack, onUpdateCustomAttack, onRemoveCustomAttack,
+  weaponRows, weaponInBag, customAttacks, onAddCustomAttack, onUpdateCustomAttack, onRemoveCustomAttack,
   onWeaponNoteChange,
 }) {
   const hasRows = weaponRows.length > 0 || customAttacks.length > 0;
@@ -3170,7 +3220,7 @@ function AttackWorkspace({
         Attacks
       </div>
       {hasRows && (
-        <div style={{ display: "grid", gridTemplateColumns: colTemplate, gap: 6 }}>
+        <div className="attack-row attack-head" style={{ display: "grid", gridTemplateColumns: colTemplate, gap: 6 }}>
           <span style={headerStyle}>Name</span>
           <span style={headerStyle}>Accuracy</span>
           <span style={headerStyle}>Damage</span>
@@ -3180,7 +3230,7 @@ function AttackWorkspace({
         </div>
       )}
       {weaponRows.map((r, i) => (
-        <div key={r.key} className={i % 2 === 1 ? "row-alt" : undefined} style={rowStyle(i)}>
+        <div key={r.key} className={`attack-row${i % 2 === 1 ? " row-alt" : ""}`} style={rowStyle(i)}>
           <span style={{ fontSize: 14, color: TEXT.name, fontWeight: 500, overflow: "hidden", textOverflow: "ellipsis" }}>
             {r.name}
           </span>
@@ -3195,15 +3245,15 @@ function AttackWorkspace({
               ? <AttackDualCell melee={r.range.melee} ranged={r.range.ranged} />
               : (r.range ?? "—")}
           </span>
-          <input
+          {r.fixedNote ? <span style={{ fontSize: 14, color: TEXT.muted }}>{r.fixedNote}</span> : <input
             type="text" value={r.notes} onChange={e => onWeaponNoteChange(r.key, e.target.value)}
             placeholder="Reminder…" style={inputStyle}
-          />
+          />}
           <span />
         </div>
       ))}
       {customAttacks.map((r, i) => (
-        <div key={r.id} className={(i + weaponRows.length) % 2 === 1 ? "row-alt" : undefined} style={rowStyle(i + weaponRows.length)}>
+        <div key={r.id} className={`attack-row${(i + weaponRows.length) % 2 === 1 ? " row-alt" : ""}`} style={rowStyle(i + weaponRows.length)}>
           <input type="text" value={r.name} onChange={e => onUpdateCustomAttack(r.id, "name", e.target.value)} placeholder="Name…" style={inputStyle} />
           <input type="text" value={r.accuracy} onChange={e => onUpdateCustomAttack(r.id, "accuracy", e.target.value)} placeholder="+0" style={inputStyle} />
           <input type="text" value={r.damage} onChange={e => onUpdateCustomAttack(r.id, "damage", e.target.value)} placeholder="—" style={inputStyle} />
@@ -3219,9 +3269,9 @@ function AttackWorkspace({
           </button>
         </div>
       ))}
-      {!hasRows && (
-        <div style={{ fontSize: 14, color: TEXT.faint, textAlign: "center", padding: "4px 0" }}>
-          No weapons equipped yet.
+      {(!hasRows || weaponInBag) && (
+        <div className={hasRows ? "no-print" : undefined} style={{ fontSize: 14, color: TEXT.faint, textAlign: "center", padding: "4px 0" }}>
+          {weaponInBag ? "No weapons equipped yet. Tick Equipped on one in your inventory below." : "No weapons equipped yet."}
         </div>
       )}
       <button
@@ -4231,6 +4281,7 @@ function BackgroundsSection({
   selectedIds, onToggle, onMove, dragId, setDragId,
   enabledSupplements = null,
   readOnly = false,
+  items = [], gearTaken = [], onAddGear,
 }) {
   const [collapsed, setCollapsed] = useState(true);
   const selected = selectedIds.map(id => backgrounds.find(b => b.id === id)).filter(Boolean);
@@ -4244,15 +4295,35 @@ function BackgroundsSection({
     );
   }
 
+  // Each pick's Starting Gear, with a button to put it in the inventory.
+  const gear = selected.filter(bg => bg.starting_gear).map(bg => {
+    const g = bg.starting_gear, taken = gearTaken.includes(bg.id);
+    const list = [
+      ...g.items.map(i => `${i.qty > 1 ? `${i.qty} × ` : ""}${items.find(x => x.id === i.id)?.name ?? i.id}`),
+      g.gold ? `${g.gold} Gold` : null,
+    ].filter(Boolean).join("; ");
+    return (
+      <div key={bg.id} style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", fontSize: 14, color: TEXT.muted, marginTop: 8 }}>
+        <span>{bg.name}: {[list, g.by_hand && `add yourself: ${g.by_hand}`].filter(Boolean).join("; ")}</span>
+        {list && (taken
+          ? <span style={{ color: "#6fae5a", fontWeight: 600 }}>✓ In your inventory</span>
+          : <button onClick={() => onAddGear(bg)} style={pickBtnStyle}>+ Add to inventory</button>)}
+      </div>
+    );
+  });
+
   // Tucked out of the way — just the picks (if any), plus a button to
   // bring the toggle/picker grid back.
   if (collapsed) {
     return (
+      <div>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
         <div style={{ fontSize: 14, color: selected.length > 0 ? TEXT.body : TEXT.faint }}>
           {selected.length > 0 ? selected.map(bg => bg.name).join(", ") : "No backgrounds selected"}
         </div>
         <button onClick={() => setCollapsed(false)} style={collapseBtnStyle}>Show</button>
+      </div>
+      {gear}
       </div>
     );
   }
@@ -4306,6 +4377,8 @@ function BackgroundsSection({
           ))}
         </div>
       )}
+
+      {gear.length > 0 && <div style={{ marginBottom: 12 }}>{gear}</div>}
 
       {available.length > 0 && (
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 10 }}>
@@ -5037,7 +5110,7 @@ function CraftingSection({ items, craftingRecipes, inventory, customMaterials, s
 
 
 function InventorySection({
-  items, inventory, gold, onGoldChange, onAdd, onQtyChange, onRemove, readOnly = false,
+  items, inventory, gold, onGoldChange, onAdd, onBuy, onQtyChange, onRemove, readOnly = false,
   showEquip = false, onToggleEquipped, onBaseItemChange, onLevelChange,
   customItems = [], onAddCustomItem, onUpdateCustomItem, onRemoveCustomItem,
   onToggleCustomItemEquipped, onAddCustomItemStat, onCustomItemStatChange, onRemoveCustomItemStat,
@@ -5369,13 +5442,21 @@ function InventorySection({
                   <span style={{ fontSize: 14, color: TEXT.body, display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
                     <span>{it.name} <span style={{ fontSize: 12, color: TEXT.faint }}>({it.category}{it.slot ? ` · ${it.slot}` : ""})</span></span>
                     <UpdatedBadge patch={it.patch} currentPatch={currentPatch} />
+                    <span style={{ fontSize: 12, color: TEXT.muted, flexBasis: "100%" }}>{itemSummary(it)}</span>
                   </span>
-                  <button
-                    onClick={() => onAdd(it.id)}
-                    style={{ fontSize: 13, color: "#d4a843", background: "transparent", border: "0.5px solid #a07c2e", borderRadius: 4, padding: "2px 8px", flexShrink: 0 }}
-                  >
-                    + Add
-                  </button>
+                  <span style={{ display: "flex", gap: 6, flexShrink: 0 }}>
+                    {itemPrices(it).length > 0 && (
+                      <button
+                        onClick={() => onBuy(it.id, itemPrices(it)[0])}
+                        disabled={(Number(gold) || 0) < itemPrices(it)[0]}
+                        title={(Number(gold) || 0) < itemPrices(it)[0] ? "Not enough Gold" : "Add it and pay for it"}
+                        style={{ ...pickBtnStyle, opacity: (Number(gold) || 0) < itemPrices(it)[0] ? 0.4 : 1 }}
+                      >
+                        Buy ({itemPrices(it)[0]})
+                      </button>
+                    )}
+                    <button onClick={() => onAdd(it.id)} title="Add it without paying" style={pickBtnStyle}>+ Add</button>
+                  </span>
                 </div>
               ))}
             </div>
@@ -5527,6 +5608,21 @@ function itemPrices(i) {
   if (i.value_per_level) return (i.levels || []).map(lv => lv * i.value_per_level);
   const m = /(\d+)/.exec(i.cost || "");
   return m ? [Number(m[1])] : [];
+}
+
+const pickBtnStyle = {
+  fontSize: 13, color: "#d4a843", background: "transparent",
+  border: "0.5px solid #a07c2e", borderRadius: 4, padding: "2px 8px",
+};
+
+// One line on what an item costs and does, for the Items tab's search
+// results, so nobody has to add a thing to find out.
+function itemSummary(i) {
+  return [
+    i.value_per_level ? `${i.value_per_level} Gold per Level` : i.cost,
+    ...WEAPON_INFO_FIELDS.filter(([k]) => i[k] != null).map(([k, label, fmt]) => `${label} ${fmt(i[k])}`),
+    ...ITEM_STAT_FIELDS.filter(([k]) => typeof i[k] === "number").map(([k, label]) => `${label} ${i[k] > 0 ? "+" : ""}${i[k]}`),
+  ].filter(Boolean).join(" · ");
 }
 
 // Item stat bonuses grouped the way a player looks for them (the
@@ -6247,6 +6343,7 @@ function App() {
   // Inventory — see emptyCharacterData for the shape.
   const [inventory, setInventory] = useState(initialCharacter.data.inventory);
   const [gold, setGold] = useState(initialCharacter.data.gold);
+  const [gearTaken, setGearTaken] = useState(initialCharacter.data.gearTaken);
   const [customItems, setCustomItems] = useState(initialCharacter.data.customItems);
   // GM-granted custom crafting materials — see emptyCharacterData.
   const [customMaterials, setCustomMaterials] = useState(initialCharacter.data.customMaterials);
@@ -6285,6 +6382,7 @@ function App() {
     setBackgroundType(data.backgroundType);
     setInventory(data.inventory);
     setGold(data.gold);
+    setGearTaken(data.gearTaken);
     setCustomItems(data.customItems);
     setCustomMaterials(data.customMaterials);
     setCustomAttacks(data.customAttacks);
@@ -6305,7 +6403,7 @@ function App() {
     build, notes, configs, renames, expended,
     statPoints, skillPoints, xpBudget,
     charName, charConcept, charNotes, noteRows, customTechniques,
-    selectedBackgrounds, backgroundType, inventory, gold, customItems, customMaterials,
+    selectedBackgrounds, backgroundType, inventory, gold, gearTaken, customItems, customMaterials,
     customAttacks, sheetSectionOrder, enabledSupplements, currentHealth, currentFullness, activeStyle,
     history, historyBase,
   });
@@ -6501,7 +6599,7 @@ function App() {
   // ── Persist the active character, and keep the switcher list synced ─
   useEffect(() => {
     saveCharacterData(activeId, currentCharacterData());
-  }, [activeId, build, notes, configs, renames, expended, statPoints, skillPoints, xpBudget, charName, charConcept, charNotes, noteRows, customTechniques, selectedBackgrounds, backgroundType, inventory, gold, customItems, customMaterials, customAttacks, sheetSectionOrder, enabledSupplements, currentHealth, currentFullness, activeStyle, history, historyBase]);
+  }, [activeId, build, notes, configs, renames, expended, statPoints, skillPoints, xpBudget, charName, charConcept, charNotes, noteRows, customTechniques, selectedBackgrounds, backgroundType, inventory, gold, gearTaken, customItems, customMaterials, customAttacks, sheetSectionOrder, enabledSupplements, currentHealth, currentFullness, activeStyle, history, historyBase]);
   useEffect(() => {
     localStorage.setItem("flagonquest-characters", JSON.stringify(characters));
   }, [characters]);
@@ -6618,6 +6716,7 @@ function App() {
         t.name, t.tags, t.relevant_skills,
         t.description, t.condition, t.action, t.cost, t.target,
         t.effects, t.special, t.prereqs, t.special ? "Special" : null,
+        ...(techFeaturesById[t.id] || []).flatMap(f => [f.feature_name, f.effects]),
       ].filter(Boolean).join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
@@ -6629,7 +6728,7 @@ function App() {
   }).sort((a, b) => {
     const diff = (a.level_min ?? Infinity) - (b.level_min ?? Infinity);
     return diff !== 0 ? diff : a.name.localeCompare(b.name);
-  }), [techniques, search, skillFilters, tagFilters, levelMin, levelMax, healingOnly, cardsOnly, updatedOnly, currentPatch, enabledSupplements, browseView, browseSups, availableOnly, build, statPoints, skillPoints]);
+  }), [techniques, techFeaturesById, search, skillFilters, tagFilters, levelMin, levelMax, healingOnly, cardsOnly, updatedOnly, currentPatch, enabledSupplements, browseView, browseSups, availableOnly, build, statPoints, skillPoints]);
 
   // ── Build entries paired with their technique object ────────────
   const buildEntries = useMemo(() =>
@@ -6696,7 +6795,7 @@ function App() {
   const histSnapKey = JSON.stringify(histSnap);
   const historyLook = useMemo(() => ({
     techName: id => techniques.find(t => t.id === id)?.name ?? id,
-    fixedLevel: id => { const t = techniques.find(x => x.id === id); const xp = t ? techXP(t) : null; return xp == null ? null : xp / 3; },
+    fixedLevel: id => { const t = techniques.find(x => x.id === id); const xp = t ? techXP(t) : null; return xp == null ? null : xp / TECH_XP_PER_LEVEL; },
     featName: id => features.find(f => f.id === id)?.feature_name ?? id,
     itemName: id => items.find(i => i.id === id)?.name ?? id,
     bgName: id => backgrounds.find(b => b.id === id)?.name ?? id,
@@ -7163,16 +7262,28 @@ function App() {
   // but a different level gets its own row so e.g. a level-1 and a
   // level-3 Cowl of Tranquility show as two separate tiles instead of
   // one "qty 2" tile that can't say which level either copy actually is.
-  const addInventoryItem = itemId => {
+  const addInventoryItem = (itemId, qty = 1) => {
     setInventory(inv => {
       const item = items.find(i => i.id === itemId);
       const levels = (item && item.levels) || [];
       const hasLevel = levels.length > 0;
       const defaultLevel = hasLevel ? levels[0] : undefined;
       const existing = inv.find(e => e.itemId === itemId && (!hasLevel || e.level === defaultLevel));
-      if (existing) return inv.map(e => e === existing ? { ...e, qty: e.qty + 1 } : e);
-      return [...inv, { uid: makeUid(), itemId, qty: 1, ...(hasLevel ? { level: defaultLevel } : {}) }];
+      if (existing) return inv.map(e => e === existing ? { ...e, qty: e.qty + qty } : e);
+      return [...inv, { uid: makeUid(), itemId, qty, ...(hasLevel ? { level: defaultLevel } : {}) }];
     });
+  };
+  // Same as adding it, but it comes out of the purse. The button's only
+  // live when there's enough Gold (see InventorySection).
+  const buyInventoryItem = (itemId, price) => {
+    addInventoryItem(itemId);
+    setGold(g => String((Number(g) || 0) - price));
+  };
+  // A background's Starting Gear (backgrounds.csv), once per background.
+  const addStartingGear = bg => {
+    bg.starting_gear.items.forEach(i => addInventoryItem(i.id, i.qty));
+    if (bg.starting_gear.gold) setGold(g => String((Number(g) || 0) + bg.starting_gear.gold));
+    setGearTaken(t => [...t, bg.id]);
   };
   const setInventoryQty = (uid, qty) => {
     setInventory(inv => inv.map(e => e.uid === uid ? { ...e, qty: Math.max(1, qty) } : e));
@@ -7455,6 +7566,7 @@ function App() {
       sheetSectionOrder,
       enabledSupplements,
       gold,
+      gearTaken,
       // The purchase history's entries travel with the file (a GM can
       // read them); its snapshot doesn't, since import gives every
       // Technique copy a new uid — the importer starts a fresh baseline.
@@ -7574,6 +7686,9 @@ function App() {
             ? data.enabledSupplements.filter(s => typeof s === "string")
             : ["Base Game"],
           gold: typeof data.gold === "string" ? data.gold : "",
+          // A file from before gearTaken existed: its backgrounds' gear was
+          // typed in by hand, so don't offer it again.
+          gearTaken: (Array.isArray(data.gearTaken) ? data.gearTaken : data.backgrounds || []).filter(id => typeof id === "string"),
           inventory: Array.isArray(data.inventory)
             ? data.inventory.filter(e => e && typeof e.id === "string").map(e => ({
                 uid: makeUid(), itemId: e.id, qty: Number(e.qty) > 0 ? Number(e.qty) : 1,
@@ -7908,6 +8023,45 @@ function App() {
     return cards;
   }, [build, techniques, configs, renames]);
 
+  // The rest of the Attacks table: Grenades carried (no equipping needed)
+  // and Techniques that attack with a Skill instead of a weapon
+  // (techniques.csv's Skill Attack). What they do on a hit is on their own
+  // card, so the note only says which Defense it's against.
+  const otherAttacks = useMemo(() => {
+    const total = skill => skillTotalValue(statPoints, skillPoints, skill);
+    const rows = [];
+    // The [Grenade] rules: Acrobatics, 3 × Body meters. Mighty
+    // Mixologist throws further.
+    const farther = knownTechNames.has("Mighty Mixologist") ? Math.floor(total("Mixology") / 2) : 0;
+    const seen = new Set();
+    inventory.forEach(e => {
+      const item = items.find(i => i.id === e.itemId);
+      if (item?.category !== "Grenade" || seen.has(item.id)) return;
+      seen.add(item.id);
+      rows.push({
+        key: e.uid, name: item.name, accuracy: total("Acrobatics"), damage: "See item",
+        range: 3 * (statPoints.Body || 0) + farther, fixedNote: "Against Dodge Defense",
+      });
+    });
+    sheetCards.forEach(({ tech, name, uids }) => {
+      if (!tech.skill_attack) return;
+      rows.push({
+        key: `skill-${uids[0]}`, name: name || tech.name, accuracy: total(tech.skill_attack.skill),
+        damage: "See card", range: "—", fixedNote: `${tech.skill_attack.skill}, against ${tech.skill_attack.defense} Defense`,
+      });
+    });
+    return rows;
+  }, [inventory, items, sheetCards, statPoints, skillPoints, knownTechNames]);
+
+  // Equipped gear whose Might Requirement the character doesn't meet.
+  const gearTooHeavy = useMemo(() => {
+    const have = skillTotalValue(statPoints, skillPoints, "Might");
+    return inventory.filter(e => e.equipped).flatMap(e => [e.itemId, e.baseItemId])
+      .map(id => items.find(i => i.id === id))
+      .filter(i => typeof i?.might_requirement === "number" && i.might_requirement > have)
+      .map(i => ({ name: i.name, need: i.might_requirement, have }));
+  }, [inventory, items, statPoints, skillPoints]);
+
   const renderSheetCard = card => (
     <TechCard
       key={`${card.tech.id}-${card.uids[0]}`}
@@ -8024,7 +8178,7 @@ function App() {
               onSwitch={id => { switchCharacter(id); setShowCharManager(false); }}
               onDuplicate={duplicateCharacter}
               onDelete={deleteCharacter}
-              onNew={() => { addCharacterSlot({}, { switchView: "build" }); setShowCharManager(false); }}
+              onNew={() => { addCharacterSlot(newCharacterData(), { switchView: "build" }); setShowCharManager(false); }}
               onReorder={moveCharacter}
               onClose={() => setShowCharManager(false)}
               dragId={charDragId}
@@ -8367,7 +8521,7 @@ function App() {
             xpBudget={xpBudget} onBudgetChange={setXpBudget}
             statSkillXP={statSkillXP}
             techniqueXP={knownXP} techniqueXPUnknown={unknownCount > 0}
-            prereqSummary={prereqSummary}
+            prereqSummary={prereqSummary} gearTooHeavy={gearTooHeavy}
           />
           <div style={{ height:24 }} />
 
@@ -8379,6 +8533,7 @@ function App() {
             backgroundType={backgroundType} onBackgroundTypeChange={setBackgroundType}
             selectedIds={selectedBackgrounds} onToggle={toggleBackground} onMove={moveBackground}
             dragId={dragId} setDragId={setDragId}
+            items={items} gearTaken={gearTaken} onAddGear={addStartingGear}
             enabledSupplements={enabledSupplements}
           />
           <div style={{ height:24 }} />
@@ -8489,7 +8644,7 @@ function App() {
           </div>
           <InventorySection
             items={items} inventory={inventory} gold={gold} onGoldChange={setGold}
-            onAdd={addInventoryItem} onQtyChange={setInventoryQty} onRemove={removeInventoryItem}
+            onAdd={addInventoryItem} onBuy={buyInventoryItem} onQtyChange={setInventoryQty} onRemove={removeInventoryItem}
             onLevelChange={setInventoryLevel} onBaseItemChange={setInventoryBaseItem}
             customItems={customItems} onAddCustomItem={addCustomItem}
             onUpdateCustomItem={updateCustomItem} onRemoveCustomItem={removeCustomItem}
@@ -8630,7 +8785,8 @@ function App() {
           />
           <div style={{ height:14 }} />
           <AttackWorkspace
-            weaponRows={equippedWeaponAttacks}
+            weaponRows={[...equippedWeaponAttacks, ...otherAttacks]}
+            weaponInBag={equippedWeaponAttacks.length === 0 && inventory.some(e => !e.equipped && items.find(i => i.id === e.itemId)?.category === "Weapon")}
             customAttacks={customAttacks}
             onAddCustomAttack={addCustomAttack}
             onUpdateCustomAttack={updateCustomAttack}

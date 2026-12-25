@@ -340,6 +340,10 @@ TECHNIQUE_MAP = {
     # own chosen Level, so each copy's options differ). Either way it's still
     # just a string landing in the same per-copy notes[uid] — a dropdown
     # is just a pickier textarea, not a different storage mechanism.
+    # For a Technique that makes an attack with a Skill instead of a weapon:
+    # "Theurgy vs Mental". Puts a line in the Character Sheet's Attacks
+    # table with that Skill Total (see parse_skill_attack).
+    "Skill Attack":         "skill_attack_raw",
     "Free Text":            "free_text",
     # A permanent increase to the character's *maximum* Health while
     # this technique is known (Toughened Body/Resolve/Spirit) — not a
@@ -518,6 +522,12 @@ BACKGROUND_MAP = {
     # because the background does. Blank for every other background.
     # See index.html's granted-technique sync effect.
     "Grants Technique":     "grants_technique",
+    # What this background hands a new character, as real data next to the
+    # prose: item names (with "x2" for more than one), "N Gold", and
+    # "By hand: ..." for anything the player has to pick themselves,
+    # separated by ";". Parsed by parse_starting_gear into the Builder's
+    # "Add to inventory" button.
+    "Starting Gear":        "starting_gear_raw",
     # Which book this is from — see the matching note on ITEM_MAP's
     # Supplement column. A Goblin clan background's Category is the
     # clan's own name (e.g. "Rockbiters") rather than "General"/
@@ -797,6 +807,31 @@ def parse_prereq_check(raw, technique_names, errors, context):
     return clauses
 
 
+def parse_starting_gear(raw, item_ids, errors, context):
+    gear = {"items": [], "gold": 0, "by_hand": None}
+    for part in filter(None, (x.strip() for x in (raw or "").split(";"))):
+        gold = re.fullmatch(r"(\d+) Gold", part)
+        if gold:
+            gear["gold"] = int(gold[1])
+        elif part.startswith("By hand:"):
+            gear["by_hand"] = part[8:].strip()
+        else:
+            name, qty = re.fullmatch(r"(.*?)(?: x(\d+))?", part).groups()
+            if name in item_ids:
+                gear["items"].append({"id": item_ids[name], "qty": int(qty or 1)})
+            else:
+                errors.append(f"{context}: Starting Gear {name!r} isn't an item in items.csv")
+    return gear
+
+
+def parse_skill_attack(raw, errors, context):
+    m = re.fullmatch(r"(\w+) vs ((?:Vital|Mental|Vigilant|Dodge|Parry)(?: or (?:Vital|Mental|Vigilant|Dodge|Parry))?)", raw)
+    if not m or m[1] not in KNOWN_SKILLS:
+        errors.append(f"{context}: Skill Attack is {raw!r}, expected e.g. \"Theurgy vs Mental\"")
+        return None
+    return {"skill": m[1], "defense": m[2]}
+
+
 def parse_choice_effects(raw, errors, context):
     """Parses one 'Choice Effects' cell into { option_name: text } — see
     the CHOICE EFFECTS mini-syntax documented in the file header above
@@ -989,6 +1024,9 @@ for csv_file, (json_file, col_map) in TABLES.items():
             else:
                 r["feature_budget"] = None
 
+            attack_raw = r.pop("skill_attack_raw", None)
+            r["skill_attack"] = parse_skill_attack(attack_raw, errors, context) if attack_raw else None
+
             choice_effects_raw = r.pop("choice_effects_raw", None)
             if choice_effects_raw:
                 effects_map = parse_choice_effects(choice_effects_raw, errors, context)
@@ -996,7 +1034,7 @@ for csv_file, (json_file, col_map) in TABLES.items():
             else:
                 r["choice_effects"] = None
         if errors:
-            print(f"\n⚠ {len(errors)} Prereq Check/Choice Effects issue(s) in {csv_file}:")
+            print(f"\n⚠ {len(errors)} Prereq Check/Skill Attack/Choice Effects issue(s) in {csv_file}:")
             for e in errors:
                 print(f"   {e}")
             print()
@@ -1016,6 +1054,19 @@ for csv_file, (json_file, col_map) in TABLES.items():
             print(f"\n⚠ {len(untagged)} technique(s) have Features but aren't tagged \"Buildable\" in {csv_file}:")
             for r in untagged:
                 print(f"   {r.get('id')} {r.get('name')!r}")
+            print()
+
+    if csv_file == "backgrounds.csv":
+        with open(os.path.join(script_dir, "items.csv"), newline="", encoding="utf-8-sig") as f:
+            item_ids = {row["Name"]: row["ID"] for row in csv.DictReader(f)}
+        gear_errors = []
+        for r in rows:
+            raw = r.pop("starting_gear_raw", None)
+            r["starting_gear"] = parse_starting_gear(raw, item_ids, gear_errors, f"{r.get('id')} {r.get('name')!r}") if raw else None
+        if gear_errors:
+            print(f"\n⚠ {len(gear_errors)} Starting Gear issue(s) in {csv_file}:")
+            for e in gear_errors:
+                print(f"   {e}")
             print()
 
     if csv_file == "features.csv":

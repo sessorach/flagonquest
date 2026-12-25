@@ -1252,19 +1252,9 @@ The name freed up when T111 became Admonishment (Level 1, 1 AP, Crippled 5 + [Cl
 
 ## From the Biscuits' first character night (2026-12-25)
 
-Four Biscuits (subagent playtesters, `sessorach/biscuit`, `projects/flagonquest/notes/FEEDBACK.md`) made a party on the branch's site. All checked against the site or rulebook; nothing changed yet. Proposals, pending the designer.
+Four Biscuits (subagent playtesters, `sessorach/biscuit`, `projects/flagonquest/notes/FEEDBACK.md`) made a party on the branch's site. All checked against the site or rulebook. What's left is pending the designer.
 
-**The Builder**
-
-- **Creation cap:** the Builder never mentions that a new character stops at 3 points. Proposed: while the XP budget is 75, a red note on any Stat or Skill above 3 ("New characters stop at 3 points"). A note, not a block, since the budget box is how a player levels up.
-- **Cards Per Day 0:** same treatment, a red note on the sheet's Vitals and in the Builder.
-- **Starting kit:** Gold starts blank and the free Camping Kit, Rope and Firestarter aren't there. Proposed: a new character starts with 20 Gold and the three items.
-- **Background gear:** 9 Backgrounds give items or Gold that have to be typed in. Proposed: a "Starting gear" column on `backgrounds.csv` and an "Add my starting gear" button, so it's only ever added once and on purpose. "Of your choice" picks (Heirloom, a Musical Instrument) stay by hand.
-- **Buying:** adding an item doesn't touch Gold. Proposed: a "Buy" button beside "+ Add", which takes the price off; Add stays for loot and gifts.
-- **Item search:** results show a name and category only. Proposed: add the price, and Damage or Resist and Might Requirement where there is one.
-- **Equipped:** the Attacks table says "No weapons equipped yet" with a weapon in the bag. Proposed: say "Tick Equipped on a weapon in your inventory".
-- **Attacks table:** no line for a Grenade you're carrying or for a Skill you attack with (a Spell). Proposed: Grenades get a row (Acrobatics, 3 x Body meters, against Dodge); a Technique that says "make a [Skill] attack" gets one with its Skill Total. The second needs a real column on `techniques.csv`, not a scrape of the text.
-- **"Search everything"** on the Techniques tab doesn't look inside Features ("Wing Clip" finds nothing).
+The Builder fixes are built (2026-12-25): the creation-cap and 0-cards notes, starting kit and background gear, Buy, stats in the item search, the Equipped hint, Grenade and Skill-attack rows, Feature search, and a note for armor you're not strong enough for.
 
 **The rules**
 

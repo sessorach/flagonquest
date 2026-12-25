@@ -750,6 +750,16 @@ stay a clean decision record.
   data (Artisanal Training's School, Soulblade's Weapon type) still
   shows this block on the Sheet, since it's the only record of the pick
   that exists there.
+- **A new character and its gear** (2026-12-25): `newCharacterData()` is
+  a blank character plus 20 Gold and the free kit; `emptyCharacterData()`
+  stays truly empty, since it also fills in missing fields on old saves,
+  imports and share links. `backgrounds.csv`'s `Starting Gear` column
+  ("Climber's Kit; Medicinal Supply x2; 5 Gold; By hand: ...") feeds the
+  Background section's "+ Add to inventory"; `gearTaken` remembers which
+  have been added. When a background's gear changes in Effects, change
+  the column too. `techniques.csv`'s `Skill Attack` ("Theurgy vs Mental")
+  puts a Technique in the Attacks table: fill it in for any new Technique
+  that attacks with a Skill instead of a weapon.
 - **Grants Technique**: a background can auto-grant a technique the
   moment it's selected — `grants_technique` on `backgrounds.json`
   (Creator → Artisanal Training, Professional → Profession) — free of
