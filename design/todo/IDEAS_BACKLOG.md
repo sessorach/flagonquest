@@ -1260,4 +1260,12 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 
 **Still to draft: an early shield Style** (Level 1 or 2, Guardian). The only one, Crashing Wave Approach, is Level 4, so a new shield fighter has none.
 
+**From their first fight** (2026-12-25, `sessorach/biscuit`, `projects/flagonquest/fights/2026-12-25-cellar`), pending the designer:
+
+- **Define Close** (glossary): nothing says what it is or whether diagonals count.
+- **A Grenade's damage in the Attacks table,** with Mighty Mixologist's bonus in it. It says "See item" now, and the player forgot the +1 both times. Needs a Damage value on the Grenade rows.
+- **What your cards are for:** a line on the sheet by Cards Per Day, since both new players asked.
+- **From the Brink of Death** next to Healing Magic: both get a Downed ally up, and Healing Magic does it for 1 AP and a card against 2 AP. Look at it when healing comes up.
+- **Stacked Luck and Extra Successes at Level 1:** Eagle Eyes, Calculated and Blade of Four Fates together gave 6-7 Extra Successes, 11 and 12 damage from a 5-damage bow. Check it in the sim before touching anything.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
