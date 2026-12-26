@@ -607,6 +607,7 @@ Current values from `design/balance_weights.csv`. **Locked** rows:
 
 ### Open balance questions
 
+- **Three strong pieces from the Biscuits' Level 3 party** (2026-12-26): Mind and Body Unbroken, Viper's Sting on a Level 3-4 Maneuver, and Ascended Blade with Elemental. Priced, with options, for the designer to decide. (→ BISCUIT_BUILD_TEST.md)
 - **Switch Value to the Average column?** The designer's call. Until then Value is still the priced number. (→ balance_weights_notes, "Weak, Average and Strong")
 - **Bleeding's reprice** (1.8 first stack, 0.8 after) isn't applied to the CSV. (→ balance_weights_notes, "Bleeding's value under half ticks")
 - **The offense baseline mismatch.** The sample characters out-damage the Baseline about 2.4 times, so offense measures at about half. Either the baseline moves or the characters do. (→ balance_weights_notes, "Every buff and debuff in the sim", "The biggest misses")
