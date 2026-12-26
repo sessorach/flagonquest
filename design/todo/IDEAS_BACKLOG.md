@@ -1321,3 +1321,15 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - Reformulate turning a Bottled Fire into a Healing Potion, in both of the train's fights.
 
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
+
+**From two new parties** (2026-12-26, same repo, `projects/flagonquest/characters/2026-12-26`). The same four players, who know the game now, made eight characters with ideas borrowed from films and games. All eight are legal. Checked against the site's data and the rulebook. Noted only, for the designer to review.
+
+- [ ] **Thrown weapons, in the rulebook.** DESIGNER_NOTES says one purchase is enough for a fight and you recover them afterward. The rulebook only says that about ammunition, so a player bought three sets for 15 of 20 Gold and decided a bow was simply better.
+- [ ] **Heavy Bow.** Might 6 for +1 damage, -1 Accuracy and 2 meters less range than a Light Bow. From the host, not a player: nobody picked it. `weapon_categories.json` still says Might 4, and `items.json` says 6.
+- [ ] **Summon Spectre was bought without its stats.** Goes with "Summons pass" above. It's the first summon a player has wanted, for a gravedigger whose late boss follows her round. Her planned turns also left no AP to give it.
+- [ ] **Nothing questions the dead.** Two of four characters in a party about the dead looked for it. One would buy a small Technique for it "at once".
+- [ ] **A trapper's traps hit no harder than a shopper's.** Accuracy 3 + Level is the hazard rule, on purpose, and the setter's Stealth already makes them harder to spot. The player with Saboteur expected Craft to count for something and missed the Stealth part.
+- [ ] **Boulder Toss goes 2 meters** at Brawl 5, so hitting a second creature needs them nearly side by side.
+- [ ] **Solemn Pact's choice.** The player found nowhere in the Builder or on the sheet to record the chosen Skill, and put it in Notes.
+- [ ] **Lend Bulwark and Harried.** Does the one lending their Parry get the Harried stack? The player assumed so, and thought it a fair price.
+- **Might is bought as a ticket.** Six of these eight, and all ten Level 1 sample characters, have a Might Total that lands exactly on an equipment number (3, 5 or 6). At 1 or 2 points players called it a small tax.
