@@ -12134,7 +12134,7 @@ A GM and four players, all Claude subagents, played the sim's cases for Taunts, 
 
 **2. Raise Spirits.** The direction disagrees. At the table it's ~4.6 Value for 2.75 of AP, which is a little over THE TABEL's own 3.6. Ashleigh's other use for the AP was a knife with 4 damage against Resist 5 to 7, and six of those attacks took no Health. The sim fires it 13 to 17 times a fight against 8 here, on any attack that could miss, and moves her to stay in range. That fits the 2026-12-03 doubt about its play. Suggested: hold it for allies' bigger attacks and keep her where she'd stand anyway, then rerun. Leave the card alone until then.
 
-**3. Doubleshot.** Agrees. ~6 Health a fight less the AP is ~11.7 Value against a Level 5 Style's 12. BISCUIT_BUILD_TEST.md (PR 5) found it adds nothing next to Flurry, so this holds for an archer without it. One wording question: if the shot was Ricochet Shot, does the Repeat repeat the second target too? The table said yes, which made 4 attacks for 3 AP.
+**3. Doubleshot.** Agrees. ~6 Health a fight less the AP is ~11.7 Value against a Level 5 Style's 12. BISCUIT_BUILD_TEST.md found it adds nothing next to Flurry, so this holds for an archer without it. One wording question: if the shot was Ricochet Shot, does the Repeat repeat the second target too? The table said yes, which made 4 attacks for 3 AP.
 
 **4. Suppressing Fire.** Only about two enemy attacks in two fights were Crippled by it and nothing else, since Sable's Wing Clip had usually done it first. All 12 attacks made while Crippled saved ~0.61 Health each, or ~2.4 Value.
 
