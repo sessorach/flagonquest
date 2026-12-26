@@ -12111,3 +12111,42 @@ Vulnerable and Weakness are 0.3 or less, and Ward about 1, when the party or the
 - **I031 Smokejar** (2026-12-25): Level 2 -> 1, 4 -> 2 Gold, text unchanged. Crippled 3 + [Clubs] at 50% to hit goes 5.25 -> ~2.6 (standard case, aimed), so Value 6.25 -> ~3.6 against a Level 1 Grenade's 3. Still to do: Vanishing Gloves (I224, Level 1) grants one a day and was priced at the Smokejar's own Value against a target of 6, so it's ~2.4 short now.
 
 **Where the pass stopped (2026-12-25), to pick up later:** next is Vanishing Gloves, then Oozejar (I215), then the Harried, Vulnerable and Hasted groups, the redundant cards (Quickened Blood, Exploit the Opening), Corrupted Blood's Vulnerability Poison, the cleansers, and the 21 enemy Ability picks.
+
+## Four sim cases played at the table (2026-12-26, Biscuit squad)
+
+A GM and four players, all Claude subagents, played the sim's cases for Taunts, Raise Spirits, Doubleshot and Commander's Gambit. Two Level 3 fights with party U (Browndog, Ashleigh, Sable, Beornhard), enemy Health x1.5, each played twice with the same decks and one Technique swapped on three of the characters. Four fights can't measure a card by who won, so the table's numbers are counted per use, from the odds before each flip. Card swaps aren't counted. "Sim now" is the same two fights, 1,200 each, Health left with the card less without it.
+
+| Card | Sim, 2026-12-03/05/25 | Sim now (ford / quarry) | At the table | Re-evaluate? |
+|---|---|---|---|---|
+| The Gatekeeper (L5) | +0.4 on Browndog | +3.6 / +2.8; +1.9 / +1.7 if enemies ignore Taunts | No attack changed target. The Bad Luck saved ~0.62 Health an attack, ~4.7 a fight | **Yes: how Taunted is modeled and priced** |
+| Raise Spirits | -0.28 morning Health a day | -1.05 / -0.24 | +1.15 enemy Health a use for 1 AP, 8 uses a fight | **Yes: the sim's play, before the card** |
+| Doubleshot (L5) | +1.1 over no Style | +1.1 / +0.7 | 1.34 Health a Repeat for 1 AP, ~6 a fight | No |
+| Suppressing Fire (L2) | 0.2 +-0.1 on a hit | +0.45 / +1.05 | ~0.4 Health a fight | Not from this. Weak next to Wing Clip |
+| Commander's Gambit (L5) | 0.0 on Ashleigh, 0.4 on Hilde | +0.7 / +0.5, ~1 a fight | 3 free attacks in two fights | Watch: small on a bard |
+
+**1. Taunted.** The sim always sends a Taunted enemy at the Taunter (`combat_sim.py`, where the turn's target is chosen: `taunter or tactics.select_target(...)`). The rule only gives Bad Luck for attacking somebody else. The GM was told the choice was the enemy's. Of 20 attacks by Taunted enemies, 15 went at somebody else and 5 at Browndog, who they'd have picked anyway.
+
+- That was usually right. Expected Health of an attack on Browndog (Parry 19, Physical Resist 6) against one on Ashleigh with the Bad Luck: archers 0.78 / 0.87, Brutes 0.75 / 1.33, sniper 0.71 / 1.21, ogre 0.98 / 1.70. Only the Mental attacker should have obeyed (3.54 / 1.56). So the better the tank, the less a Taunt moves anybody.
+- The Bad Luck comes to ~2.5 Value an attack at 4 a Health, close to THE TABEL's 2.2 a stack. The per-stack weight holds up. What doesn't is counting the tank's better Defenses as well.
+- By hand: ~7.5 attacks a fight x 2.5, less 1 AP, is ~16 against a Style or Technique target of 10 to 12, for a tank who reached 3 or more enemies early. That's two fights, so no price change is suggested.
+- Suggested: give the sim a mode where a Taunted enemy compares its best target at Bad Luck with the Taunter, then rerun The Gatekeeper and Challenge by carrier. Hilde's -0.8 likely comes from enemies obeying, so it may go away. The finding that Taunted is a loss from anyone but the tank (the Common Effects study) rests on the same rule.
+- Challenge and Exert Pressure had nothing to do once The Gatekeeper was up. All three on one build is a trap for a new player.
+
+**2. Raise Spirits.** The direction disagrees. At the table it's ~4.6 Value for 2.75 of AP, which is a little over THE TABEL's own 3.6. Ashleigh's other use for the AP was a knife with 4 damage against Resist 5 to 7, and six of those attacks took no Health. The sim fires it 13 to 17 times a fight against 8 here, on any attack that could miss, and moves her to stay in range. That fits the 2026-12-03 doubt about its play. Suggested: hold it for allies' bigger attacks and keep her where she'd stand anyway, then rerun. Leave the card alone until then.
+
+**3. Doubleshot.** Agrees. ~6 Health a fight less the AP is ~11.7 Value against a Level 5 Style's 12. BISCUIT_BUILD_TEST.md (PR 5) found it adds nothing next to Flurry, so this holds for an archer without it. One wording question: if the shot was Ricochet Shot, does the Repeat repeat the second target too? The table said yes, which made 4 attacks for 3 AP.
+
+**4. Suppressing Fire.** Only about two enemy attacks in two fights were Crippled by it and nothing else, since Sable's Wing Clip had usually done it first. All 12 attacks made while Crippled saved ~0.61 Health each, or ~2.4 Value.
+
+**5. Commander's Gambit.** Rare in both. Of the three, one missed, one took 6 Health with a card swap, and one was taken back over a cover mistake. She stands away from friends and seldom hits, so it suits a front-line leader, as the 0 AP Hilde result said.
+
+**Whole fights.** Set A (Taunts, Raise Spirits, Doubleshot) landed on the sim's average: 34 and 35 Health left against 34.8 and 36.9. Set B did worse: 28 against 33.6, and one near wipe that under 2% of the sim's fights match. In that one the enemies used Beornhard's Wall of Shadows as their own cover, which the sim's never do.
+
+**Not tested for, but worth a look:**
+
+- **Warmage's Reserves:** 0 AP, no limit but cards, and junk cards pay. 7 recasts for 8 cards in one fight. The player flagged it as too strong or too cheap in all three fights he used it.
+- **Wall of Shadows:** enemies hid in or behind it in all four fights, and the caster can't take it down.
+- **Inexhaustible Guardian:** doesn't say how much Protected. It was up in all four fights and never claimed.
+- **Cry of Victory:** never went off on a bard who can't Down anybody.
+
+**Limits.** One GM's judgment, two maps, one party. Three cards changed at once between sets, so whole fights don't say which mattered. The table missed Sable's Reflex Good Luck from One Eye Behind You, and a few Raise Spirits were undercounted, so her numbers are a little low. Logs, sheets, prompts and scripts: sessorach/biscuit, `projects/flagonquest/balance/`.
