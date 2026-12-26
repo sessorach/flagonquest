@@ -12119,7 +12119,7 @@ A GM and four players, all Claude subagents, played the sim's cases for Taunts, 
 | Card | Sim, 2026-12-03/05/25 | Sim now (ford / quarry) | At the table | Re-evaluate? |
 |---|---|---|---|---|
 | The Gatekeeper (L5) | +0.4 on Browndog | +3.6 / +2.8; +1.9 / +1.7 if enemies ignore Taunts | No attack changed target. The Bad Luck saved ~0.62 Health an attack, ~4.7 a fight | **Yes: how Taunted is modeled and priced** |
-| Raise Spirits | -0.28 morning Health a day | -1.05 / -0.24 | +1.15 enemy Health a use for 1 AP, 8 uses a fight | **Yes: the sim's play, before the card** |
+| Raise Spirits (L5) | -0.28 morning Health a day | -1.05 / -0.24 | +1.15 enemy Health a use for 1 AP, 8 uses a fight | **Yes: the sim's play, before the card** |
 | Doubleshot (L5) | +1.1 over no Style | +1.1 / +0.7 | 1.34 Health a Repeat for 1 AP, ~6 a fight | No |
 | Suppressing Fire (L2) | 0.2 +-0.1 on a hit | +0.45 / +1.05 | ~0.4 Health a fight | Not from this. Weak next to Wing Clip |
 | Commander's Gambit (L5) | 0.0 on Ashleigh, 0.4 on Hilde | +0.7 / +0.5, ~1 a fight | 3 free attacks in two fights | Watch: small on a bard |
@@ -12128,7 +12128,7 @@ A GM and four players, all Claude subagents, played the sim's cases for Taunts, 
 
 - That was usually right. Expected Health of an attack on Browndog (Parry 19, Physical Resist 6) against one on Ashleigh with the Bad Luck: archers 0.78 / 0.87, Brutes 0.75 / 1.33, sniper 0.71 / 1.21, ogre 0.98 / 1.70. Only the Mental attacker should have obeyed (3.54 / 1.56). So the better the tank, the less a Taunt moves anybody.
 - The Bad Luck comes to ~2.5 Value an attack at 4 a Health, close to THE TABEL's 2.2 a stack. The per-stack weight holds up. What doesn't is counting the tank's better Defenses as well.
-- By hand: ~7.5 attacks a fight x 2.5, less 1 AP, is ~16 against a Style or Technique target of 10 to 12, for a tank who reached 3 or more enemies early. That's two fights, so no price change is suggested.
+- By hand: ~7.5 attacks a fight x 2.5, less 1 AP, is ~16 against the ~15 it was priced at (target 10), for a tank who reached 3 or more enemies early. That's two fights, so no price change is suggested.
 - Suggested: give the sim a mode where a Taunted enemy compares its best target at Bad Luck with the Taunter, then rerun The Gatekeeper and Challenge by carrier. Hilde's -0.8 likely comes from enemies obeying, so it may go away. The finding that Taunted is a loss from anyone but the tank (the Common Effects study) rests on the same rule.
 - Challenge and Exert Pressure had nothing to do once The Gatekeeper was up. All three on one build is a trap for a new player.
 
