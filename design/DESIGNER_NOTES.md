@@ -607,6 +607,7 @@ Current values from `design/balance_weights.csv`. **Locked** rows:
 
 ### Open balance questions
 
+- **Do Taunted enemies obey?** In the sim always, at the table never (2026-12-26): a good tank isn't worth hitting even with Bad Luck on everybody else. The sim needs a mode where they choose, then a rerun of the Taunt cards. Raise Spirits also read positive at the table and negative in the sim. (→ balance_weights_notes, "Four sim cases played at the table")
 - **Three strong pieces from the Biscuits' Level 3 party** (2026-12-26): Mind and Body Unbroken, Viper's Sting on a Level 3-4 Maneuver, and Ascended Blade with Elemental. Priced, with options, for the designer to decide. (→ BISCUIT_BUILD_TEST.md)
 - **Switch Value to the Average column?** The designer's call. Until then Value is still the priced number. (→ balance_weights_notes, "Weak, Average and Strong")
 - **Bleeding's reprice** (1.8 first stack, 0.8 after) isn't applied to the CSV. (→ balance_weights_notes, "Bleeding's value under half ticks")
