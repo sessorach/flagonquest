@@ -1300,4 +1300,24 @@ The rules questions are settled too (designer, 2026-12-25): Heirloom still offer
 - [ ] **Getting out of a grapple** is in the rulebook, but the player who was grabbed didn't know there was a way. The Grappled effect could point to it.
 - [ ] **What Medicinal raw materials do for a hurt friend.** Tansy starts with nine and her player had to ask. Goes with the Reformulate item above.
 
+**From the giant in the cave and the Fairy Train** (2026-12-26, same repo, `projects/flagonquest/adventures/2026-12-26-goblins-giants` and `2026-12-26-fairy-train`). Two more evenings with two fights each. Everybody would come back. Checked against the logs and the rulebook. Noted only, for the designer to review.
+
+*Rules questions*
+
+- [ ] **How rarely this party misses.** Over five evenings with fights (Guard Duty, the circus twice, the giant, the train), 101 of the party's 106 flips in a fight came good: 71 as flipped, 30 more after playing a card. On the train it was 36 of 36. That's a little above the sim's 92% for a full day's hand, and it counts songs and shoves as well as attacks. The enemies hit with 27 of 55. For the designer: is a miss meant to be that rare at Level 1?
+- [ ] **One point of Pressure against one Support.** The train ran Pressure all evening, by the book. It was at 1 for four checks, and Work the Crowd or a Support cancelled the Bad Luck on all four. Nobody made a check at 2, so higher Pressure is still untested. Our adventure was too gentle, so this is a thing to watch and not a finding.
+- [ ] **Talking can take somebody's whole turn.** A song and a bribe in the same round, both against Mental 8, took all 4 AP from the last enemy. The bribe was the GM copying our song ruling. Goes with "What a social success is worth in a fight" above: whatever the price is, say whether it stacks.
+- [ ] **How high Harried goes.** 11 stacks on one enemy in the giant's cave, and an eleven-card flip for a kitchen knife. On the train the most was 8 Good Luck. Players find it funny, and one said it's hard to read which card counted. By the book, and the sim says it barely changes fight length.
+
+*Wording*
+
+- [ ] **Sift.** The glossary puts each card on the bottom of the deck or in the discard, and then shuffles the deck. The shuffle makes "the bottom" mean nothing, and Wren's player expected to draw what she'd kept. If they're meant to be shuffled in, say that.
+- [ ] **Reformulate, again.** The answer is on the Mixology Set ("recipes for all standard Alchemy-created alchemical goods"), and its player asked again on the train. The Technique could point there. Goes with the item above.
+- [ ] **Guardian Angel.** Bramble's player has never used it because it "never made sense to me".
+
+*Worked well*
+
+- Pushes and Taunts, once the squares mattered. The dining car had tables to keep enemies away from, and Aldric's player called a Lodestone shove "the best thing my sheet has done all night".
+- Reformulate turning a Bottled Fire into a Healing Potion, in both of the train's fights.
+
 **Kinds of player to try next:** the rules lawyer, the latecomer who copies a neighbor, the one back after a month who's forgotten everything, the one who won't pick until they know how it rolls.
